@@ -247,7 +247,7 @@ defaults:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ['robots.txt']
+  exclude: ['robots.txt', 'visualisation/china/index.html']
   uglifier_args:
     harmony: true
 
