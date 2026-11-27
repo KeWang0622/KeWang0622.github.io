@@ -291,6 +291,16 @@ html[data-theme="dark"] .world-cta{border-color:#648385;box-shadow:0 5px 18px #0
 </div>
     </div>
   </section>
+  <section class="home-project" aria-labelledby="vis-feature-title">
+    <a class="home-project-image vis-project-image" href="/visualisation/" aria-label="Open the visualisations"><img src="/visualisation/assets/home-thumb.webp" width="64" height="64" alt="The Great Wall above a sea of cloud, a frame from one of the pieces" loading="lazy"></a>
+    <div class="home-project-copy">
+      <h2 id="vis-feature-title">Visualisation</h2>
+      <p>Three animated explainers: China, MRI, computer graphics.</p>
+      <div class="home-project-links">
+<a href="/visualisation/">Explore ↗</a><a href="/visualisation/china/">China ↗</a><a href="/visualisation/mri/">MRI ↗</a><a href="/visualisation/cg/">Computer graphics ↗</a>
+</div>
+    </div>
+  </section>
 </div>
 <style>
 .home-projects {
@@ -319,6 +329,8 @@ html[data-theme="dark"] .world-cta{border-color:#648385;box-shadow:0 5px 18px #0
 .home-projects .mri-project-image img { width: 58px; height: 66px; object-fit: contain; }
 .home-projects .film-project-image { position: relative; border-radius: 8px; overflow: hidden; }
 .home-projects .film-project-image img { width: 64px; height: 64px; object-fit: cover; }
+.home-projects .vis-project-image { border-radius: 8px; overflow: hidden; }
+.home-projects .vis-project-image img { width: 64px; height: 64px; object-fit: cover; }
 .home-projects .film-project-image span { position: absolute; right: 5px; bottom: 5px; display: grid; place-items: center; width: 19px; height: 19px; padding-left: 1px; border-radius: 50%; background: #fff4df; color: #343b2b; font-size: 8px; }
 .home-projects .home-project-copy { min-width: 0; }
 .home-projects h2 { margin: 0; font-family: inherit; font-size: 1.25rem; font-weight: 700; line-height: 31px; letter-spacing: -.025em; color: var(--global-text-color); }
@@ -338,9 +350,12 @@ html[data-theme="dark"] .home-projects .mrfoundry-wordmark-dark { display: block
   .home-projects .home-project-image { flex-basis: 48px; }
   .home-projects .mri-project-image img { width: 46px; height: 53px; }
   .home-projects .film-project-image img { width: 48px; height: 58px; }
+  .home-projects .vis-project-image img { width: 48px; height: 58px; }
   .home-projects h2 { font-size: 1.125rem; }
   .home-projects h2 img { width: 150px; }
 }
+/* the third entry sits below the first two, across the row */
+.home-projects .home-project:nth-child(3) { grid-column: 1 / -1; border-left: 0; padding-left: 0; padding-top: 18px; border-top: 1px solid var(--global-divider-color, #ddd); }
 @media (max-width: 575px) {
   .home-projects { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 15px 0; }
   .home-projects .home-project + .home-project { border-left: 0; border-top: 1px solid var(--global-divider-color, #ddd); padding: 14px 0 0; }

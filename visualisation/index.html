@@ -7,14 +7,14 @@
     <title>Visualisation — Ke Wang</title>
     <meta
       name="description"
-      content="Ideas drawn as places: animated explainers that run live in the browser. First piece: China, a history in sixteen places."
+      content="Ideas drawn as places: three animated explainers that run live in the browser — China in sixteen places, MRI from spin to image, and sixty years of computer graphics."
     />
     <link rel="canonical" href="https://kewang0622.github.io/visualisation/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Visualisation — Ke Wang" />
     <meta
       property="og:description"
-      content="Ideas drawn as places. First piece: China, a history in sixteen places."
+      content="Ideas drawn as places: China in sixteen places, MRI from spin to image, sixty years of computer graphics."
     />
     <meta property="og:url" content="https://kewang0622.github.io/visualisation/" />
     <meta
@@ -132,12 +132,33 @@
         color: var(--muted);
         font-size: clamp(16px, 1.6vw, 19px);
       }
+      .work {
+        padding-bottom: 54px;
+        scroll-margin-top: 24px;
+      }
+      .intro .jump {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 22px;
+        font-size: 14px;
+      }
+      .intro .jump a {
+        padding: 7px 14px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--ink);
+        transition: border-color 0.2s;
+      }
+      .intro .jump a:hover {
+        border-color: var(--seal);
+      }
       .piece {
         position: relative;
         display: block;
         overflow: hidden;
         border-radius: 18px;
-        aspect-ratio: 16 / 9;
+        aspect-ratio: 2.15 / 1;
         background: #2a221a;
         box-shadow: 0 30px 80px -30px #000c;
         isolation: isolate;
@@ -182,7 +203,7 @@
       }
       .piece h2 {
         margin-top: 6px;
-        font: 400 clamp(26px, 4.4vw, 56px) / 1.05 var(--serif);
+        font: 400 clamp(24px, 3.6vw, 48px) / 1.06 var(--serif);
         letter-spacing: -0.015em;
         text-wrap: balance;
       }
@@ -238,9 +259,9 @@
       }
       .grid {
         display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 18px 16px;
-        margin: 20px 0 0;
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+        gap: 16px 12px;
+        margin: 18px 0 0;
         padding: 0;
         list-style: none;
       }
@@ -266,10 +287,10 @@
       }
       .grid .label {
         display: flex;
-        gap: 10px;
-        margin-top: 9px;
-        font-size: 14px;
-        line-height: 1.35;
+        gap: 7px;
+        margin-top: 7px;
+        font-size: 12.5px;
+        line-height: 1.3;
       }
       .grid .n {
         color: var(--seal);
@@ -280,7 +301,7 @@
         display: flex;
         flex-wrap: wrap;
         gap: 10px 26px;
-        margin-top: 40px;
+        margin-top: 0;
         padding: 18px 0;
         border-top: 1px solid var(--line);
         border-bottom: 1px solid var(--line);
@@ -307,9 +328,12 @@
       footer p + p {
         margin-top: 6px;
       }
-      @media (max-width: 900px) {
+      @media (max-width: 980px) {
         .grid {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+        .piece {
+          aspect-ratio: 16 / 9;
         }
       }
       @media (max-width: 640px) {
@@ -329,8 +353,19 @@
           gap: 16px;
         }
         .grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-          gap: 14px 12px;
+          grid-template-columns: none;
+          grid-auto-flow: column;
+          grid-auto-columns: 46%;
+          gap: 12px;
+          overflow-x: auto;
+          padding-bottom: 10px;
+          scroll-snap-type: x proximity;
+        }
+        .grid li {
+          scroll-snap-align: start;
+        }
+        .work {
+          padding-bottom: 38px;
         }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -358,28 +393,22 @@
         <section class="intro">
           <h1>Visualisation</h1>
           <p>Ideas drawn as places. Each piece is one page, rendered live in your browser.</p>
+          <p class="jump"><a href="#china">China</a><a href="#mri">MRI</a><a href="#cg">Computer graphics</a></p>
         </section>
 
-        <a class="piece" href="china/" aria-label="Open China, a history in sixteen places">
-          <img
-            src="assets/china-poster.webp"
-            width="1600"
-            height="900"
-            alt="The Great Wall running along mountain ridges above a sea of cloud at sunrise"
-          />
-          <div class="caption">
-            <div>
-              <p class="kicker">01 · Sixteen scenes</p>
-              <h2>China · a history in <em>sixteen places</em></h2>
-              <p class="sub">Four thousand years on one handscroll.</p>
+        <section class="work" id="china" aria-labelledby="china-title">
+          <a class="piece" href="china/" aria-label="Open China · a history in sixteen places">
+            <img src="assets/china-poster.webp" width="1600" height="900" style="object-position: 50% 60%" alt="The Great Wall running along mountain ridges above a sea of cloud at sunrise" />
+            <div class="caption">
+              <div>
+                <p class="kicker">01 · History · Sixteen scenes</p>
+                <h2 id="china-title">China · a history in <em>sixteen places</em></h2>
+                <p class="sub">Four thousand years on one handscroll.</p>
+              </div>
+              <span class="open">Open <span aria-hidden="true">↗</span></span>
             </div>
-            <span class="open">Open <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-
-        <section class="places" aria-labelledby="places-title">
-          <h3 id="places-title"><span>The sixteen places</span><span>Pick one to start there</span></h3>
-          <ol class="grid">
+          </a>
+          <ol class="grid" aria-label="Scenes of China · a history in sixteen places: pick one to start there">
             <li><a href="china/#river"><div class="thumb"><img src="assets/china-river.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">01</span><span>Two rivers</span></div></a></li>
             <li><a href="china/#bone"><div class="thumb"><img src="assets/china-bone.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">02</span><span>Oracle bones</span></div></a></li>
             <li><a href="china/#sages"><div class="thumb"><img src="assets/china-sages.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">03</span><span>A hundred schools</span></div></a></li>
@@ -399,6 +428,70 @@
           </ol>
         </section>
 
+        <section class="work" id="mri" aria-labelledby="mri-title">
+          <a class="piece" href="mri/" aria-label="Open MRI · from spin to image">
+            <img src="assets/mri-poster.webp" width="1600" height="900" style="object-position: 50% 70%" loading="lazy" alt="A brass spinning top leaning on a sunlit wooden floor among hundreds of smaller tops" />
+            <div class="caption">
+              <div>
+                <p class="kicker">02 · Physics · Sixteen scenes</p>
+                <h2 id="mri-title">MRI · from <em>spin to image</em></h2>
+                <p class="sub">From one proton to a picture you can read.</p>
+              </div>
+              <span class="open">Open <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+          <ol class="grid" aria-label="Scenes of MRI · from spin to image: pick one to start there">
+            <li><a href="mri/#open"><div class="thumb"><img src="assets/mri-open.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">01</span><span>The machine</span></div></a></li>
+            <li><a href="mri/#proton"><div class="thumb"><img src="assets/mri-proton.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">02</span><span>One proton</span></div></a></li>
+            <li><a href="mri/#magnet"><div class="thumb"><img src="assets/mri-magnet.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">03</span><span>The magnet</span></div></a></li>
+            <li><a href="mri/#rf"><div class="thumb"><img src="assets/mri-rf.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">04</span><span>The RF pulse</span></div></a></li>
+            <li><a href="mri/#relax"><div class="thumb"><img src="assets/mri-relax.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">05</span><span>Relaxation</span></div></a></li>
+            <li><a href="mri/#echo"><div class="thumb"><img src="assets/mri-echo.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">06</span><span>The spin echo</span></div></a></li>
+            <li><a href="mri/#contrast"><div class="thumb"><img src="assets/mri-contrast.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">07</span><span>Contrast</span></div></a></li>
+            <li><a href="mri/#gradient"><div class="thumb"><img src="assets/mri-gradient.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">08</span><span>Gradients</span></div></a></li>
+            <li><a href="mri/#kspace"><div class="thumb"><img src="assets/mri-kspace.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">09</span><span>k-space</span></div></a></li>
+            <li><a href="mri/#sequence"><div class="thumb"><img src="assets/mri-sequence.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">10</span><span>The pulse sequence</span></div></a></li>
+            <li><a href="mri/#fast"><div class="thumb"><img src="assets/mri-fast.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">11</span><span>Parallel imaging</span></div></a></li>
+            <li><a href="mri/#sparse"><div class="thumb"><img src="assets/mri-sparse.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">12</span><span>Compressed sensing</span></div></a></li>
+            <li><a href="mri/#artifact"><div class="thumb"><img src="assets/mri-artifact.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">13</span><span>Artefacts</span></div></a></li>
+            <li><a href="mri/#learned"><div class="thumb"><img src="assets/mri-learned.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">14</span><span>Learned reconstruction</span></div></a></li>
+            <li><a href="mri/#beyond"><div class="thumb"><img src="assets/mri-beyond.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">15</span><span>More than anatomy</span></div></a></li>
+            <li><a href="mri/#finale"><div class="thumb"><img src="assets/mri-finale.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">16</span><span>Spin. Signal. Image.</span></div></a></li>
+          </ol>
+        </section>
+
+        <section class="work" id="cg" aria-labelledby="cg-title">
+          <a class="piece" href="cg/" aria-label="Open Drawing with light · sixty years of computer graphics">
+            <img src="assets/cg-poster.webp" width="1600" height="900" style="object-position: 50% 62%" loading="lazy" alt="A patterned teapot on a moonlit stone courtyard between burning braziers and columns" />
+            <div class="caption">
+              <div>
+                <p class="kicker">03 · Computing · Sixteen scenes</p>
+                <h2 id="cg-title">Drawing with light · <em>sixty years of computer graphics</em></h2>
+                <p class="sub">One teapot, drawn by the method of each era.</p>
+              </div>
+              <span class="open">Open <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+          <ol class="grid" aria-label="Scenes of Drawing with light · sixty years of computer graphics: pick one to start there">
+            <li><a href="cg/#dot"><div class="thumb"><img src="assets/cg-dot.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">01</span><span>One dot of light</span></div></a></li>
+            <li><a href="cg/#wire"><div class="thumb"><img src="assets/cg-wire.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">02</span><span>Wireframe</span></div></a></li>
+            <li><a href="cg/#shade"><div class="thumb"><img src="assets/cg-shade.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">03</span><span>Shading</span></div></a></li>
+            <li><a href="cg/#texture"><div class="thumb"><img src="assets/cg-texture.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">04</span><span>Surface detail</span></div></a></li>
+            <li><a href="cg/#sprite"><div class="thumb"><img src="assets/cg-sprite.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">05</span><span>Pixels</span></div></a></li>
+            <li><a href="cg/#ray"><div class="thumb"><img src="assets/cg-ray.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">06</span><span>Ray tracing</span></div></a></li>
+            <li><a href="cg/#light"><div class="thumb"><img src="assets/cg-light.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">07</span><span>Global illumination</span></div></a></li>
+            <li><a href="cg/#film"><div class="thumb"><img src="assets/cg-film.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">08</span><span>The movies</span></div></a></li>
+            <li><a href="cg/#corridor"><div class="thumb"><img src="assets/cg-corridor.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">09</span><span>Real time</span></div></a></li>
+            <li><a href="cg/#gpu"><div class="thumb"><img src="assets/cg-gpu.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">10</span><span>The GPU</span></div></a></li>
+            <li><a href="cg/#shader"><div class="thumb"><img src="assets/cg-shader.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">11</span><span>The shader era</span></div></a></li>
+            <li><a href="cg/#pbr"><div class="thumb"><img src="assets/cg-pbr.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">12</span><span>Physically based</span></div></a></li>
+            <li><a href="cg/#rtx"><div class="thumb"><img src="assets/cg-rtx.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">13</span><span>Real-time ray tracing</span></div></a></li>
+            <li><a href="cg/#neural"><div class="thumb"><img src="assets/cg-neural.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">14</span><span>Learned scenes</span></div></a></li>
+            <li><a href="cg/#generate"><div class="thumb"><img src="assets/cg-generate.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">15</span><span>Pictures from noise</span></div></a></li>
+            <li><a href="cg/#finale"><div class="thumb"><img src="assets/cg-finale.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">16</span><span>Sixty years, one teapot</span></div></a></li>
+          </ol>
+        </section>
+
         <p class="how">
           <span><kbd>→</kbd>or click: next</span>
           <span><kbd>←</kbd>back</span>
@@ -415,6 +508,11 @@
           Chinese fonts: Ma Shan Zheng and Noto Serif SC (SIL Open Font License). Coastlines and rivers: Natural Earth.
           Forbidden City plan measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Routes of the Great
           Wall, Grand Canal, Silk Road and treasure fleet are schematic lines through documented places.
+        </p>
+        <p>
+          MRI: every image is computed from a procedural digital phantom; no patient data. Teaching material, not
+          clinical advice. Computer graphics: Utah teapot by Martin Newell, 1975; films and games are named as history
+          only, all imagery is original.
         </p>
         <p>© Ke Wang</p>
       </footer>
