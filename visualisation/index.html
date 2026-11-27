@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#12100d" />
+    <title>Visualisation — Ke Wang</title>
+    <meta
+      name="description"
+      content="Ideas drawn as places: animated explainers that run live in the browser. First piece: China, a history in sixteen places."
+    />
+    <link rel="canonical" href="https://kewang0622.github.io/visualisation/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Visualisation — Ke Wang" />
+    <meta
+      property="og:description"
+      content="Ideas drawn as places. First piece: China, a history in sixteen places."
+    />
+    <meta property="og:url" content="https://kewang0622.github.io/visualisation/" />
+    <meta
+      property="og:image"
+      content="https://kewang0622.github.io/visualisation/assets/china-poster-og.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/films/assets/favicon.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #12100d;
+        --ink: #f3ead8;
+        --muted: #a89c88;
+        --line: #f3ead826;
+        --seal: #c83a2d;
+        --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+        --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(1200px 600px at 78% -10%, #3a2a1a55, transparent 70%),
+          var(--bg);
+        color: var(--ink);
+        font: 16px/1.6 var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      a:focus-visible {
+        outline: 2px solid #f2c897;
+        outline-offset: 4px;
+        border-radius: 6px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      .wrap {
+        width: min(1180px, 100% - 48px);
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 26px 0 0;
+      }
+      .wordmark {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        line-height: 1.2;
+      }
+      .wordmark .mark {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 9px;
+        background: var(--seal);
+        color: #fff4e6;
+        font: 700 14px/1 var(--sans);
+        letter-spacing: 0.04em;
+      }
+      .wordmark small {
+        display: block;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+      }
+      nav {
+        display: flex;
+        gap: 6px;
+      }
+      nav a {
+        padding: 8px 14px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 14px;
+        transition:
+          color 0.2s,
+          border-color 0.2s;
+      }
+      nav a:hover {
+        color: var(--ink);
+        border-color: #f3ead866;
+      }
+      .intro {
+        padding: 64px 0 34px;
+      }
+      .intro h1 {
+        font: 400 clamp(44px, 7vw, 86px) / 1.02 var(--serif);
+        letter-spacing: -0.02em;
+      }
+      .intro p {
+        max-width: 46ch;
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: clamp(16px, 1.6vw, 19px);
+      }
+      .piece {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        border-radius: 18px;
+        aspect-ratio: 16 / 9;
+        background: #2a221a;
+        box-shadow: 0 30px 80px -30px #000c;
+        isolation: isolate;
+      }
+      .piece img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: scale(1.01);
+        transition: transform 2.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .piece:hover img,
+      .piece:focus-visible img {
+        transform: scale(1.06);
+      }
+      .piece::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, #0000 38%, #0b0806cc 100%);
+        z-index: 1;
+      }
+      .piece .caption {
+        position: absolute;
+        left: clamp(18px, 4vw, 48px);
+        right: clamp(18px, 4vw, 48px);
+        bottom: clamp(16px, 3.6vw, 42px);
+        z-index: 2;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .piece .kicker {
+        color: #f3ead8cc;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+      .piece h2 {
+        margin-top: 6px;
+        font: 400 clamp(26px, 4.4vw, 56px) / 1.05 var(--serif);
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+      .piece h2 em {
+        font-style: italic;
+        color: #f6c9a0;
+      }
+      .piece .sub {
+        margin-top: 10px;
+        color: #f3ead8cc;
+        font-size: clamp(14px, 1.5vw, 18px);
+      }
+      .open {
+        flex: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 13px 22px;
+        border-radius: 999px;
+        background: var(--seal);
+        color: #fff4e6;
+        font-weight: 700;
+        white-space: nowrap;
+        transition:
+          transform 0.25s,
+          background 0.25s;
+      }
+      .piece:hover .open {
+        transform: translateX(4px);
+        background: #dd4636;
+      }
+      .places {
+        padding: 44px 0 10px;
+      }
+      .places h3 {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+      .places h3 span + span {
+        letter-spacing: 0.04em;
+        text-transform: none;
+        font-weight: 400;
+        font-size: 13px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px 16px;
+        margin: 20px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .grid a {
+        display: block;
+      }
+      .grid .thumb {
+        overflow: hidden;
+        border-radius: 10px;
+        aspect-ratio: 16 / 9;
+        background: #2a221a;
+      }
+      .grid img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .grid a:hover img,
+      .grid a:focus-visible img {
+        transform: scale(1.07);
+      }
+      .grid .label {
+        display: flex;
+        gap: 10px;
+        margin-top: 9px;
+        font-size: 14px;
+        line-height: 1.35;
+      }
+      .grid .n {
+        color: var(--seal);
+        font-variant-numeric: tabular-nums;
+        font-weight: 700;
+      }
+      .how {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 26px;
+        margin-top: 40px;
+        padding: 18px 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+      kbd {
+        display: inline-block;
+        min-width: 24px;
+        margin-right: 6px;
+        padding: 1px 7px;
+        border: 1px solid #f3ead840;
+        border-radius: 6px;
+        color: var(--ink);
+        font: 600 12px/1.7 var(--sans);
+        text-align: center;
+      }
+      footer {
+        padding: 22px 0 56px;
+        color: #a89c88b0;
+        font-size: 12.5px;
+        line-height: 1.7;
+      }
+      footer p + p {
+        margin-top: 6px;
+      }
+      @media (max-width: 900px) {
+        .grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 640px) {
+        .wrap {
+          width: calc(100% - 32px);
+        }
+        .intro {
+          padding: 42px 0 24px;
+        }
+        .piece {
+          aspect-ratio: 4 / 5;
+          border-radius: 14px;
+        }
+        .piece .caption {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 16px;
+        }
+        .grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 14px 12px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="wordmark" href="/" aria-label="Ke Wang — back to homepage"
+          ><span class="mark" aria-hidden="true">KW</span
+          ><span>Ke Wang<small>VISUALISATION</small></span></a
+        >
+        <nav aria-label="Site">
+          <a href="/">Homepage</a>
+          <a href="/films/">Films</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="intro">
+          <h1>Visualisation</h1>
+          <p>Ideas drawn as places. Each piece is one page, rendered live in your browser.</p>
+        </section>
+
+        <a class="piece" href="china/" aria-label="Open China, a history in sixteen places">
+          <img
+            src="assets/china-poster.webp"
+            width="1600"
+            height="900"
+            alt="The Great Wall running along mountain ridges above a sea of cloud at sunrise"
+          />
+          <div class="caption">
+            <div>
+              <p class="kicker">01 · Sixteen scenes</p>
+              <h2>China · a history in <em>sixteen places</em></h2>
+              <p class="sub">Four thousand years on one handscroll.</p>
+            </div>
+            <span class="open">Open <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <section class="places" aria-labelledby="places-title">
+          <h3 id="places-title"><span>The sixteen places</span><span>Pick one to start there</span></h3>
+          <ol class="grid">
+            <li><a href="china/#river"><div class="thumb"><img src="assets/china-river.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">01</span><span>Two rivers</span></div></a></li>
+            <li><a href="china/#bone"><div class="thumb"><img src="assets/china-bone.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">02</span><span>Oracle bones</span></div></a></li>
+            <li><a href="china/#sages"><div class="thumb"><img src="assets/china-sages.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">03</span><span>A hundred schools</span></div></a></li>
+            <li><a href="china/#qin"><div class="thumb"><img src="assets/china-qin.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">04</span><span>One empire</span></div></a></li>
+            <li><a href="china/#wall"><div class="thumb"><img src="assets/china-wall.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">05</span><span>The Great Wall</span></div></a></li>
+            <li><a href="china/#silk"><div class="thumb"><img src="assets/china-silk.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">06</span><span>The Silk Road</span></div></a></li>
+            <li><a href="china/#canal"><div class="thumb"><img src="assets/china-canal.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">07</span><span>The Grand Canal</span></div></a></li>
+            <li><a href="china/#tang"><div class="thumb"><img src="assets/china-tang.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">08</span><span>Chang’an</span></div></a></li>
+            <li><a href="china/#song"><div class="thumb"><img src="assets/china-song.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">09</span><span>The printing workshop</span></div></a></li>
+            <li><a href="china/#steppe"><div class="thumb"><img src="assets/china-steppe.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">10</span><span>The steppe</span></div></a></li>
+            <li><a href="china/#fleet"><div class="thumb"><img src="assets/china-fleet.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">11</span><span>The treasure fleet</span></div></a></li>
+            <li><a href="china/#palace"><div class="thumb"><img src="assets/china-palace.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">12</span><span>The Forbidden City</span></div></a></li>
+            <li><a href="china/#qing"><div class="thumb"><img src="assets/china-qing.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">13</span><span>Porcelain and silver</span></div></a></li>
+            <li><a href="china/#storm"><div class="thumb"><img src="assets/china-storm.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">14</span><span>A century of upheaval</span></div></a></li>
+            <li><a href="china/#today"><div class="thumb"><img src="assets/china-today.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">15</span><span>Today</span></div></a></li>
+            <li><a href="china/#scroll"><div class="thumb"><img src="assets/china-scroll.webp" width="640" height="360" loading="lazy" alt="" /></div><div class="label"><span class="n">16</span><span>One scroll</span></div></a></li>
+          </ol>
+        </section>
+
+        <p class="how">
+          <span><kbd>→</kbd>or click: next</span>
+          <span><kbd>←</kbd>back</span>
+          <span><kbd>F</kbd>full screen</span>
+          <span><kbd>A</kbd>auto-play</span>
+          <span><kbd>O</kbd>overview</span>
+          <span><kbd>N</kbd>notes</span>
+          <span>Best on a computer, in a current Chrome, Edge, Safari or Firefox.</span>
+        </p>
+      </main>
+
+      <footer>
+        <p>
+          Chinese fonts: Ma Shan Zheng and Noto Serif SC (SIL Open Font License). Coastlines and rivers: Natural Earth.
+          Forbidden City plan measured from OpenStreetMap (© OpenStreetMap contributors, ODbL). Routes of the Great
+          Wall, Grand Canal, Silk Road and treasure fleet are schematic lines through documented places.
+        </p>
+        <p>© Ke Wang</p>
+      </footer>
+    </div>
+  </body>
+</html>
