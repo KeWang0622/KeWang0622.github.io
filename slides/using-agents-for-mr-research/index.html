@@ -692,13 +692,32 @@
 .bcDetail{border-top:1px solid #435563;padding-top:clamp(8px,1.2vh,16px);margin-top:clamp(9px,1.5vh,20px);min-height:5.4em}
 .bcDomainHead,.bcPlotTitle{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;color:#e0eaf1}.bcDomainHead strong,.bcPlotTitle strong{font-size:clamp(17px,1.6vw,25px);font-weight:600}.bcDomainHead>span,.bcPlotTitle>span,.bcArm,.bcRate small{font:550 clamp(11px,.95vw,16px)/1.25 var(--mono);color:#acbfd0}
 .bcTasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4em 1.5em;margin-top:.6em}.bcTasks span{color:#d3dfe7;font-size:clamp(12px,1.09vw,17px);line-height:1.24}.bcTasks b{color:#92bad2;font:500 .8em var(--mono);white-space:nowrap}
-.bcTableWrap{overflow-x:auto}.bcHeat{width:100%;border-collapse:separate;border-spacing:3px 2px;font-variant-numeric:tabular-nums}.bcHeat caption{text-align:left;font-size:clamp(12px,1.15vw,18px);color:#b9cbd8;margin-bottom:.4em}.bcHeat th{font-size:clamp(12px,1.12vw,18px);font-weight:540;color:#d2e0e8}.bcHeat th:first-child{text-align:left;white-space:nowrap;padding-right:8px}.bcHeat td{text-align:center;padding:.17em .15em;font:550 clamp(12px,1.03vw,17px)/1.18 var(--mono);color:#f4f7f9}.bcHeat abbr{text-decoration:none}.bcTotal{color:#d6e6ed!important}
+.bcCompare{max-width:1000px;margin:0 auto;padding:.35em 0}.labstage .bcPairFinding h3{font-size:clamp(22px,2.35vw,37px);margin:0 0 .24em;color:#e0eaf3;letter-spacing:-.03em}.labstage .bcPairFinding p{font-size:clamp(15px,1.35vw,22px);line-height:1.38;max-width:67ch;color:#c2d1de;margin:0}
+.bcPairControls{display:flex;gap:clamp(12px,2.2vw,30px);flex-wrap:wrap;margin:clamp(12px,2.2vh,26px) 0}.bcPairControls label{display:flex;align-items:center;gap:8px;font-size:clamp(12px,1.07vw,17px);color:#acbfcb}.bcPairControls select{max-width:100%;background:#162530;color:#dce9f3;border:1px solid #486074;border-radius:5px;padding:.3em .5em;font:inherit}
+.bcPairCount{font:550 clamp(12px,1vw,17px)/1.4 var(--mono);color:#acc7d9;margin-bottom:.5em}.bcPairRow{display:grid;grid-template-columns:minmax(100px,1fr) minmax(80px,2fr) minmax(80px,.9fr);align-items:center;gap:15px;font-size:clamp(16px,1.5vw,24px);padding:.45em 0;color:#e1eaf1}.bcPairRow b{font-size:.84em;font-weight:550}.bcPairRow .bcTrack{height:clamp(12px,1.25vw,22px)}.bcPairRow:last-child .bcTrack i{background:#81c8ae}
 .labstage p.bcSmall,.labstage p.bcCohort,.bcSummary>p{font-size:clamp(12px,1.04vw,17px);color:#acbdcc;line-height:1.35;margin:.55em 0 0}
 .bcControlRow{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}.bcControlRow .buttons{margin:0}.bcBoard{display:grid;grid-template-columns:minmax(160px,.68fr) minmax(0,2fr);gap:clamp(22px,4vw,72px)}
 .bcSummary{border-left:2px solid #7ab2d6;padding:0 0 0 clamp(12px,1.4vw,24px);align-self:start}.bcArm{color:#b0d2ec}.bcRate{margin-top:clamp(8px,1.6vh,21px)}.bcRate small,.bcRate span{display:block}.bcRate b{display:block;font:590 clamp(29px,3.1vw,55px)/1.08 var(--font);letter-spacing:-.045em;color:#dbeaf4}.bcRate span{font-size:clamp(12px,1.07vw,17px);color:#beccd7}.bcSummary>p{max-width:25ch}
 .bcPlotTitle{justify-content:space-between}.bcCohort{margin:3px 0 8px!important}.bcBarRow{display:grid;grid-template-columns:minmax(110px,1.1fr) minmax(85px,1.55fr) 3.4em;gap:clamp(7px,1.2vw,20px);align-items:center;padding:.15em 0;font-size:clamp(13px,1.25vw,20px);color:#d1dfe9;line-height:1.2}.bcBarRow>b{text-align:right;font:550 .91em var(--mono)}.bcTrack{background:#25323d;height:clamp(7px,.78vw,13px)}.bcTrack i{display:block;height:100%;background:#80b7de}.bcSkills .bcTrack i{background:#8ad1b8}
-@media(max-width:800px){.bcGroups{gap:12px}.labstage .bcGroup h3{font-size:14px}.bcDomain{font-size:12px}.bcTasks{grid-template-columns:repeat(2,minmax(0,1fr))}.bcBoard{grid-template-columns:minmax(90px,.65fr) minmax(0,2fr);gap:14px}.bcBarRow{font-size:12px;grid-template-columns:minmax(82px,1.3fr) minmax(50px,1fr) 3.2em}.bcHeat{min-width:700px}.bcControlRow{gap:4px}.bcDots{gap:2px}.bcDomainHead,.bcPlotTitle{gap:5px}}
+@media(max-width:800px){.bcGroups{gap:12px}.labstage .bcGroup h3{font-size:14px}.bcDomain{font-size:12px}.bcTasks{grid-template-columns:repeat(2,minmax(0,1fr))}.bcBoard{grid-template-columns:minmax(90px,.65fr) minmax(0,2fr);gap:14px}.bcBarRow{font-size:12px;grid-template-columns:minmax(82px,1.3fr) minmax(50px,1fr) 3.2em}.bcControlRow{gap:4px}.bcDots{gap:2px}.bcDomainHead,.bcPlotTitle{gap:5px}}
 @media(max-width:520px){.bcGroups{grid-template-columns:1fr 1fr}.bcGroup:last-child{grid-column:1/-1}.bcGroup:last-child .bcDomain{display:inline-flex;width:49%}.bcBoard{grid-template-columns:1fr}.bcSummary{display:flex;gap:15px;flex-wrap:wrap;align-items:center}.bcRate{margin:0}.bcSummary>p{margin:0}.bcDomainHead{display:block}.bcTasks{grid-template-columns:1fr}}
+
+.plainCompare{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,85px);margin:clamp(9px,2vh,24px) 0}
+.plainTitle,.plainRunHead>span{color:#c8d6e1;font:550 clamp(15px,1.33vw,23px)/1.3 var(--font)}
+.plainRows{margin-top:clamp(13px,2.5vh,32px)}.plainBar+.plainBar{margin-top:clamp(13px,2.5vh,32px)}
+.plainBarHead,.plainRunHead{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.plainBarHead>span{font:500 clamp(17px,1.6vw,29px)/1.2 var(--font);color:#dbe7ed}.plainBarHead>b{font:620 clamp(18px,1.85vw,33px)/1.15 var(--font);color:#e6f1f9;letter-spacing:-.035em}
+.plainTrack{height:clamp(9px,1.25vw,19px);background:#283542;margin:8px 0 4px}.plainTrack>i{display:block;height:100%;background:#8cb9df}.plainBar+.plainBar .plainTrack>i{background:#90daba}.plainBar small,.plainPairNote{color:#acbece;font:450 clamp(12px,1.02vw,18px)/1.4 var(--font)}
+.plainPairNote{border-block-start:1px solid #3a4957;margin-top:clamp(10px,1.6vh,18px);padding-top:.65em}
+.plainEvidence{border-inline-start:2px solid #637e90;padding-inline-start:clamp(15px,2.1vw,33px)}.plainEvidence>span{display:block;color:#bacbd6;font:500 clamp(14px,1.32vw,22px)/1.3 var(--font)}
+.plainEvidence>strong{display:block;color:#a0dfc4;font:600 clamp(36px,4vw,70px)/1.18 var(--font);letter-spacing:-.06em;margin:.08em 0}
+.labstage .plainEvidence>p{font:450 clamp(14px,1.22vw,21px)/1.46 var(--font);color:#c1cfd9;margin:.54em 0}.labstage .plainEvidence>.pCi,.labstage .plainEvidence>.rlCI{color:#edf4f8}
+.plainRun{max-width:1120px;width:100%;margin:0 auto}.plainRunHead{margin-bottom:14px}.plainRunHead>strong{font:600 clamp(22px,2.4vw,43px)/1.2 var(--font);color:#a0dfc4;letter-spacing:-.035em}
+.plainSplit{display:flex;width:100%;height:clamp(56px,11vh,105px);gap:3px}.plainSplit>div{min-width:0;display:grid;place-items:center}.plainSplit b{font:600 clamp(21px,2.5vw,43px)/1 var(--font);color:#102129;letter-spacing:-.04em}.plainSplit .ok,.plainLegend .ok{background:#91d6b7}.plainSplit .fail,.plainLegend .fail{background:#e1ae81}.plainSplit .unstarted,.plainLegend .unstarted{background:#a6b4c4}
+.plainLegend{display:flex;gap:12px 25px;justify-content:space-between;margin-top:16px}.plainLegend>div{display:flex;align-items:baseline;gap:8px;color:#d3dee7;font:500 clamp(13px,1.18vw,20px)/1.37 var(--font)}.plainLegend i{display:inline-block;width:10px;height:10px;flex:none}
+.labstage p.plainRunNote{font:400 clamp(14px,1.25vw,21px)/1.5 var(--font);color:#b4c4d1;max-width:72ch;margin:clamp(15px,3vh,35px) 0 0}
+@media(max-width:800px){.plainCompare{gap:13px}.plainEvidence{padding-inline-start:10px}.plainLegend{flex-wrap:wrap;gap:8px 17px}.plainTitle{font-size:14px}}
+@media(max-width:550px){.plainCompare{grid-template-columns:1fr}.plainEvidence>strong{font-size:31px}.plainBar+.plainBar{margin-top:10px}.plainRunHead{gap:6px}.plainRunHead>strong{font-size:20px}}
 </style></head>
 <body>
 
@@ -3332,8 +3351,8 @@ about.notes='At Berkeley I worked with Michael Lustig and Stella Yu on MR recons
     {label:'Checking contrast', title:'Which relaxation time would this measure?', description:'Vary the recovery delay to probe T₁. Vary echo time to probe T₂. A mix-up can produce a smooth, believable curve.', visual:relaxation(), caption:'<b class="aaT1">T₁ recovery</b> and <b class="aaT2">T₂ decay</b> · ideal normalized signals'}
   ];
 
-  lab('The question','Delegating an experiment','From writing code to designing an MR experiment',
-    'People use agents to write code and design prototypes. MR researchers are beginning to ask for pulse sequences and tissue measurements. Which tasks can each model actually do?',
+  lab('The question','Delegating an experiment','Researchers are starting to use agents for MR experiments',
+    'People use agents to write code and design prototypes. Now we ask them to design scans and analyze tissue. We need a common test to know which tasks each model can handle.',
     slideFoot,50,
     'Start with the expectation that a coding assistant can write and test a function. Click “Designing a sequence.” Agent4MR is one published preprint example of agents generating and refining PyPulseq sequences with physics-informed feedback. The gradient is the z waveform read back from our archived radial GRE example, displayed here as a concrete kind of output. It is not offered as a faulty run. Click “Checking contrast.” The T1 curve is recovery after ideal saturation and the T2 curve is transverse decay, each on its own normalized time axis. This is a hypothetical design error, not a diagnosis of that GRE example. How often would an agent notice the wrong measurement? We need tasks with an independently checkable answer.',
     [[agent4MR,'Zaiss et al., Agent4MR'],[sequenceAudit,'Sequence readback and constraints'],[artSource,'Researcher and agent artwork from the MRFoundry manuscript']],
@@ -3431,15 +3450,14 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
  ];
  const labels={seq:'Pulse sequences',hw:'Hardware and fields',recon:'Reconstruction',relax:'Relaxometry and QSM',perf:'Perfusion and CEST',diff:'Diffusion',mrs:'Spectroscopy',fmri:'Functional MRI',stats:'Study design and statistics',write:'Writing and review'};
  const ids=domainGroups.flatMap(g=>g[1]);
- const abbr={seq:'Seq.',hw:'H/W',recon:'Recon.',relax:'Relax.',perf:'Perf.',diff:'Diff.',mrs:'MRS',fmri:'fMRI',stats:'Stats',write:'Writing'};
  const pct=(a,n)=>(100*a/n).toFixed(1)+'%';
  function switcher(el,key,handler){choose(el,key,handler);handler(0);}
  lab('MRI Agent Bench','Core task catalog','What can we ask an MRI agent to deliver?',
  'The public Core suite spans 24 task families in ten domains. Each family defines an output and a way to check it.',
  '88 public data variants · one variant per family in the frozen study · '+source(b.tasks,'Task catalog')+' · '+source(b.data,'Scoring data'),60,
- 'Start with the three columns. They group the ten official domains by the work an MRI researcher does. Pick one domain to show its task families. The model profile tab shows all ten baseline models, tested on the same 24 instances. Each cell contains a small number of cases. A score of 1/1 describes a single observed run. Point out how the same aggregate can hide different profiles, then return to the question of task difficulty.',
+ 'Start with the three columns. They group the ten official domains by the work an MRI researcher does. Pick one domain to show its task families. Open “Compare two models.” Opus and Terra tied overall. Switch from perfusion to relaxometry and the order reverses. Each score describes two fixed cases. The domain selector and comparison-model selector let you inspect a different pair of performances without losing sight of the denominator.',
  [[b.tasks,'Family definitions and deliverables'],[b.results,'Frozen study results']],h=>{
-   h.innerHTML=buttons('bctab',['Task families','Model × domain'])+'<div class="bcBody"></div>';
+   h.innerHTML=buttons('bctab',['Task families','Compare two models'])+'<div class="bcBody"></div>';
    const body=h.querySelector('.bcBody');
    function taxonomy(){
      body.innerHTML='<div class="bcGroups">'+domainGroups.map(([name,group],i)=>'<div class="bcGroup"><h3>'+name+'</h3>'+group.map(id=>'<button class="bcDomain" type="button" data-domainid="'+id+'" aria-pressed="false"><span>'+labels[id]+'</span><span class="bcDots" aria-label="'+b.domains[id].n+' families">'+Array.from({length:b.domains[id].n},()=>'<i></i>').join('')+'</span></button>').join('')+'</div>').join('')+'</div><div class="bcDetail" aria-live="polite"></div>';
@@ -3452,8 +3470,20 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
      select('seq');
    }
    function profile(){
-     const rows=[...b.rows].sort((x,y)=>y.core[0]-x.core[0]||x.name.localeCompare(y.name));
-     body.innerHTML='<div class="bcTableWrap"><table class="bcHeat"><caption>Baseline passes / attempts by domain · 24 Core attempts per model</caption><thead><tr><th scope="col">Model</th>'+ids.map(id=>'<th scope="col"><abbr title="'+labels[id]+'">'+abbr[id]+'</abbr></th>').join('')+'<th scope="col">Total</th></tr></thead><tbody>'+rows.map(row=>'<tr><th scope="row">'+row.name+'</th>'+ids.map(id=>{const [p,n]=row.domain[id];const ratio=p/n;return '<td style="background:rgb('+Math.round(35+15*ratio)+','+Math.round(45+69*ratio)+','+Math.round(62+66*ratio)+')" title="'+row.name+' · '+labels[id]+': '+p+' of '+n+'">' +p+'/'+n+'</td>';}).join('')+'<td class="bcTotal">'+row.core[0]+'/24</td></tr>').join('')+'</tbody></table></div><p class="bcSmall">Denominators reflect the number of families in each domain. Every automated check must pass.</p>';
+     const reference=b.rows.find(r=>r.id==='claude-opus-5-5');
+     const alternatives=b.rows.filter(r=>r.id!==reference.id);
+     const idOrder=['perf','relax',...ids.filter(id=>id!=='perf'&&id!=='relax')];
+     body.innerHTML='<div class="bcCompare"><div class="bcPairFinding" aria-live="polite"></div><div class="bcPairControls"><label>Domain <select data-bc-domain>'+idOrder.map(id=>'<option value="'+id+'">'+labels[id]+'</option>').join('')+'</select></label><label>Compare Opus with <select data-bc-model>'+alternatives.map(r=>'<option value="'+r.id+'">'+r.name+'</option>').join('')+'</select></label></div><div class="bcPairBars" aria-live="polite"></div></div>';
+     const domainSelect=body.querySelector('[data-bc-domain]'),modelSelect=body.querySelector('[data-bc-model]');
+     modelSelect.value='gpt-6.1-terra';
+     function showPair(){
+       const other=alternatives.find(r=>r.id===modelSelect.value),id=domainSelect.value;
+       const subtitle=other.id==='gpt-6.1-terra'?'Both passed 22 of 24 Core tasks. Opus passed both perfusion cases. Terra passed both relaxometry cases.':reference.name+' passed '+reference.core[0]+' of 24 Core tasks. '+other.name+' passed '+other.core[0]+' of 24.';
+       body.querySelector('.bcPairFinding').innerHTML='<h3>'+(other.id==='gpt-6.1-terra'?'They tied overall and missed different tasks.':'How do the two models compare?')+'</h3><p>'+subtitle+'</p>';
+       const n=reference.domain[id][1];
+       body.querySelector('.bcPairBars').innerHTML='<div class="bcPairCount">'+labels[id]+' · '+n+' fixed '+(n===1?'case':'cases')+'</div>'+[reference,other].map(r=>{const p=r.domain[id][0];return '<div class="bcPairRow"><span>'+r.name+'</span><div class="bcTrack"><i style="width:'+100*p/n+'%"></i></div><b>'+p+' / '+n+' passed</b></div>';}).join('');
+     }
+     domainSelect.onchange=showPair;modelSelect.onchange=showPair;showPair();
    }
    switcher(h,'bctab',i=>i?profile():taxonomy());
  });
@@ -3467,13 +3497,12 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
    function draw(){
      const arr=split?'hard':'core',n=[24,30,11][split];
      const rows=b.rows.filter(r=>r[arr]&&r[arr][2]===n).sort((x,y)=>y[arr][arm]-x[arr][arm]||x.name.localeCompare(y.name));
-     const count=rows.reduce((s,r)=>s+r[arr][arm],0),size=rows.length*n;
      const hardRows=b.rows.filter(r=>r.hard),hp=hardRows.reduce((s,r)=>s+r.hard[arm],0),hn=hardRows.reduce((s,r)=>s+r.hard[2],0);
      const cp=b.rows.reduce((s,r)=>s+r.core[arm],0),cn=b.rows.reduce((s,r)=>s+r.core[2],0);
      const armLabel=arm?'With MRFoundry 0.14.0':'Baseline · no skills';
-     const annotation=['10 models × 24 families × one instance each.','3 models × 15 families × two instances. Includes system design.','4 models × 11 multi-stage families × one instance.'][split];
+     const annotation=['One instance per Core family.','Three models tried two instances of every Hard family.','Four models tried one instance of each multi-stage family.'][split];
      const panel=h.querySelector('.bcBoard');
-     panel.innerHTML='<div class="bcSummary"><div class="bcArm">'+armLabel+'</div><div class="bcRate"><small>Core overall</small><b>'+pct(cp,cn)+'</b><span>'+cp+' / '+cn+' passed</span></div><div class="bcRate"><small>Hard overall</small><b>'+pct(hp,hn)+'</b><span>'+hp+' / '+hn+' passed</span></div><p>Hard combines two cohorts with different task coverage.</p></div><div class="bcPlot"><div class="bcPlotTitle"><strong>'+['Core model distribution','Hard · 30-attempt cohort','Hard · 11-attempt cohort'][split]+'</strong><span>Passes / attempts</span></div><p class="bcCohort">'+annotation+'</p><div class="bcBars">'+rows.map(r=>{const [a,s,t]=r[arr],p=arm?s:a;return '<div class="bcBarRow"><span>'+r.name+'</span><div class="bcTrack"><i style="width:'+(100*p/t)+'%"></i></div><b>'+p+'/'+t+'</b></div>';}).join('')+'</div>'+(split?'<p class="bcSmall">This cohort passed '+count+' of '+size+' attempts ('+pct(count,size)+').</p>':'')+'</div>';
+     panel.innerHTML='<div class="bcSummary"><div class="bcArm">'+armLabel+'</div><div class="bcRate"><small>Core overall</small><b>'+pct(cp,cn)+'</b><span>'+cp+' / '+cn+' passed</span></div><div class="bcRate"><small>Hard overall</small><b>'+pct(hp,hn)+'</b><span>'+hp+' / '+hn+' passed</span></div><p>Hard combines two cohorts with different task coverage.</p></div><div class="bcPlot"><div class="bcPlotTitle"><strong>'+['Core model distribution','Hard · all task families','Hard · multi-stage tasks'][split]+'</strong><span>Passed out of '+n+'</span></div><p class="bcCohort">'+annotation+'</p><div class="bcBars">'+rows.map(r=>{const [a,s,t]=r[arr],p=arm?s:a;return '<div class="bcBarRow"><span>'+r.name+'</span><div class="bcTrack"><i style="width:'+(100*p/t)+'%"></i></div><b>'+p+'</b></div>';}).join('')+'</div></div>';
      panel.classList.toggle('bcSkills',!!arm);
    }
    choose(h,'bcsplit',i=>{split=i;draw();});choose(h,'bcarm',i=>{arm=i;draw();});draw();
@@ -3492,15 +3521,37 @@ lab('MRFoundry','One skill in practice','What should the agent hand back with th
 });
 lab('MRFoundry','Matched comparison · skills on / off','Skills raised the pass rate on Core','We tested each model on the same inputs twice, with the same tools and time limit. Only one run had access to the skill package.',
 'Offline maintainer-run study · November 3, 2026 · shared authorship. Hard pools models with different task coverage.',66,
-'Choose Core and read the paired cells. Of the 240 pairs, skills alone passed 39 and the baseline alone passed 13. The net gain is 26 successes, or 10.8 percentage points. Note that diffusion fell from 17/20 to 15/20. Switch to Hard to show its wider uncertainty. The interval crosses zero. The colored cells group outcomes for readability and do not preserve original trial order.',[[study,'Study counts and intervals'],[BEN+'/blob/main/leaderboard/leaderboard.json','Paired trial outcomes']],h=>{
- h.innerHTML='<div class="vizsplit"><div>'+buttons('set',['Core · 240 pairs','Hard · 134 pairs'])+'<div class="pairGrid" style="margin:18px 0"></div><div class="pLegend"></div></div>'+plate('<div class="ey">Pass rate with skills</div><div class="big pRate"></div><p class="pOther"></p><div class="subline"><div class="measure pGain"></div><p class="pCi"></p></div><p class="fine pCaveat"></p>')+'</div>';
- function set(i){const a=V.bench[i?'hard':'core'].all,both=a.A-a.A_only,cols=['#5881a9','#88e8b3','#ffb777','#2d3946'],counts=[both,a.S_only,a.A_only,a.n-both-a.S_only-a.A_only];h.querySelector('.pairGrid').innerHTML=groupedDots(a.n,i?17:24,21,j=>cols[j<both?0:j<both+a.S_only?1:j<both+a.S_only+a.A_only?2:3]);h.querySelector('.pLegend').innerHTML=footLegend(['both passed','skills only','baseline only','neither passed'].map((x,j)=>[cols[j],counts[j]+' '+x]));h.querySelector('.pRate').textContent=pct(a.S/a.n);h.querySelector('.pOther').textContent=a.S+' of '+a.n+' passed with skills, compared with '+a.A+' of '+a.n+' ('+pct(a.A/a.n)+') without.';h.querySelector('.pGain').textContent='+'+(a.diff*100).toFixed(1)+' percentage points';h.querySelector('.pCi').textContent='95% CI '+(a.ci[0]*100).toFixed(1)+' to +'+(a.ci[1]*100).toFixed(1)+' points';h.querySelector('.pCaveat').textContent=i?'The interval includes zero.':'Diffusion fell from 17/20 to 15/20.';animateDots(h);}
- choose(h,'set',set);set(0);
+'Choose Core and compare the two pass rates. Of the 240 pairs, skills alone passed 39 and the baseline alone passed 13. The net gain is 26 successes, or 10.8 percentage points. Note that diffusion fell from 17/20 to 15/20. Switch to Hard to show its wider uncertainty. The interval crosses zero. The paired outcomes show how many tasks changed from fail to pass and how many changed in the other direction.',[[study,'Study counts and intervals'],[BEN+'/blob/main/leaderboard/leaderboard.json','Paired trial outcomes']],h=>{
+
+  h.innerHTML=buttons('set',['Core · 240 pairs','Hard · 134 pairs'])+
+    '<div class="plainCompare"><div class="plainMeasure" aria-label="Pass rates under paired conditions"><div class="plainTitle">Tasks passing every check</div><div class="plainRows"></div><div class="plainPairNote"></div></div>'+
+    '<div class="plainEvidence"><span>Paired change in pass rate</span><strong class="pGain"></strong><p class="pCi"></p><p class="pCaveat"></p></div></div>';
+  function set(i){
+    const a=V.bench[i?'hard':'core'].all;
+    h.querySelector('.plainRows').innerHTML=[['Without skills',a.A,''],['With MRFoundry',a.S,'pRate']].map(([name,n,cls])=>
+      '<div class="plainBar"><div class="plainBarHead"><span>'+name+'</span><b class="'+cls+'">'+pct(n/a.n)+'</b></div><div class="plainTrack"><i style="width:'+(100*n/a.n)+'%"></i></div><small>'+n+' of '+a.n+' runs passed</small></div>').join('');
+    h.querySelector('.plainPairNote').textContent='Only the skills run passed in '+a.S_only+' pairs. Only the baseline passed in '+a.A_only+'.';
+    h.querySelector('.pGain').textContent='+'+(a.diff*100).toFixed(1)+' pp';
+    const ci=a.ci.map(x=>(x<0?'−':'+')+Math.abs(100*x).toFixed(1));
+    h.querySelector('.pCi').textContent='95% CI '+ci[0]+' to '+ci[1]+' percentage points';
+    h.querySelector('.pCaveat').textContent=i?'The interval includes zero. Models covered different Hard tasks.':'Diffusion passes fell from 17 of 20 runs to 15 of 20.';
+  }
+  choose(h,'set',set);set(0);
 });
 lab('MRFoundry','Latest evaluation · December 7','How often does an agent with MRFoundry finish the job?','Qwen3.8-27B with MRFoundry passed 131 of 236 new instances across eight familiar task types. An unsuccessful run can have more than one explanation.',
 'Latest public evaluation · new instances of familiar types · one model and agent loop · '+source(FOU+'/pull/37','Run accounting'),55,
 'This is an absolute result for the agent with skills in the latest study. It answers a different question from the matched skills-on versus skills-off experiment. Count all 236 scheduled runs. In 57 attempts the server connection closed before the first model turn. Of the remaining 179, 131 passed and 48 did not. Report the full denominator. A failed workflow by itself does not diagnose a lack of MRI understanding.',[[FOU+'/pull/37','Study counts and documented server failures']],h=>{
- h.innerHTML='<div class="vizsplit">'+plate(eye('236 scheduled runs')+groupedDots(236,22,18,j=>j<131?'#88dfb8':j<179?'#ffb777':'#526073')+footLegend([['#88dfb8','131 passed'],['#ffb777','48 started and did not pass'],['#526073','57 ended before a model turn']]))+'<div><div class="big">55.5<small>%</small></div><p>passed all required checks</p><div class="subline"><p>Transport failures count in the overall rate. They tell us about reliability of the system, separately from the model’s decisions.</p></div></div></div>';animateDots(h);
+
+  const outcomes=[
+    ['Passed all checks',131,'ok'],
+    ['Started and did not pass',48,'fail'],
+    ['Connection closed before the first model turn',57,'unstarted']
+  ];
+  h.innerHTML='<div class="plainRun"><div class="plainRunHead"><span>236 scheduled runs</span><strong>55.5% passed</strong></div>'+
+    '<div class="plainSplit" role="img" aria-label="Of 236 scheduled runs, 131 passed, 48 started and did not pass, and 57 ended before the first model turn.">'+
+    outcomes.map(([label,n,key])=>'<div class="'+key+'" style="flex:'+n+'"><b>'+n+'</b></div>').join('')+'</div>'+
+    '<div class="plainLegend">'+outcomes.map(([label,n,key])=>'<div><i class="'+key+'"></i><span>'+label+'</span></div>').join('')+'</div>'+
+    '<p class="plainRunNote">The pass rate includes all 236 scheduled runs. In 57 of them, the connection closed before the model could take a turn.</p></div>';
 });
 lab('MR Gym','Why build a training environment?','Knowing the limit and choosing the next action are different skills','A pulse-sequence checker can flag a ramp that is too steep. The agent still has to decide how to change the sequence while meeting the timing request.',
 'Waveform from a public Pulseq export · separate Qwen3.8-27B sequence evaluation · '+source(evidence+'/sequence','Waveform')+' · '+source(FOU+'/pull/37','Task outcomes'),55,
@@ -3542,11 +3593,20 @@ lab('MR Gym','Learning from the scanner','How does scanner feedback change the m
  curves.forEach((a,k)=>{s+='<polyline data-ink pathLength="1" fill="none" stroke="'+cols[k]+'" stroke-width="3.2" points="'+a.map((v,i)=>x(i)+','+y(v/den[i])).join(' ')+'"/>';});h.innerHTML='<div class="vizsplit"><div>'+eye('Development pass rate · NoWrap')+svgBox(614,288,s,'Development pass rates by optimizer step')+footLegend([[cols[0],'Level 1 · method given'],[cols[1],'Level 2 · method withheld']])+'</div><div>'+eye('Run v17')+'<h3>Reward becomes a training signal.</h3>'+info('Step 60, development','62/64 passes on Level 1 and 18/64 on Level 2.')+'<p>Does the gain survive on objects held out from training?</p></div></div>';drawInk(h);
 });
 lab('MR Gym','Exploratory reinforcement learning','Practice improved one geometry task on unseen objects','We used each episode’s pass/fail reward to train Qwen3.8-27B with GRPO and LoRA for 60 steps. We then tested the updated policy on 48 unseen objects, twice per object.',
-'Run v17 · engine 0.2.0 · grouped episode counts. The December baseline used engine 0.3.0. Cross-task transfer remains an open question.',65,
+'Run v17 · engine 0.2.0 · paired test episodes. The December baseline used engine 0.3.0. Cross-task transfer remains an open question.',65,
 'Start with the harder level, whose prompt withholds the method. Read five successes before training and twenty-one after training. That is a 16.7-point gain on the same unseen objects, with a 95% interval from +7.0 to +26.3. On the practice level, passes rose from 47 to 79. Two of four runs met the gain criterion on a level that withholds the method. A second task yielded no confirmed gain in four runs, including two stopped early. These are exploratory within-engine findings.',[[train,'Training data, intervals and replications']],h=>{
- h.innerHTML=buttons('rl',['Level 2 · method withheld','Level 1 · method given'])+'<div class="vizsplit"><div class="trialgroup"></div>'+plate(eye('Paired change in pass rate')+'<div class="big delta"></div><p class="rlCI"></p><div class="subline"><p>Two of four runs met the gain criterion on a level that withheld the method. A second task yielded no confirmed gain.</p></div>')+'</div>';
- function set(i){const a=i?47:5,b=i?79:21;h.querySelector('.trialgroup').innerHTML=[a,b].map((v,k)=>'<div>'+eye(k?'After RL':'Before RL')+'<div class="badgevalue">'+v+' / 96</div>'+groupedDots(96,8,19,j=>j<v?(k?'#83e4b4':'#81b8ee'):'#2d3946')+'</div>').join('');h.querySelector('.delta').innerHTML=(i?'+33.3':'+16.7')+'<small> pp</small>';h.querySelector('.rlCI').textContent=i?'95% CI +22.0 to +44.7 points':'95% CI +7.0 to +26.3 points';animateDots(h);}
- choose(h,'rl',set);set(0);
+
+  h.innerHTML=buttons('rl',['Level 2 · method withheld','Level 1 · method given'])+
+    '<div class="plainCompare"><div class="plainMeasure"><div class="plainTitle">Passes on the same 96 test episodes</div><div class="plainRows"></div></div>'+
+    '<div class="plainEvidence"><span>Paired change in pass rate</span><strong class="delta"></strong><p class="rlCI"></p><p>Two of four runs met the gain criterion on a level that withheld the method. A second task yielded no confirmed gain.</p></div></div>';
+  function set(i){
+    const before=i?47:5,after=i?79:21;
+    h.querySelector('.plainRows').innerHTML=[['Before training',before],['After training',after]].map(([name,n])=>
+      '<div class="plainBar"><div class="plainBarHead"><span>'+name+'</span><b>'+n+' / 96</b></div><div class="plainTrack"><i style="width:'+(100*n/96)+'%"></i></div><small>'+pct(n/96)+' passed</small></div>').join('');
+    h.querySelector('.delta').textContent=(i?'+33.3':'+16.7')+' pp';
+    h.querySelector('.rlCI').textContent=i?'95% CI +22.0 to +44.7 percentage points':'95% CI +7.0 to +26.3 percentage points';
+  }
+  choose(h,'rl',set);set(0);
 });
 const last=retain(2,55,'Discussion');
 last.html='<div class="closing-layout"><div class="hero"><h2 class="closingQuestion">What would earn your trust on the next scan?</h2><div class="loopSummary"><div>'+link(BEN,'MRI Agent Bench')+'<span>Can we detect a wrong result?</span></div><div>'+link(FOU,'MRFoundry')+'<span>Can expert checks help the same agent?</span></div><div>'+link(GYM,'MR Gym')+'<span>Can the model learn from the checks?</span></div></div><div class="meta">Open experiment · Does scanner training transfer to independent MRI research tasks?</div></div><div class="eraFinalPlot eraCoverPanel"><div class="eraInstrument"><div><p class="eraEy">Back to the first pulse sequence</p><h2>What should the agent verify before the next scan?</h2></div></div>'+sequenceTiming()+'<p class="eraSource">Programmed gradient echo · '+source(eraAudit,'Sequence audit')+'</p></div></div>';
