@@ -733,6 +733,13 @@
 .qmRulerLine b{font-variant-numeric:tabular-nums;color:#e8f0f6}.qmRulerTrack{height:18px;position:relative;background:linear-gradient(transparent 48%,#536572 48%,#536572 55%,transparent 55%)}.qmBand,.qmDot{position:absolute;display:block}.qmBand{height:100%;background:#496e59}.qmDot{width:10px;height:10px;top:50%;border-radius:50%;transform:translate(-50%,-50%);background:#d4fbe3;border:1px solid #11201b}.qmDot.outside{background:#f3af79}
 .qmVerdict{border-top:1px solid #334758;padding-top:.65em;color:#cbdde6;font:500 clamp(13px,1.12vw,20px)/1.4 var(--font)}.qmHost .buttons{margin:0}
 @media(max-width:800px){.qmView,.qmScore{grid-template-columns:1fr;gap:12px}.labstage.qmHost{display:flex}.qmFig img{height:14vh}.qmFilm.two .qmFig img{height:16vh}.qmRegion .qmFig img{max-height:14vh}.qmRegion{grid-template-columns:minmax(60px,.32fr) 1fr}.qmHost h3{font-size:20px}.qmRuleRange,.qmRulerLine{margin:5px 0}.qmRulerLine{grid-template-columns:minmax(100px,.85fr) 1fr auto}}
+.qmScoreV2{grid-template-columns:minmax(0,1fr) minmax(0,1.19fr);column-gap:clamp(24px,4vw,76px);row-gap:clamp(10px,2.6vh,28px)}
+.qmTruth{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center;gap:clamp(12px,1.7vw,27px)}.qmTruth .qmFig img{height:clamp(120px,23vh,230px);background:transparent}.qmTruth .qmFig figcaption{color:#a8bdca;font:460 clamp(11px,.94vw,17px)/1.4 var(--font)}
+.qmKey{color:#aac4d5;font:530 clamp(14px,1.19vw,20px)/1.3 var(--font)}.qmTruth strong{display:block;margin:.07em 0 .13em;color:#f3f8fb;font:590 clamp(30px,3.4vw,59px)/1.14 var(--font);font-variant-numeric:tabular-nums;letter-spacing:-.045em}.qmTruth strong small,.qmEstimate strong small{font-size:.53em;letter-spacing:0}.labstage .qmTruth p,.labstage .qmRead .qmSetting,.labstage .qmTolerance{font:440 clamp(13px,1.12vw,19px)/1.46 var(--font);color:#b8cedd;margin:0}
+.qmRead h3{margin:0 0 .25em;color:#e7f0f5;font:580 clamp(20px,1.88vw,32px)/1.2 var(--font)}.labstage .qmRead .qmSetting{margin:0 0 .9em}
+.qmEstimate{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(max-content,.82fr) minmax(max-content,.79fr);align-items:baseline;gap:clamp(7px,1vw,17px);padding:.59em 0;border-top:1px solid #354654;font:500 clamp(14px,1.22vw,22px)/1.28 var(--font);color:#d6e3ed}.qmEstimate strong{color:#edf5fa;font-size:1.25em;letter-spacing:-.025em;font-variant-numeric:tabular-nums}.qmEstimate b{font-size:.85em;text-align:right}.qmWithin{color:#a5e0c2}.qmOutside{color:#ffc08b}.labstage .qmTolerance{margin-top:.62em;color:#c6d4df}.qmTolerance b{color:#e9f3f7}
+.qmScoreV2 .qmVerdict{grid-column:1 / -1;color:#d6e6ee;font:490 clamp(14px,1.22vw,21px)/1.45 var(--font);margin:0;padding-top:.72em}
+@media(max-width:800px){.qmScoreV2{grid-template-columns:1fr;gap:13px}.qmTruth{grid-template-columns:minmax(85px,.34fr) 1fr;max-width:500px}.qmTruth .qmFig img{height:90px}.qmTruth strong{font-size:29px}.qmEstimate{gap:6px;font-size:14px}.qmRead h3{font-size:20px}.qmScoreV2 .qmVerdict{margin:4px 0;line-height:1.3}}
 
 .fryGrid,.fryFiles,.fryRun{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(22px,3.4vw,60px)}
 .fryMap{position:relative;isolation:isolate;width:100%;height:clamp(235px,39vh,370px);background:radial-gradient(ellipse at center,rgba(45,95,128,.18),transparent 72%)}
@@ -779,6 +786,12 @@
 @media(max-width:620px){.meBridge,.meTrain{grid-template-columns:1fr;gap:14px}.meBridge section+section{padding-top:8px}.meImages figure img,.meUnknown{height:68px}.meImages{min-height:68px}.labstage .meBridge h3{margin:4px 0 7px}.labstage .meBridge p{margin:3px 0}.meUpdate{padding:8px 0 0;border-left:none;border-top:1px solid #587083}.meReadTrial{gap:.25em .6em}.meAttempts{margin:9px 0}.meFinalPair{margin:6px 0}.meFinalPair img{height:80px}}
 .eraRoad .eraCardArt{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
 .eraRoad .eraCardArt>img,.eraRoad .eraMiniPair{width:100%;height:100%;min-height:0}
+
+.bcFreePair .bcPairControls{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,1.15vw,19px);align-items:end}
+.bcFreePair .bcPairControls label{display:grid;gap:4px;min-width:0;color:#bfceda;font-weight:550}.bcFreePair .bcPairControls select{width:100%;min-width:0;min-height:34px}
+.bcFreePair .bcSwap{font:550 clamp(12px,1.02vw,17px) var(--font);min-height:34px;padding:5px 10px;color:#c9ddeb;background:#172631;border:1px solid #496071;border-radius:5px;cursor:pointer}
+.bcFreePair .bcSwap:hover,.bcFreePair .bcSwap:focus-visible{outline:2px solid #82c8ec;outline-offset:1px}
+@media(max-width:650px){.bcFreePair .bcPairControls{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.bcFreePair .bcPairControls label:last-child{grid-column:1/-1;display:flex;align-items:center;gap:7px}.bcFreePair .bcPairControls label:last-child select{width:auto}.bcFreePair .bcSwap{padding-inline:6px}}
 </style>
 </head>
 <body>
@@ -3459,7 +3472,7 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
         const body=h.querySelector('.qmView');
         body.innerHTML=i?
           qBody('What the agent must return','Map T₂ and the local pulse strength, which also affects the echoes. Report mean T₂ in each marked region.',
-            'Submit code that can repeat the measurement, plus a figure and a report of checks and limitations.')+
+            'Submit the program that made the maps. The grader will run it on another scan. Include a figure and a report of checks and limitations.')+
           '<div class="qmVisual"><div class="qmFilm two">'+qFig('t2map','Reference T2 map for the scanned slice','T₂ · 0–250 ms')+qFig('b1map','Reference transmit field scale for the same slice','B₁ scale · 0–1.2')+'</div><p>Maps from the benchmark reference program. B₁ measures local pulse strength.</p></div>':
           qBody('What the agent gets','In its sandbox, the agent can write and run code. It gets images of successive echoes, their timing and a map marking five regions.',
             'The grader keeps the true values outside the sandbox.')+
@@ -3467,30 +3480,32 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
       });
     });
   const qResults=[
-    {file:'public',label:'Supplied scan',truth:75.86,low:73.58,high:78.14,reference:75.82,fixed:75.82,range:[64,83],
-     protocol:'We test the grader with two programs. One reads the scan settings. We deliberately fix the settings in the other.',
-     result:'Both programs pass on the supplied scan.'},
-    {file:'hidden',label:'Unseen scan',truth:52.04,low:50.48,high:53.60,reference:52.06,fixed:41.21,range:[38,56],
-     protocol:'The grader changes the object, the echo timing and the pulse angle. The fixed-settings program still uses the first scan’s values.',
-     result:'The reference passes all 18 checks. The fixed-settings control fails five hidden checks.'}
+    {file:'public',label:'Supplied scan',truth:75.859704,reference:75.815305,fixed:75.815305,
+     settings:'Both programs use the right timing for this scan.',
+     result:'Both programs pass this regional check. Now rerun them on the unseen scan.'},
+    {file:'hidden',label:'Unseen scan',truth:52.043563,reference:52.062973,fixed:41.206416,
+     settings:'The new scan has different echo timing and a different refocusing angle.',
+     result:'The first program passes all 18 checks. The fixed-settings program fails five on the unseen scan.'}
   ];
-  function qRuler(row){
-    const x=v=>4+(v-row.range[0])/(row.range[1]-row.range[0])*92;
-    const line=(label,val,fault)=>'<div class="qmRulerLine"><span>'+label+'</span><div class="qmRulerTrack"><i class="qmBand" style="left:'+x(row.low)+'%;width:'+(x(row.high)-x(row.low))+'%"></i><i class="qmDot '+(fault?'outside':'')+'" style="left:'+x(val)+'%"></i></div><b>'+val.toFixed(2)+' ms</b></div>';
-    return '<div class="qmCompare" aria-label="Region one mean T2 compared to its accepted range"><div class="qmRuleTitle">Region 1 mean T₂</div><div class="qmRuleRange"><i></i> Accepted range &nbsp;<b>'+row.low.toFixed(2)+'–'+row.high.toFixed(2)+' ms</b></div>'+
-      line('Reads scan settings',row.reference,false)+line('Uses fixed settings',row.fixed,row.file==='hidden')+
-      '<div class="qmVerdict">'+row.result+'</div></div>';
+  function regionEstimate(label, value, truth){
+    const pass=Math.abs(value/truth-1)<=0.03;
+    return '<div class="qmEstimate"><span>'+label+'</span><strong>'+value.toFixed(2)+' <small>ms</small></strong><b class="'+(pass?'qmWithin':'qmOutside')+'">'+(pass?'✓ Within 3%':'× Outside 3%')+'</b></div>';
   }
-  lab('MRI Agent Bench','How the task gets a score','A second scan exposes code that uses fixed settings',
-    'The grader reruns the submitted code on a scan the agent never saw. The submission passes only if all 18 checks succeed.',
-    source(qFiles+'/VALIDATION.md','Reference and fault controls')+' · '+source(qArchive,'Frozen measurements and grades'),75,
-    'Both programs run successfully. The benchmark author deliberately made one program reuse the initial echo spacing and refocusing angle. It is a negative control for the grader, not an output attributed to an agent. Before changing the scan, ask what happens if the submitted program keeps using the first scan’s settings. Start on the supplied case. In the highlighted region both programs measure 75.82 ms, against truth 75.86 ms. Switch to the held-out case. Truth in this new region is 52.0436 ms. The 3% rule corresponds to 50.48 to 53.60 ms. The reference yields 52.06 ms; the fixed-settings control yields 41.21 ms, about 21% low. The same 3% limit applies to each regional mean. Other checks cover voxel-level T2 errors, low-transmit regions, B1 accuracy, map geometry, deliverables, public reproducibility and report consistency. Controls demonstrate what the grader detects. Actual model results follow separately.',
-    [[qFiles+'/code/grade_t2epg.py','Independent scoring rules'],[qArchive,'Archived grades and fault-control records']],h=>{
+  lab('MRI Agent Bench','How the task gets a score','Why does this measurement task ask for code?',
+    'The agent submits its maps and the program that made them. With the program, the grader can repeat the measurement on a new scan with different settings.',
+    'Two benchmark test programs · '+source(qFiles+'/code/grade_t2epg.py','Scoring rules')+' · '+source(qArchive,'Frozen measurements'),75,
+    'Point to the marked region. The simulator knows the T2 value assigned to every voxel before noise was added. The ground truth here is the mean over the full three-dimensional region. The colored outline shows one slice. We ask a program to estimate that one number from noisy echoes. The benchmark designers allow 3% relative error for each regional mean. This tolerance was specified in advance. It is not a confidence interval or a universal MRI standard. Start with the supplied scan, where both programs estimate 75.82 ms. Switch to the unseen scan: the new object has a true regional mean of 52.04 ms. The estimate from the program that reads the current scan settings is 52.06 ms. Reusing the original settings gives 41.21 ms, about 21% low. Both calculations are benchmark controls: the author deliberately fixed the settings in the second program. We use the controls to demonstrate the grader. This one region illustrates one of the rules. A complete submission passes only if it meets all 18 checks, including reproducibility, map and regional accuracy, file geometry and report consistency.',
+    [[qFiles+'/code/generate.py','How the phantom and noisy echoes are generated'],[qFiles+'/code/grade_t2epg.py','Thresholds, rerun and scoring rules'],[qArchive,'Archived outputs of the two test programs']],h=>{
       h.classList.add('qmHost');
-      h.innerHTML=buttons('qmcase',['Supplied scan','Rerun on an unseen scan'])+'<div class="qmScore" aria-live="polite"></div>';
+      h.innerHTML=buttons('qmcase',['Supplied scan','Rerun on an unseen scan'])+'<div class="qmScore qmScoreV2" aria-live="polite"></div>';
       trace(h,'qmcase',i=>{
-        const row=qResults[i];
-        h.querySelector('.qmScore').innerHTML='<div class="qmRegion">'+qFig('region-'+row.file,row.label+' region mask with the first region highlighted','Region 1 of 5')+'<div><h3>'+row.label+'</h3><p>'+row.protocol+'</p><small>Each regional mean must be within <b>3%</b> of its true value.</small></div></div>'+qRuler(row);
+        const r=qResults[i];
+        h.querySelector('.qmScore').innerHTML='<div class="qmTruth">'+qFig('region-'+r.file,r.label+' region mask with region one highlighted','Region 1 · one slice shown')+
+          '<div><span class="qmKey">Known mean T₂</span><strong>'+r.truth.toFixed(2)+' <small>ms</small></strong><p>The simulator sets the tissue values before adding noise to the echoes.</p></div></div>'+
+          '<div class="qmRead"><h3>What each program estimated</h3><p class="qmSetting">'+r.settings+'</p>'+
+          regionEstimate('Reads this scan’s settings',r.reference,r.truth)+regionEstimate('Uses the first scan’s settings',r.fixed,r.truth)+
+          '<p class="qmTolerance">For each region, the estimate must be within <b>3%</b> of its known mean.</p></div>'+
+          '<p class="qmVerdict">'+r.result+'</p>';
       });
     });
 }
@@ -3509,10 +3524,12 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
  lab('MRI Agent Bench','Core task catalog','What can we ask an MRI agent to deliver?',
  'The public Core suite spans 24 task families in ten domains. Each family defines an output and a way to check it.',
  '88 public data variants · one variant per family in the frozen study · '+source(b.tasks,'Task catalog')+' · '+source(b.data,'Scoring data'),60,
- 'Start with the three columns. They group the ten official domains by the work an MRI researcher does. Pick one domain to show its task families. Open “Compare two models.” Opus and Terra tied overall. Switch from perfusion to relaxometry and the order reverses. Each score describes two fixed cases. The domain selector and comparison-model selector let you inspect a different pair of performances without losing sight of the denominator.',
+ 'Start with the three columns. They group the ten official domains by the work an MRI researcher does. Pick one domain to show its task families. Open “Compare two models.” Opus and Terra tied overall. Switch from perfusion to relaxometry and the order reverses. In each of those two domains, each model saw two fixed cases. Choose any two models and a domain to compare them on the same baseline tasks. The bars show passes out of the number of cases attempted.',
  [[b.tasks,'Family definitions and deliverables'],[b.results,'Frozen study results']],h=>{
    h.innerHTML=buttons('bctab',['Task families','Compare two models'])+'<div class="bcBody"></div>';
-   const body=h.querySelector('.bcBody');
+const body=h.querySelector('.bcBody');
+   let catalogDomain='seq', comparisonDomain='perf';
+   const pair=['claude-opus-5-5','gpt-6.1-terra'];
    function taxonomy(){
      body.innerHTML='<div class="bcGroups">'+domainGroups.map(([name,group],i)=>'<div class="bcGroup"><h3>'+name+'</h3>'+group.map(id=>'<button class="bcDomain" type="button" data-domainid="'+id+'" aria-pressed="false"><span>'+labels[id]+'</span><span class="bcDots" aria-label="'+b.domains[id].n+' families">'+Array.from({length:b.domains[id].n},()=>'<i></i>').join('')+'</span></button>').join('')+'</div>').join('')+'</div><div class="bcDetail" aria-live="polite"></div>';
      function select(id){
@@ -3520,24 +3537,48 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
        const domain=b.domains[id];
        body.querySelector('.bcDetail').innerHTML='<div class="bcDomainHead"><strong>'+labels[id]+'</strong><span>'+domain.n+' '+(domain.n===1?'family':'families')+' · '+domain.variants+' data variants</span></div><div class="bcTasks">'+domain.tasks.map(t=>'<span><b>'+t.id+'</b> '+t.title+'</span>').join('')+'</div>';
      }
-     body.querySelectorAll('.bcDomain').forEach(x=>x.onclick=()=>select(x.dataset.domainid));
-     select('seq');
+     body.querySelectorAll('.bcDomain').forEach(x=>x.onclick=()=>{catalogDomain=x.dataset.domainid;comparisonDomain=catalogDomain;select(catalogDomain);});
+     select(catalogDomain);
    }
    function profile(){
-     const reference=b.rows.find(r=>r.id==='claude-opus-5-5');
-     const alternatives=b.rows.filter(r=>r.id!==reference.id);
-     const idOrder=['perf','relax',...ids.filter(id=>id!=='perf'&&id!=='relax')];
-     body.innerHTML='<div class="bcCompare"><div class="bcPairFinding" aria-live="polite"></div><div class="bcPairControls"><label>Domain <select data-bc-domain>'+idOrder.map(id=>'<option value="'+id+'">'+labels[id]+'</option>').join('')+'</select></label><label>Compare Opus with <select data-bc-model>'+alternatives.map(r=>'<option value="'+r.id+'">'+r.name+'</option>').join('')+'</select></label></div><div class="bcPairBars" aria-live="polite"></div></div>';
-     const domainSelect=body.querySelector('[data-bc-domain]'),modelSelect=body.querySelector('[data-bc-model]');
-     modelSelect.value='gpt-6.1-terra';
+     const models=new Map(b.rows.map(row=>[row.id,row]));
+     const options=[...b.rows].sort((a,b)=>a.name.localeCompare(b.name)).map(row=>'<option value="'+row.id+'">'+row.name+'</option>').join('');
+     const domains=ids.map(id=>'<option value="'+id+'">'+labels[id]+'</option>').join('');
+     body.innerHTML='<div class="bcCompare bcFreePair"><div class="bcPairFinding" aria-live="polite"></div><div class="bcPairControls"><label>First model<select data-bc-first>'+options+'</select></label><button type="button" class="bcSwap" data-bc-swap aria-label="Swap the first and second models">⇄ Swap</button><label>Second model<select data-bc-second>'+options+'</select></label><label>MRI domain<select data-bc-domain>'+domains+'</select></label></div><div class="bcPairBars"></div></div>';
+     const selectors=[body.querySelector('[data-bc-first]'),body.querySelector('[data-bc-second]')];
+     const domainSelector=body.querySelector('[data-bc-domain]');
      function showPair(){
-       const other=alternatives.find(r=>r.id===modelSelect.value),id=domainSelect.value;
-       const subtitle=other.id==='gpt-6.1-terra'?'Both passed 22 of 24 Core tasks. Opus passed both perfusion cases. Terra passed both relaxometry cases.':reference.name+' passed '+reference.core[0]+' of 24 Core tasks. '+other.name+' passed '+other.core[0]+' of 24.';
-       body.querySelector('.bcPairFinding').innerHTML='<h3>'+(other.id==='gpt-6.1-terra'?'They tied overall and missed different tasks.':'How do the two models compare?')+'</h3><p>'+subtitle+'</p>';
-       const n=reference.domain[id][1];
-       body.querySelector('.bcPairBars').innerHTML='<div class="bcPairCount">'+labels[id]+' · '+n+' fixed '+(n===1?'case':'cases')+'</div>'+[reference,other].map(r=>{const p=r.domain[id][0];return '<div class="bcPairRow"><span>'+r.name+'</span><div class="bcTrack"><i style="width:'+100*p/n+'%"></i></div><b>'+p+' / '+n+' passed</b></div>';}).join('');
+       const [first,second]=pair.map(id=>models.get(id));
+       const [p,n]=first.domain[comparisonDomain],q=second.domain[comparisonDomain][0];
+       const domain=labels[comparisonDomain];
+       const sameTotal=first.core[0]===second.core[0];
+       let title;
+       if(p===q)title='Both models passed '+p+' of '+n+' in this domain.';
+       else if(sameTotal)title='The models tie overall. '+(p>q?first.name:second.name)+' passes more cases here.';
+       else title=(p>q?first.name:second.name)+' passes more cases in this domain.';
+       const total=sameTotal
+         ? 'Each model passed '+first.core[0]+' of the same '+first.core[2]+' Core cases overall.'
+         : 'Across all '+first.core[2]+' Core cases, '+first.name+' passed '+first.core[0]+' and '+second.name+' passed '+second.core[0]+'.';
+       selectors.forEach((sel,i)=>{sel.value=pair[i];});
+       domainSelector.value=comparisonDomain;
+       const finding=body.querySelector('.bcPairFinding');
+       finding.innerHTML='<h3>'+title+'</h3><p>'+total+'</p>';
+       body.querySelector('.bcPairBars').innerHTML='<div class="bcPairCount">'+domain+' · '+n+' fixed '+(n===1?'case':'cases')+' per model · baseline without skills</div>'+[first,second].map(row=>{
+         const passed=row.domain[comparisonDomain][0];
+         return '<div class="bcPairRow"><span>'+row.name+'</span><div class="bcTrack" aria-hidden="true"><i style="width:'+100*passed/n+'%"></i></div><b>'+passed+' / '+n+' passed</b></div>';
+       }).join('');
      }
-     domainSelect.onchange=showPair;modelSelect.onchange=showPair;showPair();
+     function swap(){
+       [pair[0],pair[1]]=[pair[1],pair[0]];
+       showPair();
+     }
+     selectors.forEach((sel,i)=>{sel.onchange=()=>{
+       if(sel.value===pair[1-i])swap();
+       else{pair[i]=sel.value;showPair();}
+     };});
+     body.querySelector('[data-bc-swap]').onclick=swap;
+     domainSelector.onchange=()=>{comparisonDomain=domainSelector.value;catalogDomain=comparisonDomain;showPair();};
+     showPair();
    }
    switcher(h,'bctab',i=>i?profile():taxonomy());
  });
