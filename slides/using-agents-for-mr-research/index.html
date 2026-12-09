@@ -839,16 +839,13 @@
 .comPeople img{width:clamp(125px,17vw,240px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #233443}
 @media(max-width:720px){.comPeople img{width:76px}}
 </style>
-<style>
-.labstage.cxHost{justify-content:center;align-items:stretch;gap:clamp(8px,1.7vh,22px)}.cxHost .buttons{margin:0}
-.cxStudyBody{width:100%;display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.13fr);align-items:center;gap:clamp(20px,4.5vw,84px)}
-.cxHost h3{color:#edf2f5;font:580 clamp(22px,2.25vw,41px)/1.08 var(--font);letter-spacing:-.035em;margin:0 0 .45em}.labstage .cxCopy p{color:#c3d7e3;font:440 clamp(15px,1.46vw,25px)/1.4 var(--font);margin:0}.cxCopy b{color:#edf5f8}.labstage .cxCopy .cxVerdict{margin-top:.85em;padding-top:.65em;border-top:1px solid #486071;font-size:clamp(12px,1.1vw,19px);color:#adc6d4}
-.cxHost figure{min-width:0;margin:0}.cxHost figcaption,.labstage .cxIntervals>p{color:#a8bfce;font:450 clamp(12px,1vw,18px)/1.35 var(--font);margin:.65em 0 0}
-.cxScanGrid{width:max-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:auto repeat(2,minmax(0,clamp(58px,15vh,158px)));gap:clamp(3px,.7vh,9px) clamp(5px,1.2vw,21px);align-items:center;text-align:center}.cxScanGrid b,.cxScanGrid strong{color:#c6d9e1;font:550 clamp(12px,1.15vw,20px)/1.2 var(--font)}.cxScanGrid strong{text-align:right}.cxScanGrid img,.cxMissing{height:clamp(58px,15vh,158px);width:100%;display:block;object-fit:contain}.cxMissing{display:grid;place-items:center;box-sizing:border-box;border:1px dashed #678092;color:#b5cad6;font:440 clamp(12px,1.03vw,18px)/1.1 var(--font)}.cxScans figcaption{text-align:center}
-.cxIntervals{padding:clamp(10px,1.7vw,30px);background:#101b25;border-radius:10px}.cxIntervals h3{font-size:clamp(16px,1.55vw,29px);margin:0}.cxIntervals h3 small{font-size:.72em;font-weight:440;color:#b7cbd9}.labstage .cxIntervals>p{margin:.2em 0 1em}
-.cxRowHead{display:flex;justify-content:space-between;align-items:baseline;gap:5px}.cxRowHead strong,.cxRowHead span{font:560 clamp(11px,1.11vw,20px)/1.26 var(--font);color:#d4e2e9}.cxRowHead span{font-weight:450;font-size:clamp(11px,.96vw,17px);white-space:nowrap;color:#a6bdcd}
-.cxScale{position:relative;height:clamp(24px,3.6vh,42px);border-bottom:1px solid #364957}.cxZero{position:absolute;left:90%;height:100%;border-left:1px dashed #9bb0bb}.cxInterval{position:absolute;top:53%;height:4px;color:#83dec2;background:currentColor}.cxInvalid .cxInterval{color:#efa875}.cxInterval:before,.cxInterval:after{content:'';height:10px;position:absolute;top:-3px;border-left:2px solid currentColor}.cxInterval:after{right:0}.cxCenter{display:block;position:absolute;top:50%;transform:translate(-50%,-50%);width:12px;height:12px;border:2px solid #101b25;border-radius:50%;background:currentColor;box-sizing:content-box}.cxEstimate+.cxEstimate{margin-top:clamp(8px,1.5vh,17px)}.cxTicks{position:relative;height:1.1em;color:#adbfca;font:470 clamp(11px,.95vw,16px)/1.1 var(--font)}.cxTicks span{position:absolute;transform:translateX(-50%);top:.2em}
-@media(max-width:800px){.cxStudyBody{grid-template-columns:1fr;gap:10px}.labstage.cxHost{gap:7px}.cxHost h3{font-size:20px}.labstage .cxCopy p{font-size:14px}.labstage .cxCopy .cxVerdict{font-size:12px;margin-top:.42em;padding-top:.35em}.cxScanGrid{grid-template-columns:auto repeat(2,54px)}.cxScanGrid img,.cxMissing{height:54px}.cxIntervals{padding:10px}.cxScans figcaption,.cxIntervals figcaption{margin-top:4px}}
+<style>.labstage.spHost{justify-content:center;align-items:stretch;gap:clamp(10px,2.1vh,22px)}.spHost .buttons{margin:0}
+.spExample{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1.55fr);gap:clamp(22px,3.4vw,55px);align-items:center}
+.spText h3{font:590 clamp(21px,2.12vw,38px)/1.1 var(--font);letter-spacing:-.034em;color:#edf4f8;margin:0 0 .45em}
+.labstage .spText p{font:440 clamp(15px,1.36vw,23px)/1.42 var(--font);color:#c2d5e0;margin:0}.labstage .spText p.spCue{margin-top:1em;border-left:2px solid #87b6d6;padding-left:.72em;font-size:clamp(13px,1.13vw,19px);color:#b2ccdd}
+.spImages{width:100%;max-width:660px;justify-self:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(10px,1.1vw,25px);justify-items:center;align-items:start}.spImages.spThree{grid-template-columns:repeat(3,minmax(0,1fr));max-width:790px}.spFigure{margin:0;min-width:0;width:100%;text-align:center}
+.spFigure img{display:block;width:100%;max-width:clamp(115px,31vh,320px);aspect-ratio:1;margin:auto;image-rendering:pixelated;object-fit:contain}.spFigure figcaption{font:550 clamp(13px,1.18vw,19px)/1.32 var(--font);color:#d9e7ee;margin-top:.4em}.spFigure figcaption b,.spFigure figcaption span{display:block}.spFigure figcaption span{font:500 clamp(11px,1.02vw,16px)/1.4 var(--mono);color:#a9c5d7}.labstage p.spCaption{grid-column:1/-1;text-align:center;margin:12px 0 0;color:#a6bdcb;font:450 clamp(11px,1.01vw,16px)/1.35 var(--font)}
+@media(max-width:800px){.spExample{grid-template-columns:1fr;gap:12px}.spText h3{margin-bottom:.2em;font-size:21px}.labstage .spText p{font-size:14px}.labstage .spText p.spCue{margin-top:.42em;font-size:13px}.spImages{max-width:480px}.spFigure img{max-width:clamp(80px,15vh,150px)}.spHost .buttons{align-self:flex-start}.spFigure figcaption{font-size:12px}.spFigure figcaption span{font-size:10px}.labstage p.spCaption{margin-top:6px}.spImages.spThree{max-width:520px}}
 
 .clFoundryMap,.clSkillZoom{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:clamp(22px,4vw,80px)}
 .clFoundryMap h3,.clSkillFiles h3{margin:0;color:#f1f6fc;font:600 clamp(17px,1.45vw,25px)/1.3 system-ui,sans-serif}
@@ -890,6 +887,12 @@
   .frTaskBody .frConsole{gap:2px}.frTaskBody .frConsole code{font-size:15px}.frTaskBody .frConsole span{font-size:11px}
 }
 
+</style><style>
+.clFoundryMap .f9Task{margin:0 0 14px;padding-left:12px}.f9Task p{font-weight:580}.f9Group{border-bottom:1px solid #30404d;padding:3px 0}
+.f9Row,.clFoundryMap .clTreeHeader{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,43%);align-items:center;gap:8px}
+.f9Group:last-child .f9Row:last-child .clFolder:after{display:none}.f9Role{font:450 clamp(11px,1vw,17px)/1.22 system-ui,sans-serif;color:#98aaba}.f9Role.f9Used{color:#f7ce97;position:relative;padding-left:15px}.f9Used i{position:absolute;left:0;font-style:normal;font-size:.83em}.f9Row .clFolder{font-size:clamp(13px,1.18vw,19px)}
+@media(max-width:800px){.clFoundryMap .f9Task{margin:0 0 8px}.f9Row,.clFoundryMap .clTreeHeader{grid-template-columns:minmax(0,1fr) 38%;gap:4px}.f9Group{padding:2px 0}.f9Role{font-size:11px}.f9Role.f9Used{padding-left:11px}.f9Row .clFolder{font-size:clamp(11px,3.05vw,13px)}.clFoundryMap .clRingSlot svg.cfRing{width:min(100%,215px)}}
+@media(max-width:400px) and (max-height:800px){.clFoundryMap .clRingSlot svg.cfRing{margin:-12px 0;width:min(100%,207px)}.clFoundryMap{gap:4px}.clFoundryMap .f9Task{margin-bottom:4px}.clFoundryMap .f9Group{padding:1px 0}}
 </style></head>
 <body>
 
@@ -3543,7 +3546,7 @@ about.notes='At Berkeley I worked with Michael Lustig and Stella Yu on MR recons
 }
 lab('Introduction','Today’s question','How can we use agents reliably in MR research?','We can measure what an agent can do, share what an MR expert knows, and test what the model learns from experience.',
 'Three research projects · '+source(BEN,'MRI Agent Bench')+' · '+source(FOU,'MRFoundry')+' · '+source(GYM,'MR Gym'),50,
-'Start on the left. Before trusting an agent with a scientific task, we need a test that can distinguish success from a plausible mistake. That is MRI Agent Bench. If a task fails because an expert convention is missing, can a skill help the same model? That is MRFoundry. If the missing piece is a decision that depends on what the agent measures next, MR Gym lets it practice. First ask whether an agent can measure T2 in one scan. Then ask whether it can take an entire study from raw data to a defensible group comparison. The change in scope is the point.',[[BEN,'Benchmark'],[FOU,'Skills'],[GYM,'Training environment']],h=>{
+'Start on the left. Before trusting an agent with a scientific task, we need a test that can distinguish success from a plausible mistake. That is MRI Agent Bench. If a task fails because an expert convention is missing, can a skill help the same model? That is MRFoundry. If the missing piece is a decision that depends on what the agent measures next, MR Gym lets it practice. First ask whether an agent can measure T2 in one scan. Then show a task where the agent has to design the acquisition and correct the resulting image.',[[BEN,'Benchmark'],[FOU,'Skills'],[GYM,'Training environment']],h=>{
   const cards=[
     {name:'MRI Agent Bench',key:'Measure',q:'Which tasks can the agent finish correctly?',art:'<div class="eraMiniPair"><img src="assets/qmr-echo1.webp" alt="First echo from the benchmark phantom"><img src="assets/qmr-echo24.webp" alt="Same phantom at a later echo time"></div>',n:5},
     {name:'MRFoundry',key:'Guide',q:'Can expert instructions help the same model?',art:'<div class="eraMiniWave">'+plotGradient(['gz'])+'</div>',n:9},
@@ -3565,7 +3568,7 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
   lab('MRI Agent Bench','Measuring one scan','Can the agent measure T₂ from a series of echoes?',
     'T₂ describes how quickly the signal fades. The agent sees the echo images. The simulator knows the underlying tissue values, so we can check the answer.',
     source(task,'RELAX-01 task')+' · '+source(grader,'Scoring rules')+' · '+source(archive,'Frozen inputs and outputs'),80,
-    'Start with the simplest question in the talk. Point to the same region in all three echoes. In its sandbox, the agent receives 30 images, the timing and a region mask. It must fit T2 and local transmit strength and return the maps, regional means and executable code. Why code? We use it to repeat the measurement on a fresh object with different timing. On the supplied scan the reference program and the deliberately fixed-settings control both estimated the mean in region 1 at 75.82 ms. On the hidden scan the simulator assigned a regional mean of 52.04 ms before noise was added. The program reading the new settings estimated 52.06 ms. Reusing the old settings gave 41.21 ms. The predefined rule permits a 3% relative error in each regional mean. The chart compares two authored grader controls. All 18 task checks must pass for the whole submission. Next, ask the agent to carry an entire two-group study from raw signals to a defensible statistical conclusion.',
+    'Start with the simplest question in the talk. Point to the same region in all three echoes. In its sandbox, the agent receives 30 images, the timing and a region mask. It must fit T2 and local transmit strength and return the maps, regional means and executable code. Why code? We use it to repeat the measurement on a fresh object with different timing. On the supplied scan the reference program and the deliberately fixed-settings control both estimated the mean in region 1 at 75.82 ms. On the hidden scan the simulator assigned a regional mean of 52.04 ms before noise was added. The program reading the new settings estimated 52.06 ms. Reusing the old settings gave 41.21 ms. The predefined rule permits a 3% relative error in each regional mean. The chart compares two authored grader controls. All 18 task checks must pass for the whole submission. Next, ask the agent to design a spiral scan and correct a distortion in the image it produces.',
     [[task,'Measurement and deliverables'],[grader,'Numerical checks and hidden rerun'],[archive,'Public and hidden measurements']],h=>{
       h.classList.add('qmHost');
       h.innerHTML=buttons('qmbundle',['What the agent gets','What it must submit','Why rerun the code?'])+'<div class="clSimpleState" aria-live="polite"></div>';
@@ -3592,27 +3595,26 @@ lab('Introduction','Today’s question','How can we use agents reliably in MR re
     });
 }
 {
-  const task=BEN+'/tree/08d034b65ac87375752d4f4d445481aee16e6031/families/stats-01-scan-rescan-t2';
-  const records=BEN+'/releases/download/core-v0.1.0/heldout-v5-t2study-r4.tar';
-  const image=(person,visit)=>'<img src="assets/cx-sub-'+person+'_ses-'+visit+'.webp" alt="First echo from participant '+person+', visit '+visit+', with the measured region outlined">';
-  const maps='<figure class="cxScans"><div class="cxScanGrid"><span></span><b>First visit</b><b>Second visit</b><strong>Person 10</strong>'+image(10,1)+image(10,2)+'<strong>Person 11</strong>'+image(11,1)+'<span class="cxMissing">Scan lost</span></div><figcaption>Two of the 18 simulated participants. The outline marks the measured region.</figcaption></figure>';
-  function interval(label,mean,lo,hi,kind){
-    const pos=v=>(v+9)*10;
-    return '<div class="cxEstimate '+kind+'"><div class="cxRowHead"><strong>'+label+'</strong><span>95% CI ['+lo.toFixed(2).replace('-','−')+', '+hi.toFixed(2).replace('-','−')+']</span></div><div class="cxScale"><i class="cxZero"></i><span class="cxInterval" style="left:'+pos(lo)+'%;width:'+(pos(hi)-pos(lo))+'%"><i class="cxCenter" style="left:'+((mean-lo)/(hi-lo)*100)+'%"></i></span></div></div>';
+  const task=BEN+'/tree/08d034b65ac87375752d4f4d445481aee16e6031/families/hw-02-spiral-off-resonance';
+  const validation=task.replace('/tree/','/blob/')+'/VALIDATION.md';
+  const archive=BEN+'/releases/download/core-v0.1.0/heldout-v5-spiralb0-r4.tar';
+  function scan(file,label,alt,score=''){
+    return '<figure class="spFigure"><img src="assets/hw02-'+file+'.webp" alt="'+alt+'"><figcaption><b>'+label+'</b>'+(score?'<span>'+score+'</span>':'')+'</figcaption></figure>';
   }
-  const intervals='<figure class="cxIntervals"><h3>Difference in mean T₂ <small>(ms)</small></h3><p>Simulated patient group minus control group</p>'+interval('Each person counts once',-5.0264361125,-7.747777968,-2.305094257,'cxValid')+interval('Each scan counts once',-4.885188767,-6.715467282,-3.054910251,'cxInvalid')+'<div class="cxTicks"><span style="left:10%">−8</span><span style="left:50%">−4</span><span style="left:90%">0</span></div><figcaption>Dot = estimated difference. Line = 95% confidence interval.</figcaption></figure>';
-  lab('MRI Agent Bench','From one scan to a whole study · STATS-01','Do two groups differ in T₂ when some people are scanned twice?',
-    'The agent starts with raw scanner signals from 18 simulated participants. It must reconstruct every echo, measure T₂ and compare the groups.',
-    source(task,'STATS-01 task')+' · '+source(records,'Archived scans and grader controls'),70,
-    'This distinct Core task includes image reconstruction, quantitative mapping, a preregistered group comparison and repeatability. In this public R4 simulation there are 10 controls and 8 patients. One simulated patient lost a second visit to a receive-coil failure. The images shown are the first reconstructed echo from the archived reference outputs, all at the same intensity scale. The contour is label 1 from each scan’s own provided mask. The agent must return maps and regional measurements, estimate repeatability on the 17 complete pairs, keep the participant with one visit in the group analysis, and provide reusable code, a figure and a documented report. The grader reruns the mapper on new scans and the analysis code on new study tables. On the next tab, the reference uses a participant-level Welch interval. Simulated patients have mean T2 76.67 ms versus controls 81.69 ms, a difference of −5.03 ms, 95% CI [−7.75, −2.31]. An intentionally faulty program analyzes the identical per-scan measurements as 35 independent people: difference −4.89 ms, 95% CI [−6.72, −3.05]. Both intervals exclude zero. Point to their different widths. Duplicate measurements create spurious precision; unequal numbers of visits also change how much each participant contributes. These are benchmark-author controls. The reference passes all nine checks. The incorrect control fails three related to the statistics: reproducing the table analysis, agreement with synthetic truth and the rerun on new tables. This example demonstrates an end-to-end source of error, not a task difficulty ranking or a finding about real patients.',
-    [[task,'Task statement and analysis plan'],[task.replace('/tree/','/blob/')+'/VALIDATION.md','How the grader validated both programs'],[records,'R4 scan-rescan archive and both statistical outputs']],h=>{
-      h.classList.add('cxHost');
-      h.innerHTML=buttons('cxstudy',['Inspect the visits','Compare the analyses'])+'<div class="cxStudyBody" aria-live="polite"></div>';
-      trace(h,'cxstudy',i=>{
-        const label=i?'The extra scans make the result look more certain':'35 scans came from 18 people';
-        const detail=i?'Counting each person once, the simulated patient group averaged <b>5.03 ms lower</b> than controls. Counting every scan as a separate person makes the interval too narrow.':'One person’s second scan was lost. Average each person’s available visits before comparing groups. Use the complete pairs to measure repeatability.';
-        const ending=i?'The grader passes the reference program and catches the deliberate error on three checks.':'The grader tests the submitted code on new scans and new study tables.';
-        h.querySelector('.cxStudyBody').innerHTML='<div class="cxCopy"><h3>'+label+'</h3><p>'+detail+'</p><p class="cxVerdict">'+ending+'</p></div>'+(i?intervals:maps);
+  lab('MRI Agent Bench','Designing and testing a spiral scan','Can the agent bring this spiral scan into focus?',
+    'The magnetic field varies across this test object. During a spiral scan, those variations blur edges and create streaks in the image.',
+    'Public Core task HW-02 · Simulated test object · '+source(task,'Task')+' · '+source(validation,'Grader checks')+' · '+source(archive,'Recorded outputs'),85,
+    'On the left image, follow the bright diagonal across the top and the streak down the right edge. The two reconstructions use exactly the same simulated spiral measurements. The agent’s assignment is to design a spiral sequence within the specified scanner limits, export it, simulate the exported sequence, estimate the field from a separate calibration scan taken at two echo times, and submit both a corrected image and working code. The images on this slide come from the two programs used by the benchmark authors to test their grader. Both programs estimate the same field. Only one uses that estimate during reconstruction. Click Show the grading target. The target is what the grader reconstructs using the exact simulated field. On this unseen object the normalized magnitude-image error inside the vials is 19.1% when the correction is skipped and 3.1% when it is applied. The limit for this check is 7%. The reference passes all ten checks. The control also fails the public image-fidelity check. The agent has to get acquisition, simulation and reconstruction to work together. The next slide shows which other capabilities we can test.',
+    [[task,'Full assignment'],[validation,'Reference and negative control'],[archive,'Frozen R4 archive']],h=>{
+      h.classList.add('spHost');
+      h.innerHTML=buttons('spmode',['Compare the images','Show the grading target'])+'<div class="spExample" aria-live="polite"></div>';
+      trace(h,'spmode',i=>{
+        const figure1=scan('uncorrected','Without correction','Uncorrected spiral reconstruction with a bright rim along the upper edge and a prominent streak at the right',i?'Image error 19.1%':'');
+        const figure2=scan('corrected','With field correction','Reconstruction using the measured field, with the rounded perimeter and internal vials restored',i?'Image error 3.1%':'');
+        const target=scan('known-field','Grader’s target','Image reconstructed from the same data using the exact simulated magnetic field','Known field');
+        const taskCopy='<h3>Build the scan and correct the image.</h3><p>The agent gets scanner limits, a simulated object and a calibration scan. It must design a spiral sequence, simulate it and use the measured field to reconstruct the image.</p><p class="spCue">Follow the bright streak down the right edge of the first image.</p>';
+        const gradedCopy='<h3>Does the correction work on a new object?</h3><p>The grader reruns the code on an unseen object. It can compute a target image because it knows the exact field.</p><p class="spCue">Image error inside the vials must be 7% or less. The corrected reconstruction passes this check.</p>';
+        h.querySelector('.spExample').innerHTML='<div class="spText">'+(i?gradedCopy:taskCopy)+'</div><div class="spImages '+(i?'spThree':'')+'">'+figure1+figure2+(i?target:'')+'<p class="spCaption">Same spiral measurements and brightness scale throughout. Images from the benchmark authors’ test programs.</p></div>';
       });
     });
 }
@@ -3724,7 +3726,7 @@ const body=h.querySelector('.bcBody');
     ['Hardware','Did the pulse reach its prescribed angle?','The transmit field can vary across a sample. At 70% of nominal strength, a 180° refocusing pulse delivers about 126°.','The fit must account for transmit strength as well as T₂.'],
     ['Experiments','What would reveal a biased estimate?','Use an object with a known T₂. Change the echo spacing and measure it again. A change in the answer calls for a closer look.','A controlled acquisition tests the assumptions in the analysis.'],
     ['Reconstruction','Are the echoes comparable?','If the inputs are raw multi-coil data, reconstruct every echo in the same geometry and use consistent coil weights.','The fitting software needs comparable signal levels across echoes.'],
-    ['Learned recon','Would a learned method preserve the signal?','This step is optional. If a learned reconstruction is used, compare its T₂ bias with a conventional method on the same inputs.','An image-quality gain may change the quantitative result.'],
+    ['Neural network reconstruction','Does the network change the measured T₂?','This step is optional. If a learned reconstruction is used, compare its T₂ bias with a conventional method on the same inputs.','An image-quality gain may change the quantitative result.'],
     ['Analysis','Does the model explain the measurements?','Fit T₂ and transmit strength jointly when refocusing is imperfect. Plot the residual at each echo and examine regions with weak transmit fields.','The residuals can send us back to the pulse model.'],
     ['Writing','How far does the evidence go?','Report the acquisition, model assumptions, software and source data next to the measured bias. Name the conditions that still need testing.','An unresolved discrepancy becomes the next experiment.']
   ];
@@ -3735,7 +3737,8 @@ const body=h.querySelector('.bcBody');
     const symbols=nodes.map(([name],i)=>{
       const [x,y]=xy[i],angle=i*Math.PI/4,dx=Math.sin(angle),dy=-Math.cos(angle),tx=x+dx*15,ty=y+(i===0?-29:i===4?40:dy*13+6);
       const anchor=(i===0||i===4)?'middle':(dx>0?'start':'end');
-      return '<g class="cfNode '+(selected===i?'selected':'')+'" role="button" tabindex="0" aria-pressed="'+(selected===i)+'" aria-label="Explore '+name+'" data-cf-node="'+i+'"><circle class="cfHit" cx="'+x+'" cy="'+y+'" r="22"/><circle class="cfPoint" cx="'+x+'" cy="'+y+'" r="10"/><text class="cfNodeText" x="'+(i===0||i===4?x:tx)+'" y="'+ty+'" text-anchor="'+anchor+'">'+name+'</text></g>';
+      const label=i===5?'<tspan x="80" dy="5" text-anchor="middle">Neural network</tspan><tspan x="80" dy="18" text-anchor="middle">reconstruction</tspan>':name;
+      return '<g class="cfNode '+(selected===i?'selected':'')+'" role="button" tabindex="0" aria-pressed="'+(selected===i)+'" aria-label="Explore '+name+'" data-cf-node="'+i+'"><circle class="cfHit" cx="'+x+'" cy="'+y+'" r="22"/><circle class="cfPoint" cx="'+x+'" cy="'+y+'" r="10"/><text class="cfNodeText" x="'+(i===0||i===4?x:tx)+'" y="'+ty+'" text-anchor="'+anchor+'">'+label+'</text></g>';
     }).join('');
     return '<svg class="cfRing" width="444" height="444" viewBox="0 0 444 444" role="group" aria-label="Eight connected research capabilities. Choose an area to inspect its role in T₂ mapping."><circle class="cfOrbit" cx="222" cy="222" r="140"/><circle class="cfOrbit inner" cx="222" cy="222" r="87"/>'+xy.map(([x,y])=>'<path class="cfSpoke" d="M222 222L'+x+' '+y+'"/>').join('')+edges.map(([a,b],j)=>edge(a,b,j)).join('')+'<rect class="cfHub" x="156" y="192" width="132" height="60" rx="9"/><text class="cfHubTitle" x="222" y="218" text-anchor="middle">Measuring T₂</text><text class="cfHubSub" x="222" y="238" text-anchor="middle">one experiment</text>'+symbols+'</svg>';
   }
@@ -3746,28 +3749,33 @@ const body=h.querySelector('.bcBody');
     ['Image reconstruction',['mri-reconstruction','deep-learning-recon']],
     ['Diffusion',['diffusion-mri']]
   ];
-  const map=[
-    [['mri-research','mri-reconstruction'],'Imperfect refocusing creates stimulated echoes. Can a simple decay model still explain the signal?'],
-    [['pulse-sequence-design','mri-reconstruction'],'Record the echo spacing and refocusing angle. Both settings affect the curve the fitter expects.'],
-    [['mri-hardware','mri-reconstruction'],'At 70% transmit strength, a 180° pulse delivers about 126°. Fit the echoes with that angle.'],
-    [['mri-research-workflow','mri-reconstruction'],'Measure a phantom with known T₂. Change the echo spacing and check whether the estimate stays consistent.'],
-    [['mri-reconstruction'],'Use the same geometry and coil weights for every echo so changes in signal reflect the experiment.'],
-    [['deep-learning-recon','mri-reconstruction'],'If a learned reconstruction is used, compare its T₂ bias with a conventional reconstruction of the same data.'],
-    [['mri-reconstruction','mri-research'],'Fit T₂ and transmit strength together. Look for systematic errors across echoes.'],
-    [['mri-research-workflow'],'Record the acquisition settings, fitting assumptions and measured bias so another lab can repeat the check.']
+  const tasks=[
+    ['Explain why these echoes do not follow a simple exponential decay.',{'mri-research':'Identify stimulated echoes.','mri-reconstruction':'Compare predicted and measured decay.'}],
+    ['Design an echo train that samples the expected T₂ decay.',{'pulse-sequence-design':'Set echo spacing and count.','mri-reconstruction':'Use those times in the fit.'}],
+    ['Measure T₂ where a 180° refocusing pulse delivers only 126°.',{'mri-hardware':'Identify the transmit-field error.','mri-reconstruction':'Fit the echoes using the actual angle.'}],
+    ['Does the fitted T₂ stay accurate when we change the echo spacing?',{'mri-research-workflow':'Plan the paired phantom scans.','mri-reconstruction':'Fit and compare both scans.'}],
+    ['Reconstruct every echo with consistent signal scaling.',{'mri-reconstruction':'Reuse the same coil weights.'}],
+    ['Does neural network reconstruction change the T₂ estimate? Use the same echoes for both methods.',{'deep-learning-recon':'Run the network on each echo.','mri-reconstruction':'Run the conventional method. Fit both in the same region.'}],
+    ['Find where the T₂ model fails to explain the measured echoes.',{'mri-reconstruction':'Map the fitting residuals.','mri-research':'Relate the pattern to pulse physics.'}],
+    ['Write a reproducible account of the phantom measurement.',{'mri-research-workflow':'Document settings, fit and signed error.'}]
   ];
   lab('MRFoundry','From MRI expertise to agent skills','How does MRFoundry help an agent measure T₂?',
-    'Eight research capabilities connect to seven published skill folders.',
+    'Amber lines connect research capabilities. Amber ◆ marks the skills used for this task.',
     source(first,'Original capability map')+' · '+source(tree,'MRFoundry / skills on GitHub'),50,
-    'The circle preserves the original tutorial’s eight research capabilities. The right-hand tree shows all seven real directories at the cited revision. Read the suffix on each row as a directory under skills/. The right column is a reading guide, with descriptive roles added for this talk. Start with hardware. A nominal 180-degree refocusing pulse becomes 126 degrees at a transmit scale of 0.7. A hardware issue must therefore reach the fitting software. Choose Analysis or Experiments to show another connection. Diffusion remains visible as a specialist skill for another type of acquisition.',
+    'The circle preserves the original tutorial’s eight research capabilities. The right-hand tree shows all seven real directories at the cited revision. Read the suffix on each row as a directory under skills/. The right column is a reading guide, with descriptive roles added for this talk. Start with hardware. A nominal 180-degree refocusing pulse becomes 126 degrees at a transmit scale of 0.7. A hardware issue must therefore reach the fitting software. The filled blue node is your selected research capability. Amber lines show its relationships on the circle. The diamond marks the folders that help with this particular task. Read across each marked folder to see its job. The other folders stay visible. Now click Neural network reconstruction. Acquire one set of multi-echo raw data and reconstruct it twice, once with a conventional method and once with the network. Use the same region, echo times and fitting model in both reconstructions. If the network makes late echoes brighter relative to early echoes, the decay can look slower and the fitted T₂ longer. With a phantom of known T₂, subtract its true T₂ from each estimate to obtain each method’s signed error. Without a known truth, report the difference between methods; it cannot tell us which is closer. This is a proposed check.',
     [[first,'First tutorial capability palette'],[tree,'Exact public directory tree'],[qref,'T₂ mapping with imperfect refocusing']],h=>{
-      const rows=folders.map(([role,ids])=>'<div class="clTreeGroup">'+ids.map(id=>'<a class="clFolder" data-cl-folder="'+id+'" href="'+tree+'/'+id+'" target="_blank" rel="noopener">'+id+'/</a>').join('')+'<small>'+role+'</small></div>').join('');
-      h.innerHTML='<div class="clFoundryMap"><section class="clCapability"><h3>Research capabilities</h3><div class="clRingSlot"></div></section><section class="clDirectory"><div class="clTreeHeader"><h3><span>MRFoundry / </span>skills/</h3><span>Research role</span></div><div class="clRows">'+rows+'</div><div class="clCheck" aria-live="polite"></div></section></div>';
+      h.innerHTML='<div class="clFoundryMap"><section class="clCapability"><h3>Research capabilities</h3><div class="clRingSlot"></div></section><section class="clDirectory"><div class="clCheck f9Task" aria-live="polite"></div><div class="clTreeHeader"><h3><span>MRFoundry / </span>skills/</h3><span>Role in this task</span></div><div class="clRows"></div></section></div>';
       function select(i,focus=false){
-        const [selected,check]=map[i];
+        const [task,roles]=tasks[i];
         h.querySelector('.clRingSlot').innerHTML=ring(i);
-        h.querySelector('.clCheck').innerHTML='<b>'+nodes[i][0]+' check</b><p>'+check+'</p>';
-        h.querySelectorAll('[data-cl-folder]').forEach(a=>{a.classList.toggle('clMatch',selected.includes(a.dataset.clFolder));});
+        h.querySelector('.clCheck').innerHTML='<b>Example task</b><p>'+task+'</p>';
+        h.querySelector('.clRows').innerHTML=folders.map(([group,ids])=>{
+          const activeGroup=ids.some(id=>roles[id]);
+          return '<div class="f9Group">'+ids.map((id,j)=>{
+            const role=roles[id];
+            return '<div class="f9Row"><a class="clFolder'+(role?' clMatch':'')+'" data-cl-folder="'+id+'" href="'+tree+'/'+id+'" target="_blank" rel="noopener"'+(role?' aria-label="'+id+', in use: '+role+'"':'')+'>'+id+'/</a><span class="f9Role'+(role?' f9Used':'')+'">'+(role?'<i aria-hidden="true">◆</i>'+role:(!activeGroup&&j===0?group:''))+'</span></div>';
+          }).join('')+'</div>';
+        }).join('');
         h.querySelectorAll('[data-cf-node]').forEach((b,j)=>{b.onclick=()=>select(j,true);b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(j,true);}};});
         const svg=h.querySelector('.cfRing'),marks=Array.from(svg.querySelectorAll('.cfChord.lit')).map(path=>{
           const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');dot.setAttribute('r','3.5');dot.setAttribute('fill','#efbd7e');dot.style.pointerEvents='none';dot.style.opacity='0';svg.insertBefore(dot,svg.querySelector('.cfHub'));return [path,dot,path.getTotalLength()];
