@@ -1,0 +1,148 @@
+{
+  "engine": "mrgym-engine-0.3.0",
+  "release": "a1eab5adf3132a7a80bd385b236f567238d83e59",
+  "task": "Scanner/NoWrap-v1",
+  "level": 2,
+  "split": "train",
+  "seeds": [
+    {
+      "seed": 0,
+      "scout_time": 10.524,
+      "cases": {
+        "measured": {
+          "protocol": {
+            "pe_dir": "y",
+            "fov_mm": 168.0,
+            "phase_fov": 0.595238,
+            "matrix": 84,
+            "centre_y_mm": -1.0,
+            "centre_x_mm": 16.3,
+            "rotation_deg": 90.0
+          },
+          "reward": 1.0,
+          "time": 28.5,
+          "fastest": 27.5,
+          "checks": {
+            "deliverable_valid": true,
+            "pixel_as_required": true,
+            "whole_object_inside": true,
+            "no_wrap_around": true,
+            "scan_time_within_factor": true,
+            "log_replays_within_budget": true,
+            "measured": true
+          },
+          "width": 100.0,
+          "height": 168.0
+        },
+        "wide": {
+          "protocol": {
+            "pe_dir": "y",
+            "fov_mm": 168.0,
+            "phase_fov": 0.857143,
+            "matrix": 84,
+            "centre_y_mm": -1.0,
+            "centre_x_mm": 16.3,
+            "rotation_deg": 90.0
+          },
+          "reward": 0.0,
+          "time": 39.5,
+          "fastest": 27.5,
+          "checks": {
+            "deliverable_valid": true,
+            "pixel_as_required": true,
+            "whole_object_inside": true,
+            "no_wrap_around": true,
+            "scan_time_within_factor": false,
+            "log_replays_within_budget": true,
+            "measured": true
+          },
+          "width": 144.0,
+          "height": 168.0
+        },
+        "off": {
+          "protocol": {
+            "pe_dir": "y",
+            "fov_mm": 168.0,
+            "phase_fov": 0.595238,
+            "matrix": 84,
+            "centre_y_mm": -1.0,
+            "centre_x_mm": 0,
+            "rotation_deg": 90.0
+          },
+          "reward": 0.0,
+          "time": 28.5,
+          "fastest": 27.5,
+          "checks": {
+            "deliverable_valid": true,
+            "pixel_as_required": true,
+            "whole_object_inside": false,
+            "no_wrap_around": false,
+            "scan_time_within_factor": true,
+            "log_replays_within_budget": true,
+            "measured": true
+          },
+          "width": 100.0,
+          "height": 168.0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "scout_time": 10.524,
+      "cases": {
+        "measured": {
+          "protocol": {
+            "pe_dir": "y",
+            "fov_mm": 156.0,
+            "phase_fov": 0.589744,
+            "matrix": 78,
+            "centre_y_mm": -20.8,
+            "centre_x_mm": 21.7,
+            "rotation_deg": 90.0
+          },
+          "reward": 1.0,
+          "time": 26.5,
+          "fastest": 25.5,
+          "checks": {
+            "deliverable_valid": true,
+            "pixel_as_required": true,
+            "whole_object_inside": true,
+            "no_wrap_around": true,
+            "scan_time_within_factor": true,
+            "log_replays_within_budget": true,
+            "measured": true
+          },
+          "width": 92.0,
+          "height": 156.0
+        },
+        "previous": {
+          "protocol": {
+            "pe_dir": "y",
+            "fov_mm": 168.0,
+            "phase_fov": 0.595238,
+            "matrix": 84,
+            "centre_y_mm": -1.0,
+            "centre_x_mm": 16.3,
+            "rotation_deg": 90.0
+          },
+          "reward": 0.0,
+          "time": 28.5,
+          "fastest": 25.5,
+          "checks": {
+            "deliverable_valid": true,
+            "pixel_as_required": true,
+            "whole_object_inside": false,
+            "no_wrap_around": true,
+            "scan_time_within_factor": false,
+            "log_replays_within_budget": true,
+            "measured": true
+          },
+          "width": 100.0,
+          "height": 168.0
+        }
+      }
+    }
+  ],
+  "method": "Reference policy through mrgym.policies.run and independent one-scout episodes with the listed submitted protocol. Rendered target images are noiseless engine reconstructions of that geometry; individual display scaling.",
+  "source": "https://github.com/KeWang0622/MRGym/tree/a1eab5a/envs/scanner-nowrap-v1"
+}
