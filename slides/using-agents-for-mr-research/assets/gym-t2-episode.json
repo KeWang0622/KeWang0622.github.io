@@ -1,0 +1,139 @@
+{
+  "task": "Scanner/T2Decay-v0",
+  "engine": "mrgym-engine-0.3.0",
+  "source_commit": "a1eab5adf3132a7a80bd385b236f567238d83e59",
+  "level": 3,
+  "seed": 0,
+  "split": "train",
+  "generated_from": "mrgym.policies.run(env, policy); published scripts adaptive and one_image",
+  "truth": {
+    "R1": 36.47609387251162,
+    "R2": 134.70421491932436,
+    "R3": 210.30633686771736
+  },
+  "regions": [
+    {
+      "id": "R1",
+      "y_mm": -46.25,
+      "x_mm": 29.67,
+      "radius_mm": 11.5
+    },
+    {
+      "id": "R2",
+      "y_mm": 14.13,
+      "x_mm": 55.23,
+      "radius_mm": 11.5
+    },
+    {
+      "id": "R3",
+      "y_mm": 26.26,
+      "x_mm": -50.99,
+      "radius_mm": 11.5
+    }
+  ],
+  "provisional_t2": {
+    "R1": 37.32,
+    "R2": 133.37,
+    "R3": 192.03
+  },
+  "policies": {
+    "adaptive": {
+      "scans": [
+        {
+          "te": 8.5,
+          "tr": 636.4,
+          "mean": {
+            "R1": 0.838104446,
+            "R2": 1.22166683,
+            "R3": 0.792971816,
+            "background": 0.0196928803
+          },
+          "cost": 34.1836
+        },
+        {
+          "te": 32.0,
+          "tr": 654.0,
+          "mean": {
+            "R1": 0.446485161,
+            "R2": 1.02429927,
+            "R3": 0.701633422,
+            "background": 0.012356356
+          },
+          "cost": 35.046
+        },
+        {
+          "te": 138.3,
+          "tr": 733.7,
+          "mean": {
+            "R1": 0.0248735045,
+            "R2": 0.467192515,
+            "R3": 0.419992443,
+            "background": 0.0180141451
+          },
+          "cost": 38.9513
+        },
+        {
+          "te": 230.4,
+          "tr": 802.8,
+          "mean": {
+            "R1": 0.0187805135,
+            "R2": 0.236879861,
+            "R3": 0.267232285,
+            "background": 0.0186743809
+          },
+          "cost": 42.3372
+        }
+      ],
+      "estimate": {
+        "R1": 37.32,
+        "R2": 135.34,
+        "R3": 204.72
+      },
+      "reward": 1.0,
+      "used": 150.5181,
+      "budget": 165.0,
+      "replay_ok": true,
+      "checks": {
+        "deliverable_valid": true,
+        "t2_within_tolerance_R1": true,
+        "t2_within_tolerance_R2": true,
+        "t2_within_tolerance_R3": true,
+        "log_replays_within_budget": true,
+        "measured": true
+      }
+    },
+    "one_image": {
+      "scans": [
+        {
+          "te": 80.0,
+          "tr": 1500.0,
+          "mean": {
+            "R1": 0.202935865,
+            "R2": 1.13873856,
+            "R3": 1.00325303,
+            "background": 0.0107879138
+          },
+          "cost": 58.5
+        }
+      ],
+      "estimate": {
+        "R1": 41.56,
+        "R2": 400.0,
+        "R3": 244.89
+      },
+      "reward": 0.0,
+      "used": 58.5,
+      "budget": 165.0,
+      "replay_ok": true,
+      "checks": {
+        "deliverable_valid": true,
+        "t2_within_tolerance_R1": false,
+        "t2_within_tolerance_R2": false,
+        "t2_within_tolerance_R3": false,
+        "log_replays_within_budget": true,
+        "measured": true
+      }
+    }
+  },
+  "status": "practice; excluded from admitted leaderboard"
+}
