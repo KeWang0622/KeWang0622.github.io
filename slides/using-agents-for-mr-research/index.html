@@ -793,6 +793,52 @@
 .bcFreePair .bcSwap:hover,.bcFreePair .bcSwap:focus-visible{outline:2px solid #82c8ec;outline-offset:1px}
 @media(max-width:650px){.bcFreePair .bcPairControls{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.bcFreePair .bcPairControls label:last-child{grid-column:1/-1;display:flex;align-items:center;gap:7px}.bcFreePair .bcPairControls label:last-child select{width:auto}.bcFreePair .bcSwap{padding-inline:6px}}
 </style>
+<style>
+.cfMapLayout,.cfLibrary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,48px)}.cfMapSlot{display:grid;place-items:center;min-width:0}
+.cfRing{display:block;aspect-ratio:1;width:min(100%,57vh,510px);height:auto;overflow:visible}.cfOrbit,.cfSpoke,.cfChord{fill:none}.cfOrbit{stroke:#5782a6;stroke-width:1.25;stroke-dasharray:3 6}.cfOrbit.inner{opacity:.59}.cfSpoke{stroke:#3f586e;stroke-width:.8}.cfChord{stroke:#52687a;stroke-width:1.3;opacity:.48}.cfChord.lit{stroke:#ffb454;stroke-width:2.3;opacity:.96}.cfChord.feedback{stroke-dasharray:6 5}.cfHub{fill:#101b26;stroke:#3d5972;stroke-width:1.4}.cfHubTitle{fill:#e1efff;font:bold 17px system-ui,sans-serif}.cfHubSub{fill:#9aaec1;font:12px var(--mono,monospace)}.cfNode{cursor:pointer}.cfNode:focus{outline:none}.cfHit{fill:transparent}.cfPoint{fill:#1a2c3e;stroke:#8cb6d8;stroke-width:2}.cfNode.selected .cfPoint,.cfNode:focus-visible .cfPoint{fill:#86bfff;stroke:#c9e6ff;stroke-width:3}.cfNodeText{font:650 16px system-ui,sans-serif;fill:#cbddeb;paint-order:stroke;stroke:#101720;stroke-width:4;stroke-linejoin:round}.cfNode.selected .cfNodeText{fill:#edf7ff}
+.cfDetail{min-width:0}.cfKicker{font:600 clamp(12px,1.05vw,16px)/1.3 var(--mono,monospace);color:#8ac6ff}.cfDetail h3,.cfObservation h3{color:#f1f7ff;line-height:1.08;letter-spacing:-.035em}.cfDetail h3{font-size:clamp(23px,2.35vw,36px);margin:9px 0 12px}.cfDetail>p,.cfObservation p{color:#c3d3e1;font-size:clamp(15px,1.4vw,22px);line-height:1.38;margin:0}.cfDetail .cfInference{margin:17px 0 0;border-left:2px solid #7eaacd;padding:6px 0 6px 14px;font-size:clamp(14px,1.2vw,20px);color:#d5eafa}
+.cfShelves{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px}.cfShelves section{border-top:1px solid #375369;padding:10px 0 0}.cfShelves h4{font:650 clamp(12px,1.05vw,16px)/1.15 var(--mono,monospace);color:#8bbef1;margin:0 0 4px}.labstage .cfShelves button{display:block;background:transparent;color:#e5eef8;border:0;padding:5px 2px;text-align:left;font:550 clamp(15px,1.48vw,22px)/1.2 system-ui,sans-serif;cursor:pointer;border-radius:0}.labstage .cfShelves button[aria-pressed=true]{color:#94cbff;text-decoration:underline;text-underline-offset:4px}.labstage .cfShelves button:focus-visible,.labstage .cfLoop button:focus-visible{outline:2px solid #9bceff;outline-offset:2px}
+.cfParts{margin:0}.cfParts dt{color:#dcefff;font:650 clamp(13px,1.15vw,18px)/1.4 var(--mono,monospace);margin:9px 0 1px}.cfParts dd{margin:0;color:#c5d2df;font-size:clamp(14px,1.25vw,20px);line-height:1.33}.cfPath{margin:10px 0;font:500 clamp(13px,1vw,17px)/1.4 var(--mono,monospace)}.labstage .cfBack{padding:5px 8px;font-size:12px}
+.cfFilm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-width:830px;margin:0 auto;align-items:end}.cfFilm figure{margin:0;min-width:0;padding:4px 6px 5px;border-bottom:2px solid #344b5d}.cfFilm figure.chosen{border-color:#8dc8ff}.cfFilm img{display:block;width:min(100%,20vh,155px);aspect-ratio:1;margin:auto;object-fit:contain;background:#030709;image-rendering:auto}.cfFilm figcaption{margin:5px 0 0;text-align:center;color:#c3d2df;font:550 clamp(12px,1.07vw,17px)/1.2 system-ui,sans-serif}
+.cfLoop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:11px;position:relative;margin:13px 0 10px;padding-bottom:28px}.labstage .cfLoop button{position:relative;min-width:0;border:1px solid #486079;border-radius:5px;background:#172330;color:#bacbd9;padding:6px 3px;font:600 clamp(12px,1.05vw,16px)/1.2 system-ui,sans-serif;cursor:pointer}.labstage .cfLoop button[aria-pressed=true]{background:#193750;border-color:#91c7fc;color:#dcedff}.cfLoop button:not(:nth-child(5))::after{content:'›';position:absolute;left:calc(100% + 2px);color:#a8c6de;font-size:13px}.cfReturn{position:absolute;width:100%;height:26px;bottom:0;left:0;pointer-events:none}.cfReturn path{fill:none;stroke:#e7b478;stroke-width:1.4;vector-effect:non-scaling-stroke}.cfReturnLabel{position:absolute;left:50%;bottom:-2px;transform:translateX(-50%);background:#101721;color:#e3bd90;padding:0 8px;font:500 clamp(10px,.84vw,13px)/1.1 var(--mono,monospace);white-space:nowrap}.cfObservation h3{font-size:clamp(18px,1.7vw,27px);margin:7px 0 4px}.cfObservation p{font-size:clamp(14px,1.2vw,19px)}
+@media(max-width:800px){.cfMapLayout,.cfLibrary{grid-template-columns:1fr;gap:8px}.cfRing{width:min(100%,310px)}.cfDetail h3{margin:5px 0 7px}.cfDetail .cfInference{margin-top:7px}.cfShelves{gap:8px 11px}.cfShelves section{padding-top:4px}.labstage .cfShelves button{padding:3px 1px}.cfLoop{column-gap:6px}.cfFilm{gap:3px}.cfFilm figure{padding:2px}.cfFilm img{width:100%}.cfReturnLabel{font-size:9px}.cfLoop button:not(:nth-child(5))::after{display:none}}
+@media(max-height:650px) and (min-width:801px){.cfRing{width:min(100%,51vh)}.cfFilm img{width:min(100%,18vh)}.cfLoop{margin:6px 0 4px;padding-bottom:23px}.cfReturn{height:22px}.cfObservation h3{margin-top:4px}}
+/* The shared lab SVG rule caps chart height. Give this map a square drawing area
+   so its labels use the available projector space as well as its circle. */
+.labstage svg.cfRing{width:min(100%,59vh,510px);height:auto;max-height:none;aspect-ratio:1}
+@media(max-width:800px){.labstage svg.cfRing{width:min(100%,330px)}}
+@media(max-height:650px) and (min-width:801px){.labstage svg.cfRing{width:min(100%,52vh)}}
+
+.cfObserveBar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(10px,1.7vw,28px)}.cfObserveBar .cfObservation{min-width:0}.labstage .cfPlay{font:530 clamp(12px,1.04vw,17px)/1.25 var(--font);border:1px solid #50708a;background:#17283a;color:#c1e1f9;padding:.5em .8em;border-radius:5px;white-space:nowrap}.cfPlay[aria-pressed=true]{background:#26425b}
+@media(max-width:600px){.cfObserveBar{grid-template-columns:1fr;gap:4px}.cfPlay{justify-self:start}}
+
+.cgMotivation,.cgDecision,.cgSubmit,.cgGeometry,.cgFlow,.cgFinish{display:grid;align-items:center;gap:clamp(15px,2.5vw,42px);min-width:0}
+.cgMotivation{grid-template-columns:minmax(220px,.8fr) minmax(360px,1.5fr)}.cgLabel{display:block;font:600 clamp(11px,.98vw,16px)/1.35 var(--mono);color:#9bc7e5;letter-spacing:.02em}
+.labstage :is(.cgQuestion,.cgInspect,.cgGeoText) h3{font-size:clamp(21px,2.3vw,38px);line-height:1.13;letter-spacing:-.035em;color:#e4eef6;margin:.3em 0}
+.labstage :is(.cgQuestion,.cgInspect,.cgGeoText,.cgVerdict,.cgNode) p,.labstage .cgBreadth,.labstage .cgMiniCaption{color:#b7cad7;font:450 clamp(14px,1.24vw,20px)/1.38 var(--font);margin:.55em 0 0}
+.cgObjects,.cgObjects figure,.cgEarly figure,.cgMiniRow figure,.cgGeometry figure{margin:0;min-width:0}.cgObjects>div,.cgEarly,.cgMiniRow{display:grid;gap:clamp(8px,1vw,18px);grid-template-columns:repeat(3,1fr)}
+.cgObjects img,.cgEarly img,.cgMiniRow img,.cgScout img,.cgTarget img{display:block;width:100%;object-fit:contain;background:#070a0d}
+.cgObjects figcaption,.cgEarly figcaption,.cgMiniRow figcaption,.cgGeometry figcaption{color:#afc2d2;font:500 clamp(11px,.98vw,16px)/1.35 var(--mono);text-align:center;margin-top:7px}.cgObjects>figcaption{padding-top:.45em;border-top:1px solid #324655;margin-top:.7em;font-family:var(--font);font-size:clamp(14px,1.3vw,21px);color:#dbe7ee}
+.cgEnv{border-block:1px solid #3a5261}.cgFlow{grid-template-columns:1fr auto 1.5fr auto 1.38fr;gap:clamp(9px,1.3vw,20px);padding:clamp(12px,2vh,24px) 0}.cgNode strong,.cgFinish b{font:580 clamp(16px,1.62vw,26px)/1.22 var(--font);color:#e4eff6;display:block}.cgNode p{font-size:clamp(12px,1.05vw,17px)!important}.cgMachine{display:grid;grid-template-columns:minmax(50px,.52fr) 1fr;gap:8px;align-items:center}.cgMachine img{width:100%;max-height:115px;object-fit:contain}.cgArr{color:#85bcd8;font:500 clamp(18px,2vw,33px) var(--font)}.cgBack{color:#9cdfc6;background:#142827;padding:7px 10px;font:500 clamp(13px,1.2vw,20px)/1.3 var(--font);text-align:center}.cgBack span{font-size:1.25em;margin-right:.3em}.cgFinish{grid-template-columns:1fr auto 1.55fr;gap:clamp(11px,2.3vw,45px);padding:clamp(10px,1.6vh,20px) 0}.cgFinish>div>span:last-child{color:#a9bfcb;font:450 clamp(12px,1.06vw,17px)/1.3 var(--font)}.labstage .cgBreadth{font-size:clamp(12px,1.06vw,17px)}
+.cgDecision{grid-template-columns:minmax(260px,1.3fr) minmax(220px,1fr)}.cgEarly{grid-template-columns:repeat(2,minmax(0,1fr))}.cgEarly img{max-height:clamp(140px,32vh,330px)}.cgEarly figcaption b{color:#e1edf5}.cgFades{border-left:2px solid #456574;padding-left:clamp(9px,1.15vw,20px)}.cgSignalMeter{display:grid;grid-template-columns:6.2em 1fr 3em;gap:.4em .6em;align-items:center;margin:.8em 0;font-size:clamp(12px,1.2vw,19px);color:#cbd9e3}.cgSignalMeter i{display:block;height:10px;background:linear-gradient(to right,var(--tone) var(--w),#283741 var(--w))}.cgSignalMeter b{font:550 .9em var(--mono)}
+.cgSubmit{grid-template-columns:minmax(300px,1.55fr) minmax(210px,1fr)}.cgMiniRow{grid-template-columns:repeat(4,minmax(0,1fr))}.cgMiniRow img{aspect-ratio:1;object-fit:contain}.cgMiniRow figure:nth-child(n+3){border-top:2px solid #88cdb1;padding-top:3px}.labstage .cgMiniCaption{text-align:center;font-size:clamp(12px,1.1vw,18px)}.cgAnswer{border-left:2px solid #67a2bf;padding-left:clamp(12px,1.6vw,28px)}.cgAnswer>strong{display:block;font:600 clamp(35px,4.3vw,74px)/1.1 var(--font);letter-spacing:-.055em;color:#c6e4fb;margin:.07em 0 .15em}.cgAnswer small{font-size:.48em;letter-spacing:0}.cgVerify{border:1px solid #50728c;background:#192c3a;color:#d4e8f8;border-radius:5px;padding:.44em .73em;font:550 clamp(12px,1.12vw,18px) var(--font);cursor:pointer}.cgVerify:hover,.cgVerify:focus-visible{outline:2px solid #89c9f5;outline-offset:1px}.cgVerdict{min-height:4.1em;margin-top:9px}.cgVerdict>b,.cgVerdict p strong{color:#a3e6c2}.cgVerdict>b{font-size:clamp(15px,1.3vw,21px)}
+.cgGeometry{grid-template-columns:minmax(145px,1fr) minmax(145px,1fr) minmax(190px,1.08fr);margin-top:10px}.cgScout,.cgTarget{height:clamp(135px,28vh,290px);width:auto;max-width:100%;margin:auto;aspect-ratio:1;position:relative;display:flex;align-items:center;justify-content:center}.cgScout img{height:100%;width:100%;object-fit:fill}.cgScout i{position:absolute;top:20.4861%;width:34.7222%;height:58.3333%;border:2px solid #ffb37c;box-sizing:border-box}.cgTarget img{height:auto;max-height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated}.cgGeoText strong{display:block;margin-top:.5em;font:650 clamp(16px,1.7vw,28px) var(--font)}.cgYes{color:#a1e6bf}.cgNo{color:#ffb181}
+@media(max-width:800px){.cgMotivation,.cgDecision,.cgSubmit{grid-template-columns:1fr 1.15fr;gap:13px}.cgFlow{grid-template-columns:1fr 15px 1.4fr 15px 1.4fr;gap:4px}.cgMachine{grid-template-columns:1fr}.cgMachine img{max-height:55px}.cgGeometry{grid-template-columns:1fr 1fr 1.1fr;gap:9px}.cgFades{padding-left:7px}.cgTarget img{object-fit:contain}.cgScout,.cgTarget{height:auto;width:100%}}
+@media(max-width:535px){.cgMotivation,.cgDecision,.cgSubmit{grid-template-columns:1fr}.cgObjects img{max-height:78px}.cgEarly img{max-height:100px}.cgMiniRow img{max-height:74px}.cgGeometry{grid-template-columns:1fr 1fr}.cgGeometry .cgGeoText{grid-column:1/-1}.cgScout,.cgTarget{max-height:115px;width:115px}.cgAnswer{padding:0 0 0 9px}.cgAnswer>strong{font-size:28px}.cgVerdict{min-height:0}.cgAnswer>strong,.cgVerify{display:inline-block;margin-right:13px}}
+
+.ctTrain,.ctHeld{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,4vw,77px);align-items:center;width:100%}.ctTrain section,.ctHeld section{min-width:0}.ctCaption{font:550 clamp(13px,1.18vw,21px)/1.38 var(--font);color:#b8cfde}.ctAttempts{display:flex;gap:clamp(4px,.6vw,12px);margin:clamp(12px,2vh,28px) 0}.labstage .ctAttempts button{flex:1;display:grid;align-content:center;justify-items:center;min-width:0;border:1px solid #425464;border-radius:5px;background:#202b35;color:#c8d5df;padding:clamp(7px,1vw,18px) 2px;cursor:pointer}.labstage .ctAttempts button.ctPass{background:#203a31;border-color:#47715c;color:#a4e0c0}.labstage .ctAttempts button[aria-pressed=true]{outline:2px solid #d7e5ee;outline-offset:2px}.ctAttempts strong{font:520 clamp(22px,2.5vw,42px)/1 var(--font)}.ctAttempts small{font:550 clamp(11px,.9vw,16px)/1.3 var(--mono);margin-top:.48em}
+.ctRead.meReadTrial{display:block;min-height:5.3em}.ctRead>div{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.ctRead b{color:#e7f0f5;font:550 clamp(15px,1.3vw,24px)/1.3 var(--font)}.ctReward,.ctRead small,.ctMore{font:480 clamp(12px,1.06vw,19px)/1.45 var(--font);color:#b5c6d1}.ctReward.ctWin{color:#a7dfbc}.ctReward.ctLoss{color:#e9b08b}.labstage .ctRead p,.labstage .ctUpdate p{font:450 clamp(15px,1.43vw,24px)/1.42 var(--font);margin:.4em 0;color:#d1dfe7}.ctUpdate{padding-inline-start:clamp(14px,2vw,36px);border-inline-start:2px solid #637d8f}.labstage .ctUpdate h3{font:590 clamp(22px,2.18vw,39px)/1.12 var(--font);color:#e2eef4;margin:.4em 0}.ctMore{border-top:1px solid #374956;margin-top:.8em;padding-top:.65em}
+.ctHeld{margin-top:clamp(9px,2vh,24px)}.ctBar{margin-top:clamp(11px,2vh,24px)}.ctBar>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:#d6e3ea;font:480 clamp(16px,1.55vw,27px)/1.25 var(--font)}.ctBar b{font-weight:600}.ctTrack{height:clamp(10px,1.2vw,19px);background:#263541;margin-top:7px}.ctTrack i{display:block;height:100%;background:#88badf}.ctBar+.ctBar .ctTrack i{background:#91d9b8}.ctGain{display:block;line-height:1.15;letter-spacing:-.04em;color:#a5dfbf;font:580 clamp(33px,3.7vw,65px)/1.15 var(--font);margin:.22em 0}.ctGain small{font-size:.40em;letter-spacing:0;white-space:nowrap}.labstage .ctUpdate p.ctInterval{font-size:clamp(13px,1.1vw,19px);color:#c8dae5}
+@media(max-width:700px){.ctTrain,.ctHeld{grid-template-columns:1fr;gap:12px}.ctUpdate{border-inline-start:0;border-top:1px solid #526a7a;padding:9px 0 0}.ctRead.meReadTrial{min-height:0}.ctMore{border:none;margin:.4em 0;padding:0}.ctAttempts{margin:11px 0}.ctGain{margin:1px 0}.ctBar{margin-top:7px}}
+
+.comInvite{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.45fr);align-items:center;gap:clamp(28px,6vw,95px);max-width:1230px;width:100%;margin:auto}.comPeople{margin:0;display:grid;justify-items:center;align-content:center}.comPeople img{display:block;max-width:100%;width:clamp(130px,18vw,285px);height:clamp(135px,26vh,305px);object-fit:contain}.comPeople figcaption{max-width:16em;text-align:center;font:530 clamp(15px,1.5vw,26px)/1.28 var(--font);letter-spacing:-.025em;color:#d8e9f5;margin:11px 0 0}
+.comAsks{display:flex;flex-direction:column}.comAsks a{display:block;border-top:1px solid #4b5966;padding:clamp(8px,1.45vh,18px) 0;text-decoration:none;color:inherit}.comAsks a>span{font:600 clamp(11px,.93vw,16px)/1.3 var(--mono);color:#aed6f8}.comAsks a:nth-child(2)>span{color:#a9dbbd}.comAsks a:nth-child(3)>span{color:#c9b4dc}.labstage .comAsks h3{margin:.17em 0 .15em;font:570 clamp(18px,1.75vw,32px)/1.16 var(--font);color:#eaf3f8;letter-spacing:-.035em}.comAsks h3 i{font:450 .7em var(--font);color:#96abb9}.labstage .comAsks p{margin:0;font:440 clamp(13px,1.15vw,21px)/1.35 var(--font);color:#b7c9d6}.comAsks a:hover h3,.comAsks a:focus-visible h3{color:#a8d6fb}
+.comQA{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.68fr);gap:clamp(35px,5.4vw,95px);align-items:center;max-width:1030px;width:90%}.comQACopy h1{font:550 clamp(80px,10.6vw,168px)/.98 var(--font);color:#ecf4fa;letter-spacing:-.08em;margin:0 0 .22em}.comQACopy h2{font:530 clamp(21px,2.1vw,37px)/1.35 var(--font);letter-spacing:-.025em;color:#e4eff6;margin:0}.comQACopy .comContact{display:inline-block;color:#a7d0f0;font:470 clamp(15px,1.35vw,24px)/1.5 var(--font);margin:.18em 0 0;text-decoration:none}.comProjects{display:flex;gap:clamp(10px,1.6vw,27px);flex-wrap:wrap;border-top:1px solid #364856;margin:clamp(16px,3.6vh,37px) 0 0;padding-top:13px}.comProjects a{color:#c3d4df;font:510 clamp(12px,1.08vw,19px)/1.5 var(--font);text-underline-offset:.18em}.comMascot{width:100%;max-height:46vh;object-fit:contain}
+@media(max-width:720px){.comInvite{grid-template-columns:1fr;gap:13px}.comPeople{display:flex;justify-content:flex-start;text-align:left;gap:16px}.comPeople img{height:76px;width:84px}.comPeople figcaption{text-align:left;align-self:center;margin:0}.comAsks a{padding:8px 0}.comQA{grid-template-columns:1fr;width:100%;gap:14px;text-align:center;justify-items:center}.comQACopy h1{font-size:82px}.comMascot{width:165px;height:145px;grid-row:1}.comProjects{justify-content:center}}
+
+.comPeople img{width:clamp(125px,17vw,240px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #233443}
+@media(max-width:720px){.comPeople img{width:76px}}
+</style>
 </head>
 <body>
 
@@ -3603,259 +3649,278 @@ const body=h.querySelector('.bcBody');
    choose(h,'bcsplit',i=>{split=i;draw();});choose(h,'bcarm',i=>{arm=i;draw();});draw();
  });
 }
-E.trainingBatch=[{"reward":0,"outcome":"some_nulled"},{"reward":1,"outcome":"pass"},{"reward":1,"outcome":"pass"},{"reward":0,"outcome":"none_nulled"},{"reward":0,"outcome":"no_submission_rejected"},{"reward":0,"outcome":"no_submission_rejected"},{"reward":0,"outcome":"no_submission_rejected"},{"reward":0,"outcome":"no_submission_length"}];
 {
-  const root = 'https://github.com/KeWang0622/MRFoundry/blob/c914c3b5dc5979bd71e9d267e3ad4a630daeca49/skills/';
-  const skill = root+'mri-reconstruction/SKILL.md';
-  const guide = root+'mri-reconstruction/references/quantitative-maps.md';
-  const helper = root+'mri-reconstruction/scripts/qmri_fit.py';
-  const pulse = root+'pulse-sequence-design/SKILL.md';
-  const hardware = root+'mri-hardware/SKILL.md';
-  const bench = 'https://github.com/KeWang0622/MRIAgentBench/blob/08d034b65ac87375752d4f4d445481aee16e6031/families/relax-01-t2-b1-mapping';
-  const tutorial = 'https://github.com/KeWang0622/KeWang0622.github.io/blob/3f5d5d8/slides/mrfoundry/index.html';
-  const connections = [
-    ['Physics','Which signal carries T₂?','Watch how the echo signal fades. Imperfect radio pulses can add signal to later echoes, changing the shape of the decay.','This changes the model the fitting software needs.'],
-    ['RF hardware','Did the tissue receive the intended pulse?','Some parts of the object receive a weaker radio pulse. That changes the echoes and can make T₂ look longer than it is.','Tell the fitting software what pulse was prescribed and how much its strength could vary.'],
-    ['Acquisition','When was each echo sampled?','Read the number of echoes and the spacing from the acquisition file. A 10 ms spacing gives echoes at 10, 20, 30 ms and so on.','Pass those times, in order, to the signal model.'],
-    ['Fitting software','Which model explains the echo train?','Use an extended phase graph (EPG) to predict the echoes at candidate T₂ values and transmit strengths. Match those curves to the measurements.','Return a T₂ map in the requested time units and a map of the local pulse-strength scale.'],
-    ['Validation','How would we detect a wrong answer?','Plot the fit against the actual echoes. Test known values, inspect low-transmit regions and rerun with a different echo spacing.','A systematic mismatch sends us back to the protocol or the model.']
+  const first='https://github.com/KeWang0622/KeWang0622.github.io/blob/e278fa63a5d7aed687dfbd83814c00b97b821dc8/slides/mri-research/index.html';
+  const branded='https://github.com/KeWang0622/KeWang0622.github.io/blob/3f5d5d8/slides/mrfoundry/index.html';
+  const release='https://github.com/KeWang0622/MRFoundry/blob/c914c3b5dc5979bd71e9d267e3ad4a630daeca49';
+  const skills=release+'/skills/';
+  const readSkill=id=>skills+id+'/SKILL.md';
+  const qref=skills+'mri-reconstruction/references/quantitative-maps.md';
+  const paper='https://doi.org/10.1002/mrm.1241';
+  const nodes=[
+    ['Physics','What shapes the echoes?','Transverse relaxation weakens the signal. Imperfect refocusing also creates stimulated echoes, so the decay can depart from a single exponential.','Physics changes the choice of fitting model.'],
+    ['Sequence','What does the fitter need to know?','For a train of spin echoes, record the echo spacing, pulse angles and number of echoes. Keep the image files in acquisition order.','Echo times and pulse settings become inputs to the fitter.'],
+    ['Hardware','Did the pulse reach its prescribed angle?','The transmit field can vary across a sample. At 70% of nominal strength, a 180° refocusing pulse delivers about 126°.','The fit must account for transmit strength as well as T₂.'],
+    ['Experiments','What would reveal a biased estimate?','Use an object with a known T₂. Change the echo spacing and measure it again. A change in the answer calls for a closer look.','A controlled acquisition tests the assumptions in the analysis.'],
+    ['Reconstruction','Are the echoes comparable?','If the inputs are raw multi-coil data, reconstruct every echo in the same geometry and use consistent coil weights.','The fitting software needs comparable signal levels across echoes.'],
+    ['Learned recon','Would a learned method preserve the signal?','This step is optional. If a learned reconstruction is used, compare its T₂ bias with a conventional method on the same inputs.','An image-quality gain may change the quantitative result.'],
+    ['Analysis','Does the model explain the measurements?','Fit T₂ and transmit strength jointly when refocusing is imperfect. Plot the residual at each echo and examine regions with weak transmit fields.','The residuals can send us back to the pulse model.'],
+    ['Writing','How far does the evidence go?','Report the acquisition, model assumptions, software and source data next to the measured bias. Name the conditions that still need testing.','An unresolved discrepancy becomes the next experiment.']
   ];
-  const nodePos=[[50,14],[80,37],[69,78],[31,78],[20,37]];
-
-  function expertiseMap(i) {
-    const centers=nodePos.map(([x,y])=>[x*5,y*2.9]);
-    const links=[[0,1],[1,2],[2,3],[3,4],[4,0],[1,3],[4,2]];
-    const lines=links.map(([a,b])=>{
-      const [x,y]=centers[a], [u,v]=centers[b];
-      const w=(a===i||b===i)?' active':'';
-      return '<path class="fryEdge'+w+'" d="M'+x+' '+y+' Q250 153 '+u+' '+v+'"/>';
+  const edges=[[0,1],[1,2],[1,3],[2,3],[3,4],[4,6],[0,6],[3,5],[5,4],[6,7],[7,3],[2,6]];
+  function ring(selected){
+    const r=140,c=222,xy=nodes.map((_,i)=>[c+r*Math.sin(i*Math.PI/4),c-r*Math.cos(i*Math.PI/4)]);
+    const edge=(a,b,j)=>{const on=a===selected||b===selected;return '<path data-from="'+a+'" class="cfChord '+(on?'lit ':'')+(j===10?'feedback':'')+'" d="M'+xy[a].join(' ')+' Q222 222 '+xy[b].join(' ')+'"/>';};
+    const symbols=nodes.map(([name],i)=>{
+      const [x,y]=xy[i],angle=i*Math.PI/4,dx=Math.sin(angle),dy=-Math.cos(angle),tx=x+dx*15,ty=y+(i===0?-29:i===4?40:dy*13+6);
+      const anchor=(i===0||i===4)?'middle':(dx>0?'start':'end');
+      return '<g class="cfNode '+(selected===i?'selected':'')+'" role="button" tabindex="0" aria-pressed="'+(selected===i)+'" aria-label="Explore '+name+'" data-cf-node="'+i+'"><circle class="cfHit" cx="'+x+'" cy="'+y+'" r="22"/><circle class="cfPoint" cx="'+x+'" cy="'+y+'" r="10"/><text class="cfNodeText" x="'+(i===0||i===4?x:tx)+'" y="'+ty+'" text-anchor="'+anchor+'">'+name+'</text></g>';
     }).join('');
-    return '<div class="fryMap"><svg aria-hidden="true" viewBox="0 0 500 290" preserveAspectRatio="none"><ellipse class="fryOrbit" cx="250" cy="147" rx="160" ry="107"/>'+lines+'</svg><div class="fryNucleus">T₂ <small>measurement</small></div>'+connections.map((n,j)=>'<button type="button" data-fry-node="'+j+'" style="left:'+nodePos[j][0]+'%;top:'+nodePos[j][1]+'%" aria-pressed="'+(i===j)+'">'+n[0]+'</button>').join('')+'</div>';
+    return '<svg class="cfRing" width="444" height="444" viewBox="0 0 444 444" role="group" aria-label="Eight connected research capabilities. Choose an area to inspect its role in T₂ mapping."><circle class="cfOrbit" cx="222" cy="222" r="140"/><circle class="cfOrbit inner" cx="222" cy="222" r="87"/>'+xy.map(([x,y])=>'<path class="cfSpoke" d="M222 222L'+x+' '+y+'"/>').join('')+edges.map(([a,b],j)=>edge(a,b,j)).join('')+'<rect class="cfHub" x="156" y="192" width="132" height="60" rx="9"/><text class="cfHubTitle" x="222" y="218" text-anchor="middle">Measuring T₂</text><text class="cfHubSub" x="222" y="238" text-anchor="middle">one experiment</text>'+symbols+'</svg>';
   }
-
-  lab('MRFoundry','Expert knowledge','How would an MR physicist plan a T₂ measurement?',
-    'The answer depends on what the scanner produced, what the fitting code assumes and how we can test those assumptions.',
-    source(tutorial,'Original MRFoundry tutorial map')+' · '+source(pulse,'Sequence design')+' · '+source(guide,'Quantitative mapping'),65,
-    'Keep one objective at the center, as in the original tutorial’s connected capabilities figure. Select RF hardware: a transmitter can under-rotate a spin even when the sequence file says 180 degrees. Select fitting software: stimulated echoes change the shape that the estimator must explain. Select validation: a bad fit sends the researcher back to the model or the protocol. These links are the knowledge that needs to reach the agent.',
-    [[tutorial,'Original capability map'],[hardware,'Hardware guidance'],[pulse,'Sequence skill'],[guide,'Quantitative model guidance']],h=>{
-      h.innerHTML='<div class="fryGrid"><div class="fryMapHost"></div><div class="fryCopy" aria-live="polite"></div></div>';
-      function select(i,focus) {
-        h.querySelector('.fryMapHost').innerHTML=expertiseMap(i);
-        const d=connections[i];
-        h.querySelector('.fryCopy').innerHTML='<p class="fryOver">'+d[0]+'</p><h3>'+d[1]+'</h3><p>'+d[2]+'</p><div class="fryImplication">'+d[3]+'</div>';
-        h.querySelectorAll('[data-fry-node]').forEach((b,j)=>b.onclick=()=>select(j,true));
-        if(focus)h.querySelector('[data-fry-node="'+i+'"]').focus({preventScroll:true});
-      }
-      select(1,false);
+  lab('MRFoundry','The expert’s view','What does an MR expert connect to measure T₂?',
+    'One measurement depends on the hardware that creates the echoes, the software that fits them, and the evidence that checks the answer.',
+    source(first,'Original tutorial · One paper, many capabilities')+' · '+source(qref,'T₂ mapping guidance'),50,
+    'The first tutorial called this “One paper, many capabilities”. Its circular map named eight areas and linked them around a concrete research question, including a feedback path from writing to experiment. Here the question is measuring T2. Start with hardware, then select analysis. The magnitudes depend on the local radiofrequency transmit field; the model must represent imperfect refocusing. These eight areas are research capabilities. The next slide shows how the seven packages organize guidance across them.',
+    [[first,'First published capability map and dependencies'],[branded,'MRFoundry-branded tutorial'],[qref,'EPG and transmit-field assumptions']],h=>{
+      h.innerHTML='<div class="cfMapLayout"><div class="cfMapSlot"></div><div class="cfDetail" aria-live="polite"></div></div>';
+      function draw(i,focus=false){
+        const item=nodes[i];h.querySelector('.cfMapSlot').innerHTML=ring(i);
+        h.querySelector('.cfDetail').innerHTML='<span class="cfKicker">'+item[0]+'</span><h3>'+item[1]+'</h3><p>'+item[2]+'</p><p class="cfInference">'+item[3]+'</p>';
+        h.querySelectorAll('[data-cf-node]').forEach((b,j)=>{b.onclick=()=>draw(j,true);b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();draw(j,true);}};});
+        const svg=h.querySelector('.cfRing'),v=Array.from(svg.querySelectorAll('.cfChord.lit'));
+        const marks=v.map(path=>{
+          const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
+          dot.setAttribute('r','3.5');dot.setAttribute('fill','#efbd7e');dot.style.pointerEvents='none';dot.style.opacity='0';svg.insertBefore(dot,svg.querySelector('.cfHub'));
+          return [path,dot,path.getTotalLength()];
+        });
+        reveal(h,p=>marks.forEach(([path,dot,len])=>{
+          const start=Number(path.dataset.from)===i;const loc=path.getPointAtLength((start?p:1-p)*len);
+          dot.setAttribute('cx',loc.x);dot.setAttribute('cy',loc.y);dot.style.opacity=String(Math.sin(p*Math.PI));
+        }),1.05);
+        if(focus)h.querySelector('[data-cf-node="'+i+'"]').focus({preventScroll:true});
+      }draw(2);
     });
 
-  const files=[
-    ['SKILL.md','The instructions','Read the acquisition metadata before fitting. Use the stated signal model and time origin. Test the entry point on an input with different protocol settings.',skill,'Instructions, lines 57–65'],
-    ['references/quantitative-maps.md','The model choice','A weak pulse changes the shape of the echoes. The guide explains how to compare the data with simulated echo trains for different T₂ values and pulse strengths.',guide,'Quantitative mapping reference'],
-    ['scripts/qmri_fit.py','The executable tool','epg_t2_dictionary computes candidate echo trains from the actual timing and pulse angles. fit_dictionary returns the matching T₂ and B₁⁺ for each voxel.',helper,'Source of the fitting functions']
+  const groups=[
+    ['Research and planning',[['mri-research','MRI physics and research hub','Find the relevant physics, references and analysis tools. For a T₂ question, locate the quantitative-mapping guide.'],['mri-research-workflow','Research workflow','Set a research question, choose controls, plan the evaluation and record what the evidence supports.']]],
+    ['Scanner and acquisition',[['mri-hardware','RF and scanner hardware','Relate coils, RF fields, gradients and system limits to the proposed experiment.'],['pulse-sequence-design','Pulse sequences','Build the RF, gradient and readout events in PyPulseq. Read the exported sequence back to check timing and k-space.']]],
+    ['Reconstruction',[['mri-reconstruction','Reconstruction','Turn raw data into images or maps. For a multi-coil experiment, inspect the sampling mask and coil sensitivities before choosing an inverse model.'],['deep-learning-recon','Learned reconstruction','Choose training and validation splits, compare with a conventional baseline, and test whether a learned method preserves the quantity of interest.']]],
+    ['Diffusion',[['diffusion-mri','Diffusion MRI','Check gradient directions, motion and distortions before fitting a diffusion model or estimating fiber directions.']]]
   ];
-  lab('MRFoundry','Inside an MRI skill','Where does the agent find that expertise?',
-    'MRFoundry packages an expert’s instructions, references and runnable tools together. Here is the reconstruction skill that covers T₂ mapping.',
-    source(skill,'mri-reconstruction')+' · '+source(guide,'Model guidance')+' · '+source(helper,'Python functions'),55,
-    'Open the three actual files. SKILL.md tells the agent which route to follow. The reference explains when the simplified decay model breaks and how to restrict the transmit range. The Python helper gives the agent a tested alternative to writing its own EPG implementation. Its time arguments are in seconds, so the agent must convert milliseconds at the interface. The text on this slide paraphrases the pinned files.',
-    [[skill,'Published skill instructions'],[guide,'Reference for imperfect refocusing'],[helper,'Published numerical helper']],h=>{
-      h.innerHTML='<div class="fryFiles"><div class="fryTree"><div class="fryPath">skills / mri-reconstruction /</div>'+files.map((a,i)=>'<button type="button" data-fry-file="'+i+'" aria-pressed="'+(!i)+'"><span class="fryFileMark" aria-hidden="true">└</span><code>'+a[0]+'</code></button>').join('')+'</div><div class="fryCopy" aria-live="polite"></div></div>';
-      function open(i) {
-        const d=files[i];
-        h.querySelectorAll('[data-fry-file]').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
-        const sourceLine=i===2?'<pre class="frySmallCode">epg_t2_dictionary(…)\nfit_dictionary(…)</pre>':'';
-        h.querySelector('.fryCopy').innerHTML='<p class="fryOver">'+d[0]+'</p><h3>'+d[1]+'</h3><p>'+d[2]+'</p>'+sourceLine+'<div class="fryFileSource">'+link(d[3],d[4]+' ↗')+'</div>';
+  const all=groups.flatMap(g=>g[1]);
+  lab('MRFoundry','Research knowledge, organized into skills','Where does the agent find MRI expertise?',
+    'MRFoundry organizes expert guidance into seven research skills. Each tells an agent how to approach a task, which tools to use and what to check.',
+    source(release+'/README.md','MRFoundry · seven installable skills')+' · '+source(first,'Original skill collection'),55,
+    'Introduce the library before opening an example. The agent receives reusable instructions, references, and sometimes executable helpers. The selected task determines which skills it consults. RF physics and image analysis span the published packages. They do not need their own invented skill names. BART, SigPy and PyPulseq are tools the instructions may recommend. Click a skill to show its actual file and scope. A single agent can consult several skills.',
+    [[release+'/README.md','Package overview'],[readSkill('mri-research'),'Hub instructions'],[readSkill('mri-reconstruction'),'Reconstruction skill']],h=>{
+      const left=groups.map(([label,entries])=>'<section><h4>'+label+'</h4>'+entries.map(a=>'<button type="button" data-cf-skill="'+all.indexOf(a)+'" aria-pressed="false">'+a[1]+'</button>').join('')+'</section>').join('');
+      h.innerHTML='<div class="cfLibrary"><div class="cfShelves" aria-label="Seven installable skills">'+left+'</div><div class="cfDetail" aria-live="polite"></div></div>';
+      function select(i){
+        h.querySelectorAll('[data-cf-skill]').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+        h.querySelector('.cfDetail').innerHTML=i<0?'<span class="cfKicker">Inside a skill folder</span><h3>What the agent reads</h3><dl class="cfParts"><dt>SKILL.md</dt><dd>Instructions for choosing a method and checking its output.</dd><dt>references/</dt><dd>Scientific assumptions and method-specific guidance.</dd><dt>scripts/</dt><dd>Runnable helpers where the skill supplies them.</dd></dl>':'<span class="cfKicker">Published skill</span><h3>'+all[i][1]+'</h3><p>'+all[i][2]+'</p><div class="cfPath">'+link(readSkill(all[i][0]),all[i][0]+'/SKILL.md ↗')+'</div><button type="button" class="cfBack">Back to skill structure</button>';
+        const back=h.querySelector('.cfBack');if(back)back.onclick=()=>select(-1);
       }
-      h.querySelectorAll('[data-fry-file]').forEach((b,i)=>b.onclick=()=>open(i));open(0);
+      h.querySelectorAll('[data-cf-skill]').forEach((b,i)=>b.onclick=()=>select(i));select(-1);
     });
 
-  const runs=[{"spacing":10.0,"t":[10.0,20.0,30.0,40.0,50.0,60.0,70.0,80.0,90.0,100.0,110.0,120.0,130.0,140.0,150.0,160.0],"echo":[0.624246,0.692115,0.535786,0.513644,0.452829,0.402025,0.356524,0.329988,0.278423,0.264417,0.224934,0.20844,0.1803,0.168139,0.14168,0.135962],"mono":[0.686732,0.616479,0.553413,0.496799,0.445977,0.400353,0.359397,0.322631,0.289626,0.259997,0.233399,0.209523,0.188088,0.168847,0.151574,0.136068],"epg":[0.624246,0.692115,0.535786,0.513644,0.452829,0.402025,0.356524,0.329988,0.278423,0.264417,0.224934,0.20844,0.1803,0.168139,0.14168,0.135962],"monoT2":92.7,"fitT2":80.0,"b1":0.7,"monoError":6.7},{"spacing":14.0,"t":[14.0,28.0,42.0,56.0,70.0,84.0,98.0,112.0,126.0,140.0,154.0,168.0,182.0,196.0,210.0,224.0],"echo":[0.593801,0.637103,0.463323,0.432627,0.358719,0.309254,0.257557,0.233298,0.182611,0.171744,0.134684,0.123977,0.098509,0.092053,0.070096,0.068749],"mono":[0.651006,0.560165,0.482,0.414743,0.35687,0.307073,0.264224,0.227355,0.19563,0.168332,0.144843,0.124632,0.107241,0.092277,0.0794,0.068321],"epg":[0.593801,0.637103,0.463323,0.432627,0.358719,0.309254,0.257557,0.233298,0.182611,0.171744,0.134684,0.123977,0.098509,0.092053,0.070096,0.068749],"monoT2":93.2,"fitT2":80.0,"b1":0.7,"monoError":8.0}];
-  function echoChart(run,model){
-    const x=t=>47+354*t/run.t.at(-1),y=a=>143-117*a;
-    const pts=arr=>arr.map((v,i)=>(i?'L':'M')+x(run.t[i]).toFixed(2)+' '+y(v).toFixed(2)).join(' ');
-    const dots=run.echo.map((a,i)=>'<circle cx="'+x(run.t[i]).toFixed(2)+'" cy="'+y(a).toFixed(2)+'" r="3.6"/>').join('');
-    const line=model?'<path class="fryCurve '+model+'" d="'+pts(run[model])+'"/>':'';
-    return '<figure class="fryChart"><svg viewBox="0 0 430 180" role="img" aria-label="Sixteen simulated CPMG echoes at '+run.spacing+' millisecond spacing. '+(model==='mono'?'The single-exponential fit misses the early echoes.':model==='epg'?'The EPG fit recovers the simulated curve.':'Only the input data are shown.')+'"><text x="10" y="15">Signal / M₀</text><path class="fryAxis" d="M47 25V143H401"/><path class="fryGridline" d="M47 84H401"/><text x="38" y="31" text-anchor="end">1</text><text x="38" y="147" text-anchor="end">0</text><text x="47" y="164">0</text><text x="401" y="164" text-anchor="end">'+run.t.at(-1)+' ms</text>'+line+'<g class="fryPoints">'+dots+'</g></svg><figcaption><span>● Simulated echoes</span>'+(model?'<b class="'+model+'">━ '+(model==='mono'?'Single-exponential fit':'EPG fit')+'</b>':'')+'</figcaption></figure>';
-  }
-  const steps=[
-    ['Read inputs','Read the acquisition file','Sixteen echoes, spaced 10 ms apart. Estimate T₂ while accounting for an unknown transmit scale.','Input: noiseless CPMG signal from one simulated voxel.'],
-    ['Read skill','Use the skill to select a model','The single-exponential fit returns 92.7 ms. It misses the alternating early echoes. The guide explains why a weak pulse can lift some echoes above the fitted curve.','Known T₂ in this demonstration: 80 ms.'],
-    ['Run tool','Fit T₂ and transmit strength together','Use the scan timing to simulate candidate echo trains and find the closest match. The best-fitting curve recovers T₂ = 80 ms and B₁⁺ scale = 0.70.','Tools: epg_t2_dictionary and fit_dictionary.'],
-    ['Recheck','Change the echo spacing and run again','The same fitter reads a new spacing of 14 ms. The echo train changes, but the estimated T₂ is still 80 ms and the transmit scale is still 0.70.','Known-value test on one noise-free voxel; the true values lie on the dictionary grid.']
+  const walkthrough=[
+    ['Request','Can the coil data recover missing samples?','The app supplies a known digital phantom, eight simulated receiver coils and a sampling mask. The mask retains 32% of k-space.','ref'],
+    ['Model','The model chooses a comparison','It consults the hardware and reconstruction skills. It asks for a zero-filled baseline and CG-SENSE using the same acquired samples and sensitivity maps.','mask'],
+    ['Tool','The app executes the requested computation','The original tutorial fills the missing k-space samples with zeros for the baseline. It also runs 24 iterations of regularized CG-SENSE.','zf'],
+    ['Observe','The tool returns images and errors','Against the known phantom, normalized image error is 0.212 for zero filling and 0.051 for CG-SENSE. The app gives both observations back to the model.','cg'],
+    ['Next call','The model can request another check','Before generalizing, rerun with another sampling mask or noise level. For this mask and phantom, CG-SENSE has the lower error.','cg']
   ];
-  lab('MRFoundry','Worked example','What does the agent do when a fit misses the echoes?',
-    'Follow a T₂ estimate from the input echoes to a test on a second acquisition setting.',
-    'Computed single-voxel demonstration · '+source(bench+'/code/generate.py','RELAX-01 signal generator')+' · '+source(helper,'MRFoundry fitter'),65,
-    'This is an illustrative agent workflow around code we actually ran. No model was called. One repository generated echoes using a CPMG EPG simulation and the skill’s published Python routines performed the fits. We set T2 to 80 ms, T1 to 1 second, the nominal refocusing to 180 degrees and the transmit scale to 0.70. The no-noise forward and inverse EPG models are matched, and the truth is on the grid. Use the demonstration to inspect model assumptions, not to claim real-world accuracy or benchmark performance. The next slide evaluates skill access in actual agent trials.',
-    [[bench+'/code/generate.py','Separate implementation that generated the echoes'],[guide,'Instructions for model selection'],[helper,'Executed numerical fitting helper']],h=>{
-      h.innerHTML=buttons('frywalk',steps.map(s=>s[0]))+'<div class="fryRun" aria-live="polite"></div>';
-      trace(h,'frywalk',i=>{
-        const d=steps[i],run=runs[i===3?1:0],mode=i===1?'mono':i>=2?'epg':'';
-        h.querySelector('.fryRun').innerHTML=echoChart(run,mode)+'<div class="fryCopy"><p class="fryOver">'+d[0]+'</p><h3>'+d[1]+'</h3><p>'+d[2]+'</p><div class="fryImplication">'+d[3]+'</div></div>';
-      });
+  const labels=[['ref','Known phantom'],['mask','Sampling mask'],['zf','Zero-filled'],['cg','CG-SENSE']];
+  lab('MRFoundry','The agent loop in practice','How does an MR agent decide what to try next?',
+    'Take the original tutorial’s eight-coil reconstruction. The model asks for a comparison, the app runs it, and the resulting images guide the next model call.',
+    'Recomputed phantom images · illustrative agent loop · '+source(first,'Coil reconstruction example')+' · '+source(paper,'Pruessmann et al., 2001'),65,
+    'The original deck asks whether coil information can recover an undersampled image. Its four-state agent graphic is a request, a model choice, a tool action, and an observation returned through the app. This walk-through applies that loop to Example 6. The four images and errors are recomputed from the original released code. This is a narrated workflow, not a recorded language-model run. Its deterministic variable-density mask kept 31.95% of a 128 by 128 complex grid even though the requested acceleration parameter was four. The comparison used eight coil maps, a 24-line calibration region, 24 CG iterations and regularization of 0.001. NRMSE is scale-matched to the known phantom. A different mask or noisy measurement is a proposed next experiment.',
+    [[first,'First published tutorial and computation'],[readSkill('mri-hardware'),'How the receiver coils encode position'],[readSkill('mri-reconstruction'),'How the signal is reconstructed'],[paper,'CG-SENSE method']],h=>{
+      h.innerHTML='<div class="cfFilm">'+labels.map(([k,t])=>'<figure data-cf-image="'+k+'"><img src="assets/community-sense-'+k+'.png" alt="'+t+' from the original eight-coil numerical phantom experiment"><figcaption>'+t+'</figcaption></figure>').join('')+'</div><div class="cfLoop" role="group" aria-label="Steps in the agent loop">'+walkthrough.map((w,i)=>'<button type="button" aria-pressed="false" data-cf-step="'+i+'">'+w[0]+'</button>').join('')+'<svg class="cfReturn" viewBox="0 0 1000 32" preserveAspectRatio="none" aria-hidden="true"><path d="M700 1 V22 Q700 28 690 28 H310 Q300 28 300 20 V6"/><path d="M295 12L300 5L305 12"/></svg><span class="cfReturnLabel">observation returns to the model</span></div><div class="cfObserveBar"><div class="cfObservation" aria-live="polite"></div><button class="cfPlay" data-cf-play type="button">Play the loop</button></div>';
+      function show(i){
+        h.querySelectorAll('[data-cf-step]').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+        h.querySelectorAll('[data-cf-image]').forEach(f=>f.classList.toggle('chosen',f.dataset.cfImage===walkthrough[i][3]));
+        h.querySelector('.cfObservation').innerHTML='<h3>'+walkthrough[i][1]+'</h3><p>'+walkthrough[i][2]+'</p>';
+      }
+      const play=h.querySelector('[data-cf-play]');
+      function settle(i){stopAnim();play.textContent='Play the loop';play.setAttribute('aria-pressed','false');show(i);}
+      function runLoop(){
+        if(!motionEnabled){settle(3);return;}
+        let last=-1;
+        play.textContent='Pause';play.setAttribute('aria-pressed','true');
+        animate(t=>{
+          const step=Math.min(4,Math.floor(t/2.3));
+          if(step!==last){show(step);last=step;}
+          if(t>=9.2){play.textContent='Play the loop';play.setAttribute('aria-pressed','false');return false;}
+        });
+        replayFigure=runLoop;
+      }
+      h.querySelectorAll('[data-cf-step]').forEach((b,j)=>b.onclick=()=>{settle(j);replayFigure=runLoop;});
+      play.onclick=()=>{
+        if(play.getAttribute('aria-pressed')==='true'){stopAnim();play.textContent='Play the loop';play.setAttribute('aria-pressed','false');}
+        else runLoop();
+      };
+      settle(0);replayFigure=runLoop;h._redraw=()=>{settle(3);replayFigure=runLoop;};
     });
 }
+
 {
   const pairedStudy=BEN+'/blob/08d034b/docs/RESULTS.md';
-  const latestStudy=FOU+'/pull/37';
-  lab('MRFoundry','Testing expert guidance','Does the same agent do better with a skill?',
-    'We ran each model twice on the same Core tasks, with the same tools and time limit. In one run the agent could consult MRFoundry.',
-    source(pairedStudy,'Paired study · Nov 3')+' · '+source(latestStudy,'Single-model evaluation · Dec 7'),65,
-    'One pass means that the agent delivered the requested files and the grader accepted the measurements and reruns required by that task. In Core, 39 pairs passed only with skills and 13 passed only without them, for a net gain of 26. Hard pools different model cohorts and its interval crosses zero. The December study asks a separate question about end-to-end success for one agent with the skill package. Of 236 scheduled attempts on new instances from familiar families, 131 passed, 48 started but did not pass, and 57 lost the server connection before the first model turn. Those 57 belong in the denominator. None of these experiments updates model weights.',
-    [[pairedStudy,'Paired counts and intervals'],[latestStudy,'December run accounting']],h=>{
-      h.innerHTML=buttons('meStudy',['Paired Core','Paired Hard','December run'])+'<div class="meStudyBody" aria-live="polite"></div>';
-      const body=h.querySelector('.meStudyBody');
+  lab('MRFoundry','Testing expert guidance','Giving the same model expert guidance raised Core passes',
+    'Each model ran twice on the same task, with the same tools and time limit. Only one run in each pair could consult MRFoundry.',
+    source(pairedStudy,'Paired study design and results'),65,
+    'One pass means that the grader accepted the required outputs and checks. Ten models each attempted the same 24 Core cases with and without MRFoundry. Among the 240 paired attempts, 39 passed only with skills, and 13 passed only without them. The net gain is 26 passes, or 10.8 percentage points. Switch to Hard if there is time. Models covered different sets of Hard tasks, and the paired interval includes zero. These experiments change what the agent can consult while solving the task. They leave the weights of the underlying model fixed. That distinction motivates the next experiment.',
+    [[pairedStudy,'Paired counts and intervals']],h=>{
+      h.innerHTML=buttons('meStudy',['Core tasks','Hard tasks'])+'<div class="meStudyBody" aria-live="polite"></div>';
       function draw(i){
-        if(i===2){
-          const outcomes=[['Passed',131,'ok'],['Started and did not pass',48,'fail'],['Disconnected before the model acted',57,'unstarted']];
-          body.innerHTML='<div class="plainRun"><div class="plainRunHead"><span>Qwen3.8-27B with MRFoundry · 236 scheduled runs</span><strong>55.5% passed</strong></div><div class="plainSplit">'+outcomes.map(([name,n,key])=>'<div class="'+key+'" style="flex:'+n+'"><b>'+n+'</b></div>').join('')+'</div><div class="plainLegend">'+outcomes.map(([name,n,key])=>'<div><i class="'+key+'"></i><span>'+name+'</span></div>').join('')+'</div><p class="plainRunNote">New instances from eight familiar task types. This study measures end-to-end success for one model using the skill package.</p></div>';
-          return;
-        }
         const a=V.bench[i?'hard':'core'].all;
         const signed=v=>(v<0?'−':'+')+Math.abs(v*100).toFixed(1);
-        body.innerHTML='<div class="plainCompare"><div class="plainMeasure"><div class="plainTitle">Runs that passed every check</div><div class="plainRows">'+
+        h.querySelector('.meStudyBody').innerHTML='<div class="plainCompare"><div class="plainMeasure"><div class="plainTitle">Runs that passed every check</div><div class="plainRows">'+
           [['Without skills',a.A],['With MRFoundry',a.S]].map(([label,n])=>'<div class="plainBar"><div class="plainBarHead"><span>'+label+'</span><b>'+n+' / '+a.n+'</b></div><div class="plainTrack"><i style="width:'+100*n/a.n+'%"></i></div><small>'+pct(n/a.n)+' passed</small></div>').join('')+
           '</div></div><div class="plainEvidence"><span>Change in pass rate</span><strong>'+signed(a.diff)+' pp</strong><p>95% interval '+signed(a.ci[0])+' to '+signed(a.ci[1])+' percentage points.</p><p>'+(i?'The interval includes zero. Models attempted different sets of Hard tasks.':'Across 240 matched model–task pairs, skills yielded 26 additional passes.')+'</p></div></div>';
       }
       choose(h,'meStudy',draw);draw(0);
     });
 }
+
 {
-  const task=GYM+'/tree/a1eab5a/envs/scanner-t2decay-v0';
-  lab('MR Gym','From guidance to practice','What if the agent has to choose the next measurement?',
-    'A skill can explain how to fit a decay curve. To practice choosing the next echo, the model needs a scanner that responds to its choices.',
-    source(reconSkill,'MRFoundry instructions')+' · '+source(task,'Virtual T₂ experiment'),55,
-    'In our benchmark the echoes were already on disk. A person could write down what to check, and the agent could consult that guidance while it ran. In the Gym, move one step earlier in the experiment. Imagine the first readout is already back. If the samples fade at different rates, when would you look again? Pause for a guess. The agent can spend some of its scan budget, observe the result, and decide again. Those actions can later become training data for the model. The two illustrations use different simulated objects and different acquisitions. The Bench task records a train of echoes after one excitation, where imperfect refocusing can distort the decay. In this Gym task each point comes from a separate spin-echo scan, with recovery kept comparable. That is why the Gym example can fit a simpler decay model.',
-    [[task,'T₂ procedure and scan budget'],[reconSkill,'Quantitative fitting skill']],h=>{
-      h.innerHTML='<div class="meBridge"><section><span class="meTag">MRI Agent Bench + MRFoundry</span><h3>The echoes are on disk.</h3><div class="meImages">'+
-        ['qmr-echo1','qmr-echo8','qmr-echo24'].map((s,i)=>'<figure><img src="assets/'+s+'.webp" alt="Benchmark phantom at '+[9.5,76,228][i]+' milliseconds"><figcaption>'+[9.5,76,228][i]+' ms</figcaption></figure>').join('')+
-        '</div><p>Use expert instructions to estimate T₂.</p></section><section><span class="meTag">MR Gym</span><h3>Only the first echo is back.</h3><div class="meImages"><figure><img src="assets/gym-t2-echo-1.webp" alt="First recorded observation from the Gym phantom"><figcaption>8.5 ms</figcaption></figure><div class="meUnknown" aria-label="Next echo time is up to the agent">?<small>next echo</small></div></div><p>Choose when to scan again, then inspect the signal.</p></section></div>';
-      const right=h.querySelector('.meBridge section:nth-child(2)');
-      reveal(h,p=>{right.style.opacity=.3+.7*p;right.style.transform='translateX('+((1-p)*12)+'px)';},.75);
-    });
-}
-{
- const project=GYM+'/tree/a1eab5a';
- const card=project+'/envs/scanner-t2decay-v0';
- const policySource=GYM+'/blob/a1eab5a/src/mrgym/envs/t2_decay/controls.py';
- const record='assets/gym-t2-episode.json';
- const image=(name,alt)=>'<img src="assets/gym-t2-'+name+'.webp" alt="'+alt+'">';
- const colors=['#ffac78','#8ad2ff','#91e8be'];
- const vials=['R1','R2','R3'];
- const data={"task":"Scanner/T2Decay-v0","engine":"mrgym-engine-0.3.0","source_commit":"a1eab5adf3132a7a80bd385b236f567238d83e59","level":3,"seed":0,"split":"train","generated_from":"mrgym.policies.run(env, policy); published scripts adaptive and one_image","truth":{"R1":36.47609387251162,"R2":134.70421491932436,"R3":210.30633686771736},"regions":[{"id":"R1","y_mm":-46.25,"x_mm":29.67,"radius_mm":11.5},{"id":"R2","y_mm":14.13,"x_mm":55.23,"radius_mm":11.5},{"id":"R3","y_mm":26.26,"x_mm":-50.99,"radius_mm":11.5}],"provisional_t2":{"R1":37.32,"R2":133.37,"R3":192.03},"policies":{"adaptive":{"scans":[{"te":8.5,"tr":636.4,"mean":{"R1":0.838104446,"R2":1.22166683,"R3":0.792971816,"background":0.0196928803},"cost":34.1836},{"te":32.0,"tr":654.0,"mean":{"R1":0.446485161,"R2":1.02429927,"R3":0.701633422,"background":0.012356356},"cost":35.046},{"te":138.3,"tr":733.7,"mean":{"R1":0.0248735045,"R2":0.467192515,"R3":0.419992443,"background":0.0180141451},"cost":38.9513},{"te":230.4,"tr":802.8,"mean":{"R1":0.0187805135,"R2":0.236879861,"R3":0.267232285,"background":0.0186743809},"cost":42.3372}],"estimate":{"R1":37.32,"R2":135.34,"R3":204.72},"reward":1.0,"used":150.5181,"budget":165.0,"replay_ok":true,"checks":{"deliverable_valid":true,"t2_within_tolerance_R1":true,"t2_within_tolerance_R2":true,"t2_within_tolerance_R3":true,"log_replays_within_budget":true,"measured":true}},"one_image":{"scans":[{"te":80.0,"tr":1500.0,"mean":{"R1":0.202935865,"R2":1.13873856,"R3":1.00325303,"background":0.0107879138},"cost":58.5}],"estimate":{"R1":41.56,"R2":400.0,"R3":244.89},"reward":0.0,"used":58.5,"budget":165.0,"replay_ok":true,"checks":{"deliverable_valid":true,"t2_within_tolerance_R1":false,"t2_within_tolerance_R2":false,"t2_within_tolerance_R3":false,"log_replays_within_budget":true,"measured":true}}},"status":"practice; excluded from admitted leaderboard"};
- const good=data.policies.adaptive,weak=data.policies.one_image;
- const legend=()=>'<div class="t2Legend">'+vials.map((v,i)=>'<span><i style="background:'+colors[i]+'"></i>Vial '+(i+1)+'</span>').join('')+'</div>';
- const pick=(h,key,fn)=>{choose(h,key,fn);fn(0);};
- lab('MR Gym','A virtual scanner','How does an agent run a virtual MRI experiment?',
- 'The agent chooses a scan. The simulator applies it to a hidden object and returns measurements that the agent can use to choose its next action.',
- 'MR Gym engine 0.3.0 · simulated phantom shown · '+source(project+'/envs','Task catalog'),55,
- 'This is a tool environment. Each episode provides a task, a hidden object and a scan-time budget. The transmit field, materials and noise can vary between objects. A scan costs simulated acquisition time. The console returns images and measurements. Only the final submission receives the task reward. Click the three examples to see how the action and the deliverable change across tasks. The map we show is visible to the audience and the verifier. The policy running the episode did not receive it.',
- [[project+'/docs/getting-started.md','Scanner interface'],[card,'T2 measurement task'],[project+'/envs/scanner-rfpulse-v1','RF design task']],h=>{
-   const examples=[
-    ['Measure T2','Choose echo times','Estimate how fast each vial’s signal decays.','The verifier compares each estimate with the stored T2.'],
-    ['Choose a field of view','Request a scout scan','Prescribe scan geometry that covers the object.','The verifier checks coverage, resolution and scan time.'],
-    ['Design an RF pulse','Request a pulse simulation','Submit a short pulse that excites the target slice.','The verifier tests the pulse on the hidden scanner.']
-   ];
-   h.innerHTML='<div class="t2Circuit"><div class="t2Actor"><span class="t2NodeLabel">Agent</span><strong class="t2Request"></strong><small>chooses the next action</small></div><span class="t2Arrow" aria-hidden="true">→</span><figure>'+image('hidden-map','Hidden T2 map of the simulated vial phantom, shown only for explanation')+'<figcaption>Virtual scanner<br><small>T₂ phantom shown</small></figcaption></figure><span class="t2Arrow" aria-hidden="true">→</span><figure>'+image('echo-1','First simulated spin-echo scan of the same phantom with marked regions')+'<figcaption>Observation<br><small>first T₂ echo shown</small></figcaption></figure></div><div class="t2Return"><span aria-hidden="true">↶</span> Measurements return to the agent before it chooses again.</div>'+buttons('t2task',examples.map(v=>v[0]))+'<div class="t2TaskOutcome" aria-live="polite"></div>';
-   pick(h,'t2task',i=>{const a=examples[i];h.querySelector('.t2Request').textContent=a[1];h.querySelector('.t2TaskOutcome').innerHTML='<b>'+a[2]+'</b> '+a[3];});
+ const gymBase=GYM+'/tree/a1eab5a';
+ const t2Task=gymBase+'/envs/scanner-t2decay-v0';
+ const fieldTask=gymBase+'/envs/scanner-nowrap-v1';
+ const gymDocs=GYM+'/blob/a1eab5a/docs/';
+ const traceURL='assets/gym-t2-episode.json';
+ const shot=(name,alt)=>'<img src="assets/'+name+'.webp" alt="'+alt+'">';
+ const echo=(n,alt)=>shot('gym-t2-echo-'+n,alt);
+ const renderTabs=(host,key,fn)=>{choose(host,key,fn);fn(0);};
+ lab('MR Gym','From skills to training','Why train the model after giving it skills?',
+ 'MRFoundry changes what the agent can read while it works. Its model weights stay fixed. For harder experiments, can training improve the decisions the model makes on unfamiliar objects?',
+ 'Synthetic vial phantoms · identical scan settings on three MR Gym objects · '+source(t2Task,'Virtual measurement task'),55,
+ 'In the paired study, we changed what the agent could read. In a training experiment, we change the model itself, for example by learning adapter weights. Imagine asking Qwen to measure the same property in each of these objects. A bright region in the first scan can fade quickly or slowly. Which additional measurement is worth the limited scan time? We need a place where the model can actually try the experiment, receive a consequence, then face a fresh object. The images show separate simulator seeds, acquired here with the same spin-echo protocol at TE 32 ms. This is a motivation for training, not evidence that Qwen learned on these phantoms.',
+ [[t2Task,'T2 task design'],[GYM+'/blob/a1eab5a/docs/training.md','Training procedure']],h=>{
+   h.innerHTML='<div class="cgMotivation"><div class="cgQuestion"><span class="cgLabel">The research question</span><h3>How should the model choose its next scan?</h3><p>Each object contains different materials. During training, the model can try a scan, see what it learned and use the final score to improve future choices.</p></div><figure class="cgObjects"><div>'+[0,1,2].map(i=>'<figure>'+shot('community-t2-object-'+i,'Simulated vial phantom '+(i+1)+' with the same acquisition settings')+'<figcaption>Object '+(i+1)+'</figcaption></figure>').join('')+'</div><figcaption>The same scan on three different objects</figcaption></figure></div>';
  });
- function signalChart(end){
-   const X=te=>55+te/250*412,Y=s=>178-s/1.3*146;
-   let s='<title>Signal measured in each vial over the selected echo times</title>';
-   for(const val of [0,.5,1])s+='<path d="M55 '+Y(val)+' H467" class="t2Grid"/><text x="46" y="'+(Y(val)+4)+'" text-anchor="end">'+val+'</text>';
-   for(const val of [0,50,100,150,200,250])s+='<text x="'+X(val)+'" y="198" text-anchor="middle">'+val+'</text>';
-   s+='<text x="55" y="18">Mean signal (a.u.)</text><text x="260" y="220" text-anchor="middle">Echo time (ms)</text>';
-   vials.forEach((v,i)=>{const pts=good.scans.slice(0,end).map(q=>[X(q.te),Y(q.mean[v])]);
-    s+='<polyline points="'+pts.map(pt=>pt.join(',')).join(' ')+'" fill="none" stroke="'+colors[i]+'" stroke-width="2.6"/>'+pts.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4.7" fill="'+colors[i]+'" stroke="#14202a" stroke-width="1.3"/>').join('');});
-   return '<svg viewBox="0 0 492 228" role="img" class="t2Chart">'+s+'</svg>';
- }
- lab('MR Gym','A T2 measurement','Two early echoes guide the next two scans',
- 'Each point comes from a separate spin-echo scan. A script uses its first two measurements of the three vials to choose when to sample again.',
- 'Scanner/T2Decay-v0 · level 3 · seed 0 · practice task · '+source(record,'Measured episode'),65,
- 'This is the actual adaptive control policy, with no language model or training step. Begin with the first echo. Its brightness also depends on proton density and recovery. The 32 ms echo gives a preliminary decay rate for each vial. The script uses the middle and longest preliminary T2 estimates, a factor of 1.2, and timing bounds to set its two later echoes. They are 138.3 and 230.4 ms in this world. It varies TR with TE to keep recovery comparable in this simulator. After four scans it fits log magnitude against echo time, excluding late echoes near the noise floor. The graph connects measured region means. The images share a fixed grayscale window. This is an example of feedback. A well-designed fixed scan list can also perform well.',
- [[card,'Task and scoring'],[policySource,'Adaptive policy'],[record,'Two scripted episodes']],h=>{
-   h.innerHTML=buttons('t2stage',['First echo','Second echo','Follow-up scans'])+'<div class="t2Measure"><figure class="t2Frame"></figure><div><div class="t2Curve"></div>'+legend()+'</div></div><div class="t2Readout" aria-live="polite"></div>';
-   const info=[
-    ['The first image gives a starting signal.','A single brightness value also depends on how much signal a vial started with.'],
-    ['The three vials fade at different rates.','The first two measurements give preliminary T2 estimates of 37, 133 and 192 ms.'],
-    ['The policy chooses echoes at 138.3 and 230.4 ms.','The longer echoes sample the slower vials later in their decay. Four scans used 150.5 of 165 seconds.']
-   ];
-   pick(h,'t2stage',i=>{const end=[1,2,4][i],q=good.scans[end-1];
-    h.querySelector('.t2Frame').innerHTML=image('echo-'+end,'Simulated phantom magnitude at echo time '+q.te+' ms')+'<figcaption>Echo time '+q.te+' ms · same display window</figcaption>';
-    h.querySelector('.t2Curve').innerHTML=signalChart(end);
-    h.querySelector('.t2Readout').innerHTML='<b>'+info[i][0]+'</b> '+info[i][1];});
+ lab('MR Gym','The virtual experiment','MR Gym is a virtual scanner for reinforcement learning',
+ 'A virtual scanner lets us repeat an experiment on many objects with known properties. The agent sees only what it measures. We can check its answer against the hidden truth.',
+ 'MR Gym · protocol-level simulator · '+source(gymDocs+'getting-started.md','Scanner interface')+' · '+source(gymBase+'/envs','Task catalog'),55,
+ 'Read the upper path from left to right. An agent chooses protocol settings. The virtual scanner computes an image and region measurements from its hidden object. The scan consumes simulated acquisition time. The returned measurements let the agent decide what to do next. At submit the verifier compares the deliverable with the hidden world and returns a terminal reward. A separate trainer can use many episodes to update the model. Starting a new episode alone never changes weights. A T2 measurement, a field-of-view prescription and an RF pulse design use different deliverables and checks. The images illustrate the T2 example, and other tasks provide their own observations and scoring rules.',
+ [[gymDocs+'design.md','Environment design'],[gymBase+'/envs','Task families']],h=>{
+   h.innerHTML='<div class="cgEnv"><div class="cgFlow"><div class="cgNode"><span class="cgLabel">Agent action</span><strong>Request a scan</strong><p>Choose what to measure and when.</p></div><span class="cgArr" aria-hidden="true">→</span><div class="cgNode cgMachine">'+shot('gym-t2-hidden-map','Hidden relaxation map of the example phantom')+'<div><span class="cgLabel">Simulator</span><strong>Run the protocol</strong><p>Hidden tissue and scanner settings.</p></div></div><span class="cgArr" aria-hidden="true">→</span><div class="cgNode cgMachine">'+echo(1,'Observed spin-echo image of the same phantom')+'<div><span class="cgLabel">Observation</span><strong>Read the result</strong><p>Image, signal and time spent.</p></div></div></div><div class="cgBack"><span aria-hidden="true">↶</span> The agent sees the observation and can request another scan.</div><div class="cgFinish"><div><span class="cgLabel">At submission</span><b>Verifier checks the answer</b><span>Pass = 1 &nbsp;·&nbsp; Fail = 0</span></div><span class="cgArr" aria-hidden="true">→</span><div><span class="cgLabel">Across episodes</span><b>A separate trainer updates the model</b><span>Try the task again on a fresh object.</span></div></div></div><p class="cgBreadth">Tasks include measuring tissue relaxation, prescribing a scan window and designing an RF pulse.</p>';
  });
- function checkFigure(p){
-   const X=t=>64+t/440*427;
-   let s='<title>Submitted estimates against each vial’s hidden T2 and allowed interval</title>';
-   for(const tick of [0,100,200,300,400])s+='<path d="M'+X(tick)+' 30 V154" class="t2Grid"/><text x="'+X(tick)+'" y="174" text-anchor="middle">'+tick+'</text>';
-   vials.forEach((v,i)=>{const truth=data.truth[v],est=p.estimate[v],y=44+i*45,ok=p.checks['t2_within_tolerance_'+v];
-    s+='<text x="7" y="'+(y+5)+'">Vial '+(i+1)+'</text><path d="M'+X(truth/1.1)+' '+y+' H'+X(truth*1.1)+'" stroke="#568b7d" stroke-width="15"/><path d="M'+X(truth)+' '+(y-11)+' v22" stroke="#daefe7" stroke-width="2"/><circle cx="'+X(est)+'" cy="'+y+'" r="5.8" fill="'+(ok?'#9be3bd':'#ffa877')+'" stroke="#101821" stroke-width="1.5"/>';
+ lab('MR Gym','Inside a measurement episode','Which vial is losing signal faster?',
+ 'A scripted agent asks the virtual scanner for two early images of the same object. The colored circles follow the same vials in both images.',
+ 'Recorded simulator outputs · same intensity scale · T2Decay level 3, seed 0 · '+source(traceURL,'Episode data'),60,
+ 'Introduce echo time as how long we wait before measuring a signal. Each image here costs one scan. The script first measures at 8.5 ms, then at 32 ms. The orange vial loses nearly half its signal, while the green vial retains most of its signal. The absolute brightness of either image by itself confounds initial signal with decay. The decline between observations helps choose the timing of the next two scans. Click the colored vial names to show the observations. The percentages are the measured means for that vial divided by its first mean, rounded to the nearest percent. The third vial was also measured. This is a deterministic scripted policy on a practice environment.',
+ [[t2Task,'Practice task'],[GYM+'/blob/a1eab5a/src/mrgym/envs/t2_decay/controls.py','Scripted adaptive policy'],[traceURL,'Region readouts']],h=>{
+   h.innerHTML='<div class="cgDecision"><div class="cgEarly"><figure>'+echo(1,'First scan of the phantom with orange, blue and green region markers')+'<figcaption>Early image <b>8.5 ms</b></figcaption></figure><figure>'+echo(2,'Second image of the same phantom and the same marked vials')+'<figcaption>Second image <b>32 ms</b></figcaption></figure></div><div class="cgInspect">'+buttons('cgVial',['Orange vial','Green vial'])+'<div class="cgFades" aria-live="polite"></div></div></div>';
+   function draw(i){
+     const fraction=i?Math.round(100*.701633422/.792971816):Math.round(100*.446485161/.838104446);
+     const color=i?'#91e8be':'#ffac78';
+     h.querySelector('.cgFades').innerHTML='<h3>'+(i?'The green vial stays bright.':'The orange vial fades quickly.')+'</h3><div class="cgSignalMeter"><span>First echo</span><i style="--w:100%;--tone:'+color+'"></i><b>100%</b><span>Second echo</span><i style="--w:'+fraction+'%;--tone:'+color+'"></i><b>'+fraction+'%</b></div><p>Signal remaining relative to the first echo. '+(i?'A later measurement can reveal more of this slow decay.':'The early measurements capture this rapid drop.')+'</p>';
+   }
+   renderTabs(h,'cgVial',draw);
+ });
+ lab('MR Gym','From observations to an answer','Can the agent turn its scans into an accurate T₂ estimate?',
+ 'Using the first two images, the script chooses two later scans. It fits a decay time, T₂, for each vial and submits all three estimates.',
+ 'Scripted trial on a practice task · 150.5 of 165 simulated seconds used · '+source(traceURL,'Episode data')+' · '+source(t2Task,'Verifier'),65,
+ 'The first two estimates tell the script where to place its later measurements. It chooses 138.3 and 230.4 ms, measured from excitation. The blue vial is our example. Its mean signal falls from 1.22 in the first scan to 0.24 in the last. The fit gives 135.34 ms. Show the hidden value only after the estimate is visible. All three estimates had to be between 1/1.1 and 1.1 times the corresponding true value. The script spent 150.5 of its 165 simulated seconds. A separate one-image control on this same object guessed 400 ms for blue and received zero. That is a different policy and a different scan, not the state of this four-scan episode after its first image. A fixed scan list can also solve this practice task. These demonstrations leave model weights unchanged.',
+ [[traceURL,'Recorded observations, estimates and checks'],[t2Task,'Acceptance rule']],h=>{
+   h.innerHTML='<div class="cgSubmit"><div class="cgDecay"><div class="cgMiniRow">'+[1,2,3,4].map((n,i)=>'<figure>'+echo(n,'Same vial phantom at echo time '+[8.5,32,138.3,230.4][i]+' milliseconds')+'<figcaption>'+[8.5,32,138.3,230.4][i]+' ms</figcaption></figure>').join('')+'</div><p class="cgMiniCaption">The last two scan timings come from the first two observations.</p></div><div class="cgAnswer"><span class="cgLabel">Blue vial · submitted T₂</span><strong>135.3 <small>ms</small></strong><button type="button" class="cgVerify" data-cgcheck aria-expanded="false">Check the hidden value</button><div class="cgVerdict" aria-live="polite"></div></div></div>';
+   const trigger=h.querySelector('[data-cgcheck]'),out=h.querySelector('.cgVerdict');
+   trigger.onclick=()=>{
+     const show=trigger.getAttribute('aria-expanded')!=='true';
+     trigger.setAttribute('aria-expanded',String(show));trigger.textContent=show?'Hide verification':'Check the hidden value';
+     out.innerHTML=show?'<b>True T₂ was 134.7 ms.</b><p>The blue-vial estimate differs by about 0.6 ms. All three estimates pass the check, earning <strong>reward 1</strong>.</p>':'';
+   };
+ });
+ lab('MR Gym','A task used for model training','Where should the model place the next scan?',
+ 'The agent requests a wide scout image to locate the object. It then chooses a smaller scan window that must cover the whole object and finish on time.',
+ 'NoWrap-v1 · level 2, seed 0 · two scored prescriptions on engine 0.3.0 · '+source(fieldTask,'Geometry task'),60,
+ 'The goal changes from estimation to prescription. A localizer reveals an off-center object. These two real simulator evaluations differ only in horizontal center. The proposed scan uses the same field size, resolution and time. At the default center the object extends beyond the window and some signal wraps. At a 16.3 mm offset it fits and the re-scan passes. Both final scans take 28.5 seconds versus a fastest valid scan of 27.5 s. The 10.52 s scout came from a separate 30 s exploration budget. These are controlled example actions. In the training experiment Qwen chooses its own tool calls, and the optimizer uses the differences in rewards across attempts. The held-out training results were measured on the earlier engine 0.2.0.',
+ [[fieldTask,'What the verifier checks'],[GYM+'/blob/85902c5/docs/experiments/results-27b.md','Exploratory training study']],h=>{
+   h.innerHTML=buttons('cgFrame',['Center on the scanner','Center on the object'])+'<div class="cgGeometry"><figure><div class="cgScout"><img src="'+V.scout+'" alt="Wide scout image with the proposed rectangular scan window"><i></i></div><figcaption>Scout image and proposed scan window</figcaption></figure><figure><div class="cgTarget"></div><figcaption>Simulated final scan · rotated acquisition view</figcaption></figure><div class="cgGeoText" aria-live="polite"></div></div>';
+   const frame=h.querySelector('.cgScout i');
+   renderTabs(h,'cgFrame',i=>{
+     const cx=i?16.3:0,key=cx+'/100',r=V.scores[key];
+     frame.style.left=50+100*(cx-50)/288+'%';frame.style.background=i?'#72d9b326':'#ffaf7926';frame.style.borderColor=i?'#8fdec2':'#ffb37c';
+     h.querySelector('.cgTarget').innerHTML='<img src="'+V.candidate[key]+'" alt="'+(i?'Target scan contains the whole object':'The off-center phantom extends beyond the prescribed image window')+'">';
+     h.querySelector('.cgGeoText').innerHTML='<span class="cgLabel">Same scan time · '+r[1].toFixed(1)+' s</span><h3>'+(i?'The whole object fits.':'The frame misses the edge.')+'</h3><p>'+(i?'Moving the window 16.3 mm captures the object within the time limit.':'Signal from outside the prescribed window folds into the image.')+'</p><strong class="'+(i?'cgYes':'cgNo')+'">Reward '+r[0]+'</strong>';
    });
-   s+='<text x="276" y="196" text-anchor="middle">T2 (ms)</text>';return '<svg viewBox="0 0 505 201" role="img" class="t2Chart">'+s+'</svg>';
- }
- lab('MR Gym','Scoring the measurement','The verifier checks all three vials',
- 'Two scripted policies measured the same hidden phantom. At submission, each T2 estimate had to fall within a factor of 1.1 of its hidden value.',
- 'Fixed-seed demonstration · T2Decay is a practice task outside the admitted leaderboard · '+source(card,'Task status and verifier'),60,
- 'Switch between the weak and adaptive policies. The single-image control takes a spin echo at 80 ms and tries to infer T2 from relative brightness. Its number for vial 2 is 400 ms. The verifier has 134.7 ms. The adaptive policy fits each vial’s decay and delivers 135.34 ms for vial 2. On this world all three estimates clear the tolerance. The verifier also requires a valid submission, an accepted scan and a replayable log within budget. The interval is true T2 / 1.1 through true T2 × 1.1. T2Decay is currently a practice task because other scripted strategies pass too often. A passing result demonstrates numerical accuracy on this episode and does not identify the strategy. These two runs used scripts. Next, test whether a simpler procedure can earn the same reward.',
- [[card,'Gate audit'],[policySource,'Single-image and adaptive policies'],[record,'Inputs, outputs and scores']],h=>{
-   h.innerHTML=buttons('t2policy',['One image','Four adaptive echoes'])+'<div class="t2ScoreGrid"><div><div class="t2ScoreFig"></div><div class="t2Key"><span><i class="t2Range"></i>Allowed range</span><span><i class="t2Truth"></i>Hidden T2</span><span><i class="t2Estimate"></i>Estimate</span></div></div><div class="t2ScoreText" aria-live="polite"></div></div>';
-   pick(h,'t2policy',i=>{const p=i?good:weak;
-    h.querySelector('.t2ScoreFig').innerHTML=checkFigure(p);
-    h.querySelector('.t2ScoreText').innerHTML='<span class="t2NodeLabel">Terminal reward</span><strong class="'+(i?'t2Pass':'t2Fail')+'">'+(i?'1 · Pass':'0 · Fail')+'</strong><b>'+(i?'All three estimates are in range.':'All three estimates miss the range.')+'</b><p>Vial 2 estimate: '+p.estimate.R2.toFixed(1)+' ms<br>Hidden T2: '+data.truth.R2.toFixed(1)+' ms</p>';});
  });
 }
+
 {
-  const card=GYM+'/tree/a1eab5a/envs/scanner-t2decay-v0';
-  const report=GYM+'/blob/a1eab5a/docs/experiments/results-27b.md';
-  const logs=GYM+'/blob/a1eab5a/docs/experiments/27b/results/episodes_v11.jsonl.gz';
-  function twoBars(rows){
-    return '<div class="plainRows">'+rows.map(([name,n,total])=>'<div class="plainBar"><div class="plainBarHead"><span>'+name+'</span><b>'+n+' / '+total+'</b></div><div class="plainTrack"><i style="width:'+100*n/total+'%"></i></div></div>').join('')+'</div>';
-  }
-  lab('MR Gym','Checking the virtual experiment','Could a shortcut earn the same reward?',
-    'A program can estimate T₂ by taking six preset echoes and finding when the signal drops to about a third. We tested that shortcut on new virtual objects.',
-    'T2Decay · level 3 · engine 0.3.0 · '+source(card,'Control policies')+' · '+source(baseline,'Model evaluations'),55,
-    'Here is why an environment needs its own evaluation. On 300 new objects, the adaptive scripted control passed all 300. A simple six-echo interpolation passed 188 without using the intended fitting method. Its success is one reason the December audit keeps this family in the practice set. We can still run a real model on it. For example, on level 3, Gemma with thinking on passed 54 episodes and Qwen with low thinking passed 29, on the same 50 objects twice. These 100 model episodes and the 300 control objects are different cohorts. Passing this task establishes that the numbers met the tolerance. It does not identify how a model reasoned.',
-    [[card,'December practice status and audit'],[baseline,'Per-level model results']],h=>{
-      h.innerHTML=buttons('meGate',['Test the shortcut','Test two models'])+'<div class="meGateBody" aria-live="polite"></div>';
-      function draw(i){
-        h.querySelector('.meGateBody').innerHTML='<div class="plainCompare"><div><div class="plainTitle">'+(i?'Passes · same 100 episodes for each model':'Passes · same 300 objects for each control')+'</div>'+
-          twoBars(i?[['Gemma 4 31B · thinking on',54,100],['Qwen3.8-27B · thinking low',29,100]]:[['Adaptive scripted procedure',300,300],['Six preset echoes + interpolation',188,300]])+
-          '</div><div class="plainEvidence"><span>'+ (i?'What do the scores tell us?':'How we use this task')+'</span><h3>'+(i?'Accuracy on new objects':'Practice only')+'</h3><p>'+(i?'These scores count accurate T₂ estimates. Several different procedures can earn a pass.':'The shortcut passed often enough that we excluded this task from the headline Gym scores.')+'</p></div></div>';
+  const trainingSource=GYM+'/blob/a1eab5a';
+  const trainingReport=trainingSource+'/docs/experiments/results-27b.md';
+  const episodeLogs=trainingSource+'/docs/experiments/27b/results/';
+  const recipe=trainingSource+'/integrations/verl/qwen3.8-27b-nowrap.env';
+  // Group d38feb58-fc72-48fa-bcaf-b7a7c3c612fd, step 1, NoWrap L1, seed 10002.
+  // Values are in session order (0–7), rather than order of episode completion.
+  const attempts=[
+    ['too_slow',10],['object_cut_off',14],['too_slow',22],['too_slow',27],
+    ['object_cut_off',10],['pass',8],['pass',12],['object_cut_off',6]
+  ];
+  const outcome={
+    too_slow:'The prescribed scan took too long.',
+    object_cut_off:'The field of view cut off part of the object.',
+    pass:'The scan covered the whole object within the time limit.'
+  };
+  lab('MR Gym','Training from scanner feedback','We trained Qwen3.8-27B to choose a scan’s field of view',
+    'The model could take a scout scan and then choose the final image area. The scanner rewarded prescriptions that covered the object, avoided wraparound and finished on time.',
+    'NoWrap training · engine 0.2.0 · '+source(episodeLogs+'episodes_v17.jsonl.gz','Recorded attempts')+' · '+source(recipe,'Training settings'),65,
+    'The T2 practice task illustrated the interface. For this training experiment we used scan geometry. Qwen3.8-27B ran with thinking off and had no expert solutions. The trainer sampled eight attempts per prompt and eight prompts per step. Each group of eight started with the same object, level and instructions. Here are the actual eight sibling episodes from the first training step, from level 1, seed 10002. They are displayed in session order. Choose a pass, a scan that took too long, and a scan that cut off the object. Every displayed attempt did submit a scan. The outcome comes from the logged verifier result; the log does not record why the model chose a particular field of view. GRPO compares the terminal rewards within each group and updates a rank-32 LoRA adapter. The base model’s weights stay fixed. After 60 steps on levels 1 and 2 we tested on objects held out from training.',
+    [[episodeLogs+'episodes_v17.jsonl.gz','Eight training episodes'],[recipe,'GRPO and adapter configuration'],[trainingReport,'Training study']],h=>{
+      h.innerHTML='<div class="ctTrain"><section><div class="ctCaption">One object, eight attempts</div><div class="ctAttempts">'+attempts.map(([code],i)=>'<button type="button" data-trial="'+i+'" aria-pressed="false" aria-label="Inspect attempt '+(i+1)+'. '+outcome[code]+'" class="'+(code==='pass'?'ctPass':'')+'"><strong>'+(code==='pass'?'✓':'×')+'</strong><small>'+(i+1)+'</small></button>').join('')+'</div><div class="ctRead meReadTrial" aria-live="polite"></div></section><section class="ctUpdate"><div class="ctCaption">How the model learns</div><h3>Two attempts earned a 1.</h3><p>The other six earned 0. GRPO uses the reward differences to adjust a small set of model weights, a rank-32 LoRA adapter.</p><div class="ctMore">We repeated the update for 60 training steps.</div></section></div>';
+      const bs=[...h.querySelectorAll('[data-trial]')];
+      function show(i){
+        const [code,calls]=attempts[i],pass=code==='pass';
+        bs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+        h.querySelector('.ctRead').innerHTML='<div><b>Attempt '+(i+1)+'</b><span class="ctReward '+(pass?'ctWin':'ctLoss')+'">Reward '+(pass?'1':'0')+'</span></div><p>'+outcome[code]+'</p><small>'+calls+' tool calls</small>';
       }
-      choose(h,'meGate',draw);draw(0);
+      bs.forEach((b,i)=>b.onclick=()=>show(i));show(5);
     });
-  lab('MR Gym','Training from scanner feedback','How can a scanner result change the model?',
-    'In one training experiment, the model chose scan timings to make a marked material go dark. The trainer sampled eight attempts on the same virtual object.',
-    'Qwen3.8-27B · training batch · engine 0.2.0 · v11, step 1, seed 10001 · '+source(logs,'Episode records')+' · '+source(report,'Training method'),65,
-    'Now leave the T2 practice demo and look at an actual training run. This inversion-recovery measurement depends on T1. Pick an attempt that passed, then an attempt where only some materials went dark. Select another where the model never delivered. For this object two out of eight received reward one. The others received zero. GRPO uses differences in rewards within a group to adjust a small trainable set of weights on the model. Training used a rank-32 LoRA adapter and no expert solutions. The chart shows recorded outcomes from one training group, not a change in generalization. To find what was learned, compare base and trained models on held-out objects.',
-    [[logs,'Recorded training episodes'],[report,'Model and optimizer settings']],h=>{
-      const runs=E.trainingBatch;
-      const label={pass:'All targets went dark',some_nulled:'Only some targets went dark',none_nulled:'No target went dark',no_submission_rejected:'No valid submission after rejected calls',no_submission_length:'Episode ended at the length limit'};
-      h.innerHTML='<div class="meTrain"><section><span class="meTag">One object · eight sampled attempts</span><div class="meAttempts">'+runs.map((r,i)=>'<button type="button" class="'+(r.reward?'won':'')+'" data-trial="'+i+'" aria-pressed="false" aria-label="Inspect attempt '+(i+1)+', '+label[r.outcome]+'"><strong>'+(r.reward?'✓':'×')+'</strong><small>'+(i+1)+'</small></button>').join('')+'</div><div class="meReadTrial" aria-live="polite"></div></section><section class="meUpdate"><span class="meTag">Model update · GRPO</span><h3>2 of 8 earned reward 1.</h3><p>The trainer uses the reward differences to adjust the model’s weights. A new group gets a new object.</p></section></div>';
-      const trials=[...h.querySelectorAll('[data-trial]')];
-      function draw(i){const r=runs[i];trials.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));h.querySelector('.meReadTrial').innerHTML='<b>Attempt '+(i+1)+'</b><span>'+label[r.outcome]+'</span><strong>Reward '+r.reward+'</strong>';}
-      trials.forEach((b,i)=>b.onclick=()=>draw(i));draw(1);
-    });
-  lab('MR Gym','Held-out experiments','Training improved scan geometry. Tissue nulling is still open.',
-    'After training, we ran the original and updated models on the same unseen objects. Each comparison used 48 objects and two attempts per object.',
-    'Exploratory Qwen3.8-27B results · engine 0.2.0 · '+source(report,'Held-out runs and paired intervals'),75,
-    'Start with the T1-dependent tissue-nulling task that produced the eight attempts you just saw. After training on that task and a geometry task in v11, the model passed 15 of 96 compared with 24 before. The confidence interval includes zero. Now switch to the geometry task: the agent had to choose a field of view that covered the object and avoided wraparound within time. In v17, at level 2, with no method in the prompt, the result went from five to twenty-one passes out of 96. Comparable positive gains were observed on a trained geometry level in four runs. The study required gains on two trained families, and only the geometry family met the rule. Leave the scope clear: the quantitative T2 demonstration used engine 0.3.0; these training data were measured on 0.2.0. There is no T2 training claim here.',
-    [[report,'Run v11, run v17 and all other readouts']],h=>{
-      h.innerHTML=buttons('meHeld',['Tissue nulling · v11','Scan geometry · v17'])+'<div class="meHeldBody" aria-live="polite"></div>';
-      function draw(i){const result=i?{name:'Set the field of view · Level 2',a:5,b:21,gain:'+16.7',ci:'+7.0 to +26.3',message:'It passed 16 more of the 96 episodes after training. The remaining 75 still failed.'}:{name:'Suppress each marked material · Practice level',a:24,b:15,gain:'−9.4',ci:'−20.8 to +2.1',message:'The interval includes zero. The study established a gain on one trained task family.'};
-        h.querySelector('.meHeldBody').innerHTML='<div class="plainCompare"><div><div class="plainTitle">'+result.name+'</div>'+twoBars([['Before training',result.a,96],['After training',result.b,96]])+'</div><div class="plainEvidence"><span>Paired change on held-out objects</span><strong class="'+(!i?'meNeutral':'')+'">'+result.gain+' pp</strong><p>95% interval '+result.ci+' percentage points.</p><p>'+result.message+'</p></div></div>';
+
+  const levels=[
+    {name:'Level 1',method:'The prompt gives the measurement method.',base:47,trained:79,gain:'+33.3',ci:'+22.0 to +44.7'},
+    {name:'Level 2',method:'The prompt leaves the method to the model.',base:5,trained:21,gain:'+16.7',ci:'+7.0 to +26.3'}
+  ];
+  lab('MR Gym','Measuring improvement','After training, Qwen passed more often on unseen objects',
+    'We ran the original model and its trained version on the same 48 new objects at each level, with two attempts per object.',
+    'Exploratory scan-geometry experiment · training and testing on engine 0.2.0 · '+source(trainingReport,'Paired estimates and replications'),80,
+    'These are held-out outcomes for the same Qwen3.8-27B experiment shown on the previous slide. The first level gives the method. The original model passed 47 of 96 episodes; the trained one passed 79. The gain was 33.3 percentage points with a paired 95 percent interval of 22.0 to 44.7. On level 2 the method is withheld. The original passed 5, the trained model 21: a gain of 16.7 points with interval 7.0 to 26.3. Both levels were included during training; the test objects were new. At level 2 both the object and its correct scan geometry change from seed to seed. Every count is out of 96 episodes, not 96 independent objects. Across the study two of four runs reached the planned gain on a level without the method, and one task family met the improvement rule. These results do not establish transfer to T2 fitting, other environments, or physical scanners.',
+    [[episodeLogs+'test_base_v17.jsonl.gz','Base-model test episodes'],[episodeLogs+'test_trained_v17.jsonl.gz','Trained-model test episodes'],[trainingReport,'Paired analysis']],h=>{
+      h.innerHTML=buttons('meHeld',['Level 1 · method given','Level 2 · method withheld'])+'<div class="meHeldBody ctHeld" aria-live="polite"></div>';
+      function draw(i){
+        const e=levels[i];
+        h.querySelector('.meHeldBody').innerHTML='<section class="ctBars"><div class="ctCaption">'+e.name+' · '+e.method+'</div>'+
+          [['Before training',e.base],['After training',e.trained]].map(([label,n])=>'<div class="ctBar"><div><span>'+label+'</span><b>'+n+' / 96</b></div><div class="ctTrack"><i style="width:'+100*n/96+'%"></i></div></div>').join('')+
+          '</section><section class="ctUpdate"><div class="ctCaption">Change in pass rate</div><strong class="ctGain delta">'+e.gain+'<small> percentage points</small></strong><p class="ctInterval rlCI">95% interval '+e.ci+' points</p><div class="ctMore">'+(e.trained-e.base)+' more passes in 96 test episodes</div></section>';
       }
       choose(h,'meHeld',draw);draw(0);
     });
 }
-const last=retain(2,55,'Discussion');
-last.html='<div class="closing-layout"><div class="hero"><h2 class="closingQuestion">Would you trust the agent with the next scan?</h2><div class="loopSummary"><div>'+link(BEN,'MRI Agent Bench')+'<span>Can it return a measurement we can reproduce?</span></div><div>'+link(FOU,'MRFoundry')+'<span>Which expert checks help it get there?</span></div><div>'+link(GYM,'MR Gym')+'<span>Can practice improve its next decision?</span></div></div><div class="meta">Open question · Does training on the virtual scanner improve performance on independent MR tasks?</div></div><div class="eraFinalPlot eraCoverPanel"><div class="eraInstrument"><div><p class="eraEy">One virtual object, two measurements</p><h2>Which vial loses signal fastest?</h2></div></div><div class="meFinalPair"><figure><img src="assets/gym-t2-echo-1.webp" alt="First echo in the T2 experiment"><figcaption>First echo · 8.5 ms</figcaption></figure><figure><img src="assets/gym-t2-echo-4.webp" alt="Fourth echo after the short-T2 vial has faded"><figcaption>Last echo · 230.4 ms</figcaption></figure></div><p class="eraSource">'+source(GYM+'/tree/a1eab5a/envs/scanner-t2decay-v0','Virtual scanner experiment')+'</p></div></div>';
-last.notes='Return to the marked vials. Point to the one whose signal has already faded by the last echo. We now have three distinct questions to ask of an agent. Can it make a reproducible measurement? Which expert instructions improve the result? After practice, does the model make better measurement decisions on objects it has never seen? The next experiment I would like to see is a matched test on independent MRI Agent Bench tasks after Gym training. Thank the audience and invite a task from their own lab.';
-const schedule=[30, 40, 60, 50, 80, 75, 65, 75, 50, 55, 65, 55, 50, 55, 50, 85, 50, 65, 80, 65];
-if(SLIDES.length!==20||schedule.length!==SLIDES.length)throw new Error('Expected exactly 20 slides');
+
+{
+  const contribute=[
+    [BEN+'/blob/08d034b/docs/CONTRIBUTING-FAMILY.md','MRI Agent Bench','A task from your lab','What would an agent receive, and what evidence would earn a pass?'],
+    [FOU+'/blob/main/CONTRIBUTING.md','MRFoundry','A check you learned through experience','Which assumption, reference or tool would have caught the mistake?'],
+    [GYM+'/blob/a1eab5a/docs/adding-a-task.md','MR Gym','An experiment worth practicing','What could an agent try, what would it observe, and how should we score it?']
+  ];
+  lab('Discussion','Open for collaboration','Help us design the next MR experiments',
+    'The most valuable input is often a mistake someone in your lab knows how to catch.',
+    'Contribution guides · '+contribute.map(([url,name])=>source(url,name)).join(' · '),65,
+    'Ask the room to think of one error they have personally seen. Maybe it took a physicist, a technologist or a reconstruction developer to catch it. What would an agent have seen at the time? What check would convince your lab that it had solved the problem? We would like to work with you on that task, the guidance it needs, or a simulator where it could be practiced. One question we can test together is whether virtual-scanner training improves performance on an independent benchmark task. The three links lead directly to the public contribution guides.',
+    contribute.map(([url,name])=>[url,name+' contribution guide']),h=>{
+      h.innerHTML='<div class="comInvite"><figure class="comPeople"><img src="assets/adoption-researcher.webp" alt="Original tutorial artwork of an MR researcher reviewing an experiment"><figcaption>What would your lab test next?</figcaption></figure><div class="comAsks">'+
+        contribute.map(([url,name,title,question])=>'<a href="'+url+'" target="_blank" rel="noopener"><span>'+name+'</span><h3>'+title+' <i aria-hidden="true">↗</i></h3><p>'+question+'</p></a>').join('')+'</div></div>';
+    });
+  S({section:'Discussion',kind:'center',html:'<div class="comQA"><div class="comQACopy"><h1>Q&amp;A</h1><h2>Ke Wang</h2><a class="comContact" href="https://kewang0622.github.io/" target="_blank" rel="noopener">kewang0622.github.io ↗</a><div class="comProjects">'+contribute.map(([url,name],i)=>link([BEN,FOU,GYM][i],name)).join('')+'</div></div><img class="comMascot" src="../../assets/img/mri-mascot-trimmed.png" alt="The MRI scanner mascot from the original MRFoundry tutorial"></div>',
+     notes:'Leave this slide up for questions. If the room is quiet, ask which experiment someone would trust an agent to run today and what would make them change their mind.'});
+}
+const schedule=[30, 40, 60, 45, 75, 70, 65, 65, 70, 65, 75, 55, 45, 65, 55, 60, 55, 80, 75, 50, 0];
+if(SLIDES.length!==21||schedule.length!==SLIDES.length)throw new Error("Expected 20 talk slides and a Q&A slide");
 const mmss=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
-let elapsed=0;SLIDES.forEach((s,i)=>{const seconds=schedule[i];s.notes='<div class="talkClock">'+mmss(elapsed)+'–'+mmss(elapsed+seconds)+' / 20:00</div>'+s.notes;elapsed+=seconds;});
+let elapsed=0;SLIDES.forEach((s,i)=>{const seconds=schedule[i];s.notes=(seconds?'<div class="talkClock">'+mmss(elapsed)+'–'+mmss(elapsed+seconds)+' / 20:00</div>':'<div class="talkClock">Q&amp;A · after the 20:00 talk</div>')+s.notes;elapsed+=seconds;});
 if(elapsed!==1200)throw new Error('Invalid twenty-minute talk timing');
 
 // ============================================================== RUNTIME ====
@@ -3866,7 +3931,7 @@ let cur = 0, showNotes = false;
 const slideJump=document.getElementById('slide-jump');
 slideJump.innerHTML='<option value="" disabled>Contents</option>'+SLIDES.map((s,i)=>{const m=/<h[12][^>]*>([\s\S]*?)<\/h[12]>/.exec(s.html);const title=(m?m[1]:(i===0?talkTitle:i===SLIDES.length-1?'Discussion':'Overview')).replace(/<[^>]+>/g,'').replace(/&/g,'&amp;');return '<option value="'+i+'">'+String(i+1).padStart(2,'0')+' · '+title+'</option>';}).join('');
 slideJump.addEventListener('change',()=>show(Number(slideJump.value)));
-const CHAPTERS=[{label:'Introduction',start:0,end:1},{label:'The question',start:2,end:3},{label:'MRI Agent Bench',start:4,end:7},{label:'MRFoundry',start:8,end:11},{label:'MR Gym',start:12,end:18},{label:'Discussion',start:19,end:19}];
+const CHAPTERS=[{label:'Introduction',start:0,end:1},{label:'The question',start:2,end:3},{label:'MRI Agent Bench',start:4,end:7},{label:'MRFoundry',start:8,end:11},{label:'MR Gym',start:12,end:18},{label:'Discussion',start:19,end:20}];
 const chapterButtons=CHAPTERS.map((chapter,index)=>{
  const button=document.createElement('button');
  button.type='button';
