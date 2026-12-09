@@ -911,7 +911,7 @@
   <button id="previous-slide" aria-label="Previous slide">←</button><button id="next-slide" aria-label="Next slide">→</button>
   <button id="notes-toggle" title="Speaker notes (N)" aria-pressed="false">Notes</button>
   <button id="fullscreen-toggle" title="Full screen (F)">Full screen</button>
-  <button id="motion-toggle">Motion: on</button><button id="replay-figure">Replay figure</button><span class="sp">Stanford · December 10, 2026</span>
+  <button id="motion-toggle">Motion: on</button><button id="replay-figure">Replay figure</button><span class="sp">Stanford · December 9, 2026</span>
 </div>
 
 
@@ -3245,7 +3245,7 @@ S({
       PhD, UC Berkeley EECS — computer vision (MRI),<br>
       with Prof. Michael Lustig and Prof. Stella Yu</div>
     <div class="contact-line"><div class="contact-copy"><a href="mailto:kewang0622@gmail.com">kewang0622@gmail.com</a></div></div>
-    <div class="meta">Stanford · December 10, 2026 ·
+    <div class="meta">Stanford · December 9, 2026 ·
       <a href="https://github.com/KeWang0622/MRFoundry" target="_blank"
          rel="noopener">github.com/KeWang0622/MRFoundry</a></div>
   </div>`,
@@ -3490,7 +3490,7 @@ function sequenceTiming(){
   return svgBox(588,292,ink,'One 15-millisecond repetition of an exported gradient echo sequence. A radio pulse excites the spins, a gradient encodes position, and the scanner records the echo.');
 }
 const cover=retain(0,30,'Introduction');cover.eraCover=true;cover.live=true;
-cover.html='<div class="hero coverIdentity eraIdentity"><p class="venue">Stanford · December 10, 2026</p><h1 class="talkName">MR Research <br>in the Age of Agents</h1><p class="talkQuestion">If an agent designs a scan, how do we know it will work?</p><div class="who"><b>Ke Wang</b><br>Senior Applied Scientist, Adobe Foundation Model<br>PhD, UC Berkeley EECS</div></div><div class="eraSequence"></div>';
+cover.html='<div class="hero coverIdentity eraIdentity"><p class="venue">Stanford · December 9, 2026</p><h1 class="talkName">MR Research <br>in the Age of Agents</h1><p class="talkQuestion">If an agent designs a scan, how do we know it will work?</p><div class="who"><b>Ke Wang</b><br>Senior Applied Scientist, Adobe Foundation Model<br>PhD, UC Berkeley EECS</div></div><div class="eraSequence"></div>';
 cover.fig=host=>{
   host.innerHTML='<div class="eraCoverPanel"><div class="eraInstrument"><div><p class="eraEy">Pulse sequence design</p><h2>A set of instructions for the scanner</h2></div><img class="eraScanner" src="assets/scanner.webp" alt="Illustration of an MRI scanner and patient table"></div>'+sequenceTiming()+'<p class="eraSource">Radial gradient echo · '+source(eraAudit,'Exported Pulseq waveform')+'</p></div>';
   const playhead=host.querySelector('.eraPlayhead');
