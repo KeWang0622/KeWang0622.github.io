@@ -1,0 +1,2875 @@
+{
+ "version": 1,
+ "title": {
+  "zh": "槐安老店",
+  "en": "Huai'an Old Inn"
+ },
+ "subtitle": {
+  "zh": "明代北方市镇客店 · 原创设计",
+  "en": "A Ming-era town inn, about 1590 — an original design from historical sources"
+ },
+ "moods": [
+  "day"
+ ],
+ "lightmap": {
+  "encoding": "log",
+  "stops": 16.0
+ },
+ "envmap": {
+  "encoding": "sqrt",
+  "scale": 1.0
+ },
+ "texExt": "webp",
+ "materials": {
+  "wood_beam": {
+   "color": [
+    2.66,
+    3.02,
+    2.85
+   ],
+   "roughness": 1.0,
+   "set": "fine_grained_wood_d30",
+   "metalness": null
+  },
+  "wood_beam_dark": {
+   "color": [
+    1.43,
+    1.65,
+    1.71
+   ],
+   "roughness": 0.95,
+   "set": "fine_grained_wood_d30",
+   "metalness": null
+  },
+  "wood_furn": {
+   "color": [
+    3.38,
+    3.78,
+    2.76
+   ],
+   "roughness": 0.95,
+   "set": "wood_table_worn_d60",
+   "metalness": null
+  },
+  "wood_furn_dark": {
+   "color": [
+    1.69,
+    1.82,
+    1.47
+   ],
+   "roughness": 0.85,
+   "set": "wood_table_worn_d60",
+   "metalness": null
+  },
+  "wood_lacquer": {
+   "color": [
+    2.23,
+    1.56,
+    1.32
+   ],
+   "roughness": 0.55,
+   "set": "wood_table_001_d50",
+   "metalness": null
+  },
+  "wood_black": {
+   "color": [
+    1.24,
+    1.64,
+    1.66
+   ],
+   "roughness": 0.55,
+   "set": "wood_table_001_d80",
+   "metalness": null
+  },
+  "wood_floor": {
+   "color": [
+    1.99,
+    2.1,
+    1.84
+   ],
+   "roughness": 1.0,
+   "set": "old_wood_floor",
+   "metalness": null
+  },
+  "wood_boards": {
+   "color": [
+    2.45,
+    2.67,
+    2.39
+   ],
+   "roughness": 1.0,
+   "set": "weathered_planks",
+   "metalness": null
+  },
+  "wood_weathered": {
+   "color": [
+    1.79,
+    1.86,
+    1.92
+   ],
+   "roughness": 1.0,
+   "set": "rough_wood",
+   "metalness": null
+  },
+  "wood_pale": {
+   "color": [
+    2.93,
+    3.06,
+    2.67
+   ],
+   "roughness": 1.0,
+   "set": "old_planks_02",
+   "metalness": null
+  },
+  "wood_cabinet": {
+   "color": [
+    2.66,
+    2.83,
+    2.02
+   ],
+   "roughness": 0.9,
+   "set": "wood_cabinet_worn_long_d65",
+   "metalness": null
+  },
+  "plaster_mud": {
+   "color": [
+    2.83,
+    3.16,
+    3.17
+   ],
+   "roughness": 1.0,
+   "set": "clay_plaster_d50",
+   "metalness": null
+  },
+  "plaster_lime": {
+   "color": [
+    2.17,
+    2.27,
+    2.13
+   ],
+   "roughness": 1.0,
+   "set": "beige_wall_001_d55",
+   "metalness": null
+  },
+  "plaster_smoke": {
+   "color": [
+    1.84,
+    2.11,
+    2.49
+   ],
+   "roughness": 1.0,
+   "set": "clay_plaster_d40",
+   "metalness": null
+  },
+  "adobe": {
+   "color": [
+    3.08,
+    3.8,
+    4.15
+   ],
+   "roughness": 1.0,
+   "set": "excavated_soil_wall_d45",
+   "metalness": null
+  },
+  "earth_floor": {
+   "color": [
+    0.64,
+    0.92,
+    1.25
+   ],
+   "roughness": 1.0,
+   "set": "dirt_floor",
+   "metalness": null
+  },
+  "earth_yard": {
+   "color": [
+    1.81,
+    2.43,
+    3.67
+   ],
+   "roughness": 1.0,
+   "set": "brown_mud_dry",
+   "metalness": null
+  },
+  "earth_road": {
+   "color": [
+    1.53,
+    1.52,
+    1.45
+   ],
+   "roughness": 1.0,
+   "set": "dry_ground_01",
+   "metalness": null
+  },
+  "loess": {
+   "color": [
+    1.7,
+    1.68,
+    1.51
+   ],
+   "roughness": 1.0,
+   "set": "dry_ground_01",
+   "metalness": null
+  },
+  "brick_grey": {
+   "color": [
+    1.18,
+    1.24,
+    1.4
+   ],
+   "roughness": 1.0,
+   "set": "floor_bricks_02_d60",
+   "metalness": null
+  },
+  "brick_floor": {
+   "color": [
+    1.89,
+    2.07,
+    2.21
+   ],
+   "roughness": 1.0,
+   "set": "brick_floor_003_d85",
+   "metalness": null
+  },
+  "brick_square": {
+   "color": [
+    1.64,
+    1.86,
+    2.07
+   ],
+   "roughness": 1.0,
+   "set": "stone_pavers_d70",
+   "metalness": null
+  },
+  "stone_block": {
+   "color": [
+    1.02,
+    1.09,
+    1.15
+   ],
+   "roughness": 1.0,
+   "set": "rock_tile_floor",
+   "metalness": null
+  },
+  "stone_slab": {
+   "color": [
+    0.89,
+    0.94,
+    0.98
+   ],
+   "roughness": 1.0,
+   "set": "rock_tile_floor",
+   "metalness": null
+  },
+  "tile_grey": {
+   "color": [
+    1.12,
+    1.25,
+    1.55
+   ],
+   "roughness": 0.95,
+   "set": "grey_roof_tiles_d65",
+   "metalness": null,
+   "double": true
+  },
+  "reed_mat": {
+   "color": [
+    1.67,
+    2.11,
+    1.9
+   ],
+   "roughness": 1.0,
+   "set": "bamboo_wall",
+   "metalness": null,
+   "double": true
+  },
+  "bamboo": {
+   "color": [
+    1.5,
+    1.98,
+    1.56
+   ],
+   "roughness": 0.9,
+   "set": "bamboo_wall",
+   "metalness": null
+  },
+  "straw": {
+   "color": [
+    1.7,
+    1.9,
+    1.6
+   ],
+   "roughness": 1.0,
+   "set": "reed_roof_03",
+   "metalness": null,
+   "double": true
+  },
+  "bark": {
+   "color": [
+    0.51,
+    0.55,
+    0.56
+   ],
+   "roughness": 1.0,
+   "set": "japanese_zelkova_bark",
+   "metalness": null
+  },
+  "linen": {
+   "color": [
+    1.76,
+    1.13,
+    0.62
+   ],
+   "roughness": 1.0,
+   "set": "rough_linen",
+   "metalness": null,
+   "double": true
+  },
+  "hemp_sack": {
+   "color": [
+    1.32,
+    1.5,
+    1.74
+   ],
+   "roughness": 1.0,
+   "set": "hessian_230",
+   "metalness": null,
+   "double": true
+  },
+  "cloth_indigo": {
+   "color": [
+    0.13,
+    0.19,
+    0.33
+   ],
+   "roughness": 1.0,
+   "set": "rough_linen",
+   "metalness": null,
+   "double": true
+  },
+  "cloth_blue": {
+   "color": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "roughness": 1.0,
+   "set": "rough_linen",
+   "metalness": null,
+   "double": true
+  },
+  "cloth_brown": {
+   "color": [
+    0.56,
+    0.27,
+    0.11
+   ],
+   "roughness": 1.0,
+   "set": "rough_linen",
+   "metalness": null,
+   "double": true
+  },
+  "cloth_white": {
+   "color": [
+    1.15,
+    1.43,
+    1.48
+   ],
+   "roughness": 1.0,
+   "set": "cotton_jersey",
+   "metalness": null,
+   "double": true
+  },
+  "felt": {
+   "color": [
+    0.44,
+    0.54,
+    0.59
+   ],
+   "roughness": 1.0,
+   "set": "cotton_jersey",
+   "metalness": null,
+   "double": true
+  },
+  "iron": {
+   "color": [
+    0.3,
+    0.28,
+    0.27
+   ],
+   "roughness": 0.8,
+   "set": "rusty_metal_04",
+   "metalness": 0.9
+  },
+  "iron_black": {
+   "color": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "roughness": 0.9,
+   "set": "metal_plate",
+   "metalness": 0.8
+  },
+  "ceramic_black": {
+   "color": [
+    0.035,
+    0.03,
+    0.028
+   ],
+   "roughness": 0.18,
+   "metalness": 0.0
+  },
+  "ceramic_brown": {
+   "color": [
+    0.2,
+    0.095,
+    0.045
+   ],
+   "roughness": 0.22,
+   "metalness": 0.0
+  },
+  "ceramic_white": {
+   "color": [
+    0.78,
+    0.74,
+    0.64
+   ],
+   "roughness": 0.28,
+   "metalness": 0.0
+  },
+  "earthenware": {
+   "color": [
+    0.34,
+    0.22,
+    0.14
+   ],
+   "roughness": 0.75,
+   "metalness": 0.0
+  },
+  "greyware": {
+   "color": [
+    0.26,
+    0.26,
+    0.25
+   ],
+   "roughness": 0.7,
+   "metalness": 0.0
+  },
+  "pewter": {
+   "color": [
+    0.36,
+    0.36,
+    0.35
+   ],
+   "roughness": 0.48,
+   "metalness": 0.7
+  },
+  "brass": {
+   "color": [
+    0.43,
+    0.3,
+    0.12
+   ],
+   "roughness": 0.52,
+   "metalness": 0.7
+  },
+  "copper_cash": {
+   "color": [
+    0.3,
+    0.2,
+    0.1
+   ],
+   "roughness": 0.6,
+   "metalness": 0.6
+  },
+  "silver": {
+   "color": [
+    0.56,
+    0.56,
+    0.53
+   ],
+   "roughness": 0.45,
+   "metalness": 0.7
+  },
+  "paper": {
+   "color": [
+    0.8,
+    0.74,
+    0.6
+   ],
+   "roughness": 0.85,
+   "metalness": 0.0,
+   "double": true
+  },
+  "paper_window": {
+   "color": [
+    0.88,
+    0.82,
+    0.68
+   ],
+   "roughness": 0.8,
+   "metalness": 0.0,
+   "window": true,
+   "double": true
+  },
+  "ink": {
+   "color": [
+    0.02,
+    0.018,
+    0.016
+   ],
+   "roughness": 0.6,
+   "metalness": 0.0
+  },
+  "wax_white": {
+   "color": [
+    0.72,
+    0.66,
+    0.48
+   ],
+   "roughness": 0.5,
+   "metalness": 0.0
+  },
+  "rope": {
+   "color": [
+    0.34,
+    0.26,
+    0.15
+   ],
+   "roughness": 0.95,
+   "metalness": 0.0
+  },
+  "soot": {
+   "color": [
+    0.015,
+    0.014,
+    0.013
+   ],
+   "roughness": 0.95,
+   "metalness": 0.0
+  },
+  "charcoal": {
+   "color": [
+    0.03,
+    0.028,
+    0.027
+   ],
+   "roughness": 0.9,
+   "metalness": 0.0
+  },
+  "oil": {
+   "color": [
+    0.35,
+    0.23,
+    0.05
+   ],
+   "roughness": 0.05,
+   "metalness": 0.0
+  },
+  "water": {
+   "color": [
+    0.06,
+    0.08,
+    0.07
+   ],
+   "roughness": 0.03,
+   "metalness": 0.0
+  },
+  "leaf": {
+   "color": [
+    0.12,
+    0.22,
+    0.06
+   ],
+   "roughness": 0.6,
+   "metalness": 0.0,
+   "double": true
+  },
+  "flame": {
+   "color": [
+    1.0,
+    0.55,
+    0.15
+   ],
+   "roughness": 1.0,
+   "metalness": 0.0,
+   "emissive": [
+    1.0,
+    0.55,
+    0.15
+   ],
+   "emissiveIntensity": 30.0,
+   "unlit": true
+  },
+  "ember": {
+   "color": [
+    1.0,
+    0.25,
+    0.04
+   ],
+   "roughness": 1.0,
+   "metalness": 0.0,
+   "emissive": [
+    1.0,
+    0.25,
+    0.04
+   ],
+   "emissiveIntensity": 6.0,
+   "unlit": true
+  },
+  "flour": {
+   "color": [
+    0.86,
+    0.83,
+    0.76
+   ],
+   "roughness": 0.95,
+   "metalness": 0.0
+  },
+  "grain_millet": {
+   "color": [
+    0.75,
+    0.58,
+    0.22
+   ],
+   "roughness": 0.9,
+   "metalness": 0.0
+  },
+  "gourd": {
+   "color": [
+    0.52,
+    0.38,
+    0.18
+   ],
+   "roughness": 0.55,
+   "metalness": 0.0
+  },
+  "bamboo_pale": {
+   "color": [
+    0.46,
+    0.34,
+    0.16
+   ],
+   "roughness": 0.5,
+   "metalness": 0.0
+  },
+  "counter_coin_edge": {
+   "image": "img/counter_coin_edge.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "counter_covers": {
+   "image": "img/counter_covers.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "counter_paper_edge": {
+   "image": "img/counter_paper_edge.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "counter_register_page": {
+   "image": "img/counter_register_page.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "counter_tags": {
+   "image": "img/counter_tags.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_cured_pork": {
+   "image": "img/kitchen_cured_pork.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_dough_board": {
+   "image": "img/kitchen_dough_board.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_endgrain": {
+   "image": "img/kitchen_endgrain.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_endgrain_block": {
+   "image": "img/kitchen_endgrain_block.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_napa": {
+   "image": "img/kitchen_napa.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_persimmon": {
+   "image": "img/kitchen_persimmon.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_stone": {
+   "image": "img/kitchen_stone.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "kitchen_stove_front": {
+   "image": "img/kitchen_stove_front.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_banner": {
+   "image": "img/sign_banner.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_board_e": {
+   "image": "img/sign_board_e.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_board_w": {
+   "image": "img/sign_board_w.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_cash": {
+   "image": "img/sign_cash.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_couplet_l": {
+   "image": "img/sign_couplet_l.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_couplet_r": {
+   "image": "img/sign_couplet_r.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_notice": {
+   "image": "img/sign_notice.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_plaque": {
+   "image": "img/sign_plaque.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "sign_wine_flag": {
+   "image": "img/sign_wine_flag.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "tableware_cizhou_jar": {
+   "image": "img/tableware_cizhou_jar.webp",
+   "roughness": 0.8,
+   "double": true
+  }
+ },
+ "zones": [
+  {
+   "id": "hall",
+   "zh": "大堂",
+   "en": "Hall",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     0.0,
+     0.3,
+     -2.1
+    ],
+    "yaw": 0
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -6.6
+    ],
+    [
+     5.0,
+     3.3,
+     0.2
+    ]
+   ],
+   "glb": "zones/hall.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/hall_0_day.webp",
+      "scale": 1.39685
+     },
+     {
+      "img": "lm/hall_1_day.webp",
+      "scale": 1.252489
+     }
+    ]
+   },
+   "exposure": {
+    "day": 40.16
+   },
+   "wb": {
+    "day": [
+     0.904,
+     1.012,
+     1.16
+    ]
+   },
+   "env": "env/hall.webp",
+   "envScale": 0.496747
+  },
+  {
+   "id": "upstairs",
+   "zh": "楼上客房",
+   "en": "Upstairs guest rooms",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     2.6,
+     3.6,
+     -5.9
+    ],
+    "yaw": 90
+   },
+   "bounds": [
+    [
+     -5.0,
+     3.3,
+     -6.6
+    ],
+    [
+     5.0,
+     9.0,
+     -0.0
+    ]
+   ],
+   "glb": "zones/upstairs.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/upstairs_0_day.webp",
+      "scale": 0.770858
+     }
+    ]
+   },
+   "exposure": {
+    "day": 284.91
+   },
+   "wb": {
+    "day": [
+     0.905,
+     1.007,
+     1.211
+    ]
+   },
+   "env": "env/upstairs.webp",
+   "envScale": 0.010626
+  },
+  {
+   "id": "bookkeeper",
+   "zh": "柜房",
+   "en": "Counting room",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     -3.4,
+     0.3,
+     -7.6
+    ],
+    "yaw": 0
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -9.8
+    ],
+    [
+     -2.0,
+     5.0,
+     -6.6
+    ]
+   ],
+   "glb": "zones/bookkeeper.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/bookkeeper_0_day.webp",
+      "scale": 0.180829
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.961,
+     1.005,
+     1.068
+    ]
+   },
+   "env": "env/bookkeeper.webp",
+   "envScale": 0.005313
+  },
+  {
+   "id": "hands",
+   "zh": "伙计房",
+   "en": "Shop hands' room",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     -2.9,
+     0.3,
+     -10.6
+    ],
+    "yaw": 90
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -13.4
+    ],
+    [
+     -2.0,
+     5.0,
+     -9.8
+    ]
+   ],
+   "glb": "zones/hands.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/hands_0_day.webp",
+      "scale": 0.475886
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.881,
+     1.01,
+     1.251
+    ]
+   },
+   "env": "env/hands.webp",
+   "envScale": 0.1939
+  },
+  {
+   "id": "common",
+   "zh": "客房（大炕）",
+   "en": "Common kang room",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     -2.9,
+     0.3,
+     -14.2
+    ],
+    "yaw": 90
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -17.6
+    ],
+    [
+     -2.0,
+     5.0,
+     -13.4
+    ]
+   ],
+   "glb": "zones/common.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/common_0_day.webp",
+      "scale": 0.503949
+     }
+    ]
+   },
+   "exposure": {
+    "day": 301.41
+   },
+   "wb": {
+    "day": [
+     0.883,
+     1.011,
+     1.239
+    ]
+   },
+   "env": "env/common.webp",
+   "envScale": 0.274076
+  },
+  {
+   "id": "kitchen",
+   "zh": "厨房",
+   "en": "Kitchen",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     2.9,
+     0.3,
+     -7.6
+    ],
+    "yaw": -90
+   },
+   "bounds": [
+    [
+     2.0,
+     0.0,
+     -12.0
+    ],
+    [
+     5.0,
+     5.0,
+     -6.6
+    ]
+   ],
+   "glb": "zones/kitchen.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/kitchen_0_day.webp",
+      "scale": 1.132647
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.925,
+     1.009,
+     1.13
+    ]
+   },
+   "env": "env/kitchen.webp",
+   "envScale": 0.00709
+  },
+  {
+   "id": "cook",
+   "zh": "火家房",
+   "en": "Kitchen hand's room",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     2.9,
+     0.3,
+     -12.8
+    ],
+    "yaw": -90
+   },
+   "bounds": [
+    [
+     2.0,
+     0.0,
+     -14.4
+    ],
+    [
+     5.0,
+     5.0,
+     -12.0
+    ]
+   ],
+   "glb": "zones/cook.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/cook_0_day.webp",
+      "scale": 1.145774
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.888,
+     1.009,
+     1.24
+    ]
+   },
+   "env": "env/cook.webp",
+   "envScale": 0.158594
+  },
+  {
+   "id": "store",
+   "zh": "库房",
+   "en": "Storeroom",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     2.9,
+     0.3,
+     -15.2
+    ],
+    "yaw": -90
+   },
+   "bounds": [
+    [
+     2.0,
+     0.0,
+     -17.6
+    ],
+    [
+     5.0,
+     5.0,
+     -14.4
+    ]
+   ],
+   "glb": "zones/store.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/store_0_day.webp",
+      "scale": 1.133717
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.88,
+     1.009,
+     1.267
+    ]
+   },
+   "env": "env/store.webp",
+   "envScale": 0.121314
+  },
+  {
+   "id": "main",
+   "zh": "正房",
+   "en": "Keeper's house",
+   "group": "inn",
+   "spawn": {
+    "pos": [
+     0.0,
+     0.45,
+     -20.4
+    ],
+    "yaw": 0
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -24.4
+    ],
+    [
+     5.0,
+     6.5,
+     -19.4
+    ]
+   ],
+   "glb": "zones/main.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/main_0_day.webp",
+      "scale": 0.70688
+     }
+    ]
+   },
+   "exposure": {
+    "day": 320.0
+   },
+   "wb": {
+    "day": [
+     0.917,
+     1.007,
+     1.171
+    ]
+   },
+   "env": "env/main.webp",
+   "envScale": 0.277339
+  },
+  {
+   "id": "yard",
+   "zh": "天井",
+   "en": "Courtyard",
+   "group": "yard",
+   "spawn": {
+    "pos": [
+     0.0,
+     0.15,
+     -8.2
+    ],
+    "yaw": 0
+   },
+   "bounds": [
+    [
+     -5.0,
+     0.0,
+     -19.4
+    ],
+    [
+     5.0,
+     8.0,
+     -6.6
+    ]
+   ],
+   "glb": "zones/yard.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/yard_0_day.webp",
+      "scale": 1.425272
+     },
+     {
+      "img": "lm/yard_1_day.webp",
+      "scale": 1.445305
+     }
+    ]
+   },
+   "exposure": {
+    "day": 6.0
+   },
+   "wb": {
+    "day": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "env": "env/yard.webp",
+   "envScale": 0.242986
+  },
+  {
+   "id": "street",
+   "zh": "街市",
+   "en": "Market street",
+   "group": "town",
+   "spawn": {
+    "pos": [
+     0.0,
+     0.0,
+     4.0
+    ],
+    "yaw": 0
+   },
+   "bounds": [
+    [
+     -60.0,
+     -1.0,
+     -0.0
+    ],
+    [
+     30.0,
+     12.0,
+     14.0
+    ]
+   ],
+   "glb": "zones/street.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/street_0_day.webp",
+      "scale": 1.549792
+     },
+     {
+      "img": "lm/street_1_day.webp",
+      "scale": 1.429721
+     },
+     {
+      "img": "lm/street_2_day.webp",
+      "scale": 1.45495
+     },
+     {
+      "img": "lm/street_3_day.webp",
+      "scale": 1.494937
+     },
+     {
+      "img": "lm/street_4_day.webp",
+      "scale": 1.412183
+     }
+    ]
+   },
+   "exposure": {
+    "day": 5.0
+   },
+   "wb": {
+    "day": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "env": "env/street.webp",
+   "envScale": 0.818996
+  }
+ ],
+ "panos": [],
+ "labels": [
+  {
+   "pos": [
+    -2.6,
+    1.2,
+    -1.6
+   ],
+   "zh": "柜台",
+   "en": "L-shaped shop counter with flap — ORIGIN AT THE OUTER CORNER, long arm +X, short arm +Y",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.58,
+    1.2,
+    -3.05
+   ],
+   "zh": "酒架",
+   "en": "Open shelving for wine jars, stands against a wall",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.95,
+    1.2,
+    -2.25
+   ],
+   "zh": "八仙桌",
+   "en": "Square table for eight, elm",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.95,
+    2.04,
+    -2.25
+   ],
+   "zh": "四人桌面",
+   "en": "Table top laid for four (origin = table centre)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.95,
+    1.2,
+    -1.53
+   ],
+   "zh": "条凳",
+   "en": "Bench for two, splayed legs, through tenons",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.3,
+    2.04,
+    -1.45
+   ],
+   "zh": "二人桌面",
+   "en": "Table top laid for two (origin = table centre)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.95,
+    2.04,
+    -4.8
+   ],
+   "zh": "托盘",
+   "en": "Lacquered wooden tray with a low rim",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -1.05,
+    2.055,
+    -4.8
+   ],
+   "zh": "茶壶",
+   "en": "Plain black-brown glazed pot with side loop handle, spout to −X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.82,
+    2.055,
+    -4.74
+   ],
+   "zh": "茶盏",
+   "en": "Tea bowl, yellowish-white ware",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.93,
+    2.22,
+    -3.62
+   ],
+   "zh": "天平",
+   "en": "Stand balance on a drawer base, with weights and hammer",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.9,
+    2.22,
+    -3.05
+   ],
+   "zh": "柜布",
+   "en": "Worn indigo cotton cloth lying flat, one corner turned back",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.9,
+    2.224,
+    -3.08
+   ],
+   "zh": "银锭碎银",
+   "en": "Two round bowl-shaped silver ingots and cut silver on a cloth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.94,
+    2.22,
+    -2.62
+   ],
+   "zh": "算盘",
+   "en": "Abacus, 15 rods, two beads over five",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.78,
+    2.22,
+    -2.84
+   ],
+   "zh": "钱串",
+   "en": "String of a hundred Wanli cash on a hemp cord",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.74,
+    2.22,
+    -3.3
+   ],
+   "zh": "散钱",
+   "en": "Five loose cash coins",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.02,
+    2.22,
+    -2.18
+   ],
+   "zh": "店历（摊开）",
+   "en": "Guest register open at the month's entries",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.52,
+    2.22,
+    -1.92
+   ],
+   "zh": "文房",
+   "en": "Ink stone, ink stick, brush rest with two brushes, water pot with spoon, brush pot",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.95,
+    2.22,
+    -1.84
+   ],
+   "zh": "箸筒",
+   "en": "Bamboo-section holder (Ø 9 × H 14 cm) with chopsticks",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.86,
+    2.22,
+    -4.02
+   ],
+   "zh": "灯盏",
+   "en": "Saucer lamp with one rush wick on a pottery stand, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.02,
+    2.22,
+    -3.98
+   ],
+   "zh": "执壶（注子）",
+   "en": "Tin / pewter wine ewer, spout to −X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.1,
+    2.22,
+    -3.82
+   ],
+   "zh": "酒盅一摞",
+   "en": "Five wine cups nested",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.85,
+    2.22,
+    -2.02
+   ],
+   "zh": "提灯",
+   "en": "Hand lantern set down with its carrying stick",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    1.62,
+    -2.15
+   ],
+   "zh": "酒坛",
+   "en": "Wine jar, black-brown half glaze, cloth and cord over the mouth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.13,
+    -2.1
+   ],
+   "zh": "碗一摞",
+   "en": "Six bowls stacked",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.13,
+    -2.62
+   ],
+   "zh": "盘一摞",
+   "en": "Five dishes stacked",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.13,
+    -3.5
+   ],
+   "zh": "醋罐",
+   "en": "Small Shanxi four-lug jar (Ø 12.7 cm), black-brown glaze, cloth cover",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.63,
+    -2.6
+   ],
+   "zh": "漏斗",
+   "en": "Tin funnel standing on its rim (extra entry, lead's note)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.63,
+    -3.1
+   ],
+   "zh": "牛油烛",
+   "en": "Bundle of seven tallow candles tied with hemp",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    2.63,
+    -3.7
+   ],
+   "zh": "旧店历",
+   "en": "Three registers of earlier months, stacked",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.5,
+    1.2,
+    -4.72
+   ],
+   "zh": "酒瓮",
+   "en": "Large Cizhou-type wine jar, cloth, cord and clay cap",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.95,
+    1.2,
+    -5.95
+   ],
+   "zh": "酒坛（开坛）",
+   "en": "The same jar open: wine, lid askew, dipper hung inside",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.35,
+    1.2,
+    -6.18
+   ],
+   "zh": "春凳",
+   "en": "Wide wall bench for waiting travellers",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    1.7,
+    1.2,
+    -6.15
+   ],
+   "zh": "碗柜",
+   "en": "Low two-door tapered cabinet for bowls",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    1.98,
+    2.3,
+    -6.12
+   ],
+   "zh": "烛台",
+   "en": "Pewter pricket candlestick with a tallow candle, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.35,
+    1.2,
+    -0.62
+   ],
+   "zh": "酒桌",
+   "en": "Narrow side table, recessed legs",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.08,
+    2.0,
+    -0.62
+   ],
+   "zh": "温酒壶（暖酒锅）",
+   "en": "Lidded tin warming pot standing in the coals of a three-footed iron stove",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.45,
+    2.0,
+    -0.56
+   ],
+   "zh": "盘盏",
+   "en": "Wine cup in its saucer (extra entry)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.72,
+    2.0,
+    -0.52
+   ],
+   "zh": "钓升（酒提）",
+   "en": "Bamboo wine dipper lying (extra entry)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.25,
+    1.2,
+    -4.75
+   ],
+   "zh": "灯檠",
+   "en": "Floor lamp stand with a dished tray (no lamp)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.75,
+    1.2,
+    -4.55
+   ],
+   "zh": "杌凳",
+   "en": "Square stool",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.55,
+    1.2,
+    -6.2
+   ],
+   "zh": "扫帚",
+   "en": "Bamboo-twig yard broom, leaning 12° towards +Y — ORIGIN AT THE FOOT",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.0,
+    4.14,
+    -0.75
+   ],
+   "zh": "灯笼",
+   "en": "Plain globe lantern of oiled paper, hangs — ORIGIN AT THE TOP OF THE HOOK",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.35,
+    1.2,
+    -8.6
+   ],
+   "zh": "账桌",
+   "en": "Bookkeeper's desk with two drawers",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.75,
+    1.2,
+    -8.6
+   ],
+   "zh": "官帽椅",
+   "en": "Plain southern official's-hat armchair, board seat",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.4,
+    2.0,
+    -8.36
+   ],
+   "zh": "文房",
+   "en": "Ink stone, ink stick, brush rest with two brushes, water pot with spoon, brush pot",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.28,
+    2.0,
+    -8.7
+   ],
+   "zh": "店历",
+   "en": "Guest register of the month, closed (thread-bound)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.3,
+    2.0,
+    -8.98
+   ],
+   "zh": "算盘",
+   "en": "Abacus, 15 rods, two beads over five",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.55,
+    2.0,
+    -8.96
+   ],
+   "zh": "烛台",
+   "en": "Pewter pricket candlestick with a tallow candle, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.55,
+    1.2,
+    -7.28
+   ],
+   "zh": "箱垛",
+   "en": "Two chests stacked on a low stand",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.9,
+    1.2,
+    -7.05
+   ],
+   "zh": "钱匣",
+   "en": "Iron-bound elm cash box with coin slot and bar padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.45,
+    1.2,
+    -9.4
+   ],
+   "zh": "柜",
+   "en": "Two-door round-corner cabinet, elm, brass plates and padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.812,
+    2.82,
+    -8.6
+   ],
+   "zh": "钥匙板",
+   "en": "Wall board with pegs, room padlocks and tagged keys — ORIGIN TOP CENTRE, BACK ON y = 0",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.45,
+    2.0,
+    -8.18
+   ],
+   "zh": "旧店历",
+   "en": "Three registers of earlier months, stacked",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.75,
+    1.2,
+    -9.25
+   ],
+   "zh": "杌凳",
+   "en": "Square stool",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.4,
+    3.75,
+    -8.2
+   ],
+   "zh": "灯笼",
+   "en": "Plain globe lantern of oiled paper, hangs — ORIGIN AT THE TOP OF THE HOOK",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.42,
+    1.812,
+    -12.92
+   ],
+   "zh": "被垛",
+   "en": "Bedding stack: folded pad and three folded quilts (back = +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.3,
+    1.812,
+    -12.3
+   ],
+   "zh": "褥",
+   "en": "Thin wadded mattress pad, lying flat (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.3,
+    1.862,
+    -13.02
+   ],
+   "zh": "枕",
+   "en": "Cloth pillow with square end pieces",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.8,
+    1.812,
+    -12.3
+   ],
+   "zh": "被（摊开）",
+   "en": "Quilt lying open, rumpled, one corner thrown back (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.55,
+    1.812,
+    -12.1
+   ],
+   "zh": "炕桌",
+   "en": "Kang table, elm",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.4,
+    2.112,
+    -12.12
+   ],
+   "zh": "灯盏",
+   "en": "Saucer lamp with one rush wick on a pottery stand, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.72,
+    2.112,
+    -12.02
+   ],
+   "zh": "粗瓷碗",
+   "en": "Coarse bowl, plain yellowish-white slip, bare foot and stacking ring",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.52,
+    1.2,
+    -10.4
+   ],
+   "zh": "箱",
+   "en": "Clothes chest, elm, iron straps, brass plate and bar padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.812,
+    2.9,
+    -10.95
+   ],
+   "zh": "挂钉板",
+   "en": "Wall rail with a bundle, a rope coil and a rain hat — ORIGIN TOP CENTRE, BACK ON y = 0",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.55,
+    1.2,
+    -11.18
+   ],
+   "zh": "布鞋",
+   "en": "Pair of cloth shoes",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.35,
+    1.2,
+    -11.3
+   ],
+   "zh": "笤帚",
+   "en": "Short sorghum broom, lying",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.52,
+    1.2,
+    -10.25
+   ],
+   "zh": "盆架",
+   "en": "Wash-stand with towel rail, brass basin and towel",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.812,
+    2.562,
+    -12.3
+   ],
+   "zh": "壁灯",
+   "en": "Saucer lamp with flame on a wall bracket — BACK = +Y FACE, mount at 1.5 m",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.98,
+    1.812,
+    -14.02
+   ],
+   "zh": "褥",
+   "en": "Thin wadded mattress pad, lying flat (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.3,
+    1.862,
+    -14.04
+   ],
+   "zh": "枕",
+   "en": "Cloth pillow with square end pieces",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.48,
+    1.862,
+    -14.02
+   ],
+   "zh": "被",
+   "en": "Cotton-wadded quilt folded in three (fold towards −Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.98,
+    1.812,
+    -14.92
+   ],
+   "zh": "毡",
+   "en": "Wool felt, lying flat (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.52,
+    1.812,
+    -14.97
+   ],
+   "zh": "包袱",
+   "en": "Traveller's cloth bundle, knotted",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.4,
+    1.812,
+    -15.45
+   ],
+   "zh": "褡裢",
+   "en": "Double cloth bag lying on the floor",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.85,
+    1.812,
+    -14.92
+   ],
+   "zh": "炕桌",
+   "en": "Kang table, elm",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.8,
+    2.112,
+    -14.8
+   ],
+   "zh": "灯盏",
+   "en": "Saucer lamp with one rush wick on a pottery stand, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.92,
+    2.112,
+    -15.02
+   ],
+   "zh": "茶盏",
+   "en": "Tea bowl, yellowish-white ware",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.95,
+    3.25,
+    -17.472
+   ],
+   "zh": "挂钉板",
+   "en": "Wall rail with a bundle, a rope coil and a rain hat — ORIGIN TOP CENTRE, BACK ON y = 0",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.6,
+    1.2,
+    -17.3
+   ],
+   "zh": "斗笠",
+   "en": "Conical rain hat, lying brim down",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.55,
+    1.2,
+    -16.6
+   ],
+   "zh": "担子",
+   "en": "Two bundles tied to a carrying stick, on the floor",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.92,
+    1.2,
+    -14.15
+   ],
+   "zh": "布鞋",
+   "en": "Pair of cloth shoes",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.6,
+    2.612,
+    -13.525
+   ],
+   "zh": "壁灯",
+   "en": "Saucer lamp with flame on a wall bracket — BACK = +Y FACE, mount at 1.5 m",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.45,
+    1.2,
+    -13.85
+   ],
+   "zh": "水桶",
+   "en": "Coopered bucket with iron hoops and a rope bail",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.5,
+    1.812,
+    -13.8
+   ],
+   "zh": "褥",
+   "en": "Thin wadded mattress pad, lying flat (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.45,
+    1.862,
+    -13.82
+   ],
+   "zh": "被",
+   "en": "Cotton-wadded quilt folded in three (fold towards −Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.62,
+    1.862,
+    -13.82
+   ],
+   "zh": "枕",
+   "en": "Cloth pillow with square end pieces",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.5,
+    1.2,
+    -12.45
+   ],
+   "zh": "小箱",
+   "en": "Small chest, dark-red lacquer",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.812,
+    2.9,
+    -12.8
+   ],
+   "zh": "挂钉板（空）",
+   "en": "Wall rail with five pegs — ORIGIN TOP CENTRE, BACK ON y = 0",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.4,
+    1.2,
+    -13.1
+   ],
+   "zh": "布鞋",
+   "en": "Pair of cloth shoes",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.37,
+    1.2,
+    -9.6
+   ],
+   "zh": "灶台",
+   "en": "Two-pot brick range, mud-plastered, with chimney breast (back = +Y, chimney at the back right)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.38,
+    1.2,
+    -11.25
+   ],
+   "zh": "煤堆",
+   "en": "Heap of lump coal with coal cakes, iron shovel and poker",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.52,
+    1.2,
+    -7.95
+   ],
+   "zh": "柴垛",
+   "en": "Kindling: small stack of split billets with a brushwood bundle (cut ends to −Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.3,
+    1.2,
+    -11.52
+   ],
+   "zh": "案板",
+   "en": "Kitchen board: three heavy planks on two trestles",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.2,
+    2.0,
+    -11.52
+   ],
+   "zh": "面板一套",
+   "en": "Floured pastry board with rolling pin, dough under a cloth, six buns (stands on the work table)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.82,
+    2.0,
+    -11.62
+   ],
+   "zh": "石臼",
+   "en": "Stone mortar Ø 0.36 × 0.30 with a wooden pestle resting in it (mortar centred on the origin, pestle leans to +X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.62,
+    1.2,
+    -10.72
+   ],
+   "zh": "墩子",
+   "en": "Chopping block on three legs, the cleaver standing in it",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.62,
+    1.86,
+    -10.72
+   ],
+   "zh": "菜刀",
+   "en": "Cleaver lying on its side",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.62,
+    1.2,
+    -9.85
+   ],
+   "zh": "水缸",
+   "en": "Water vat, half-glazed, with half a board lid, water and a floating gourd ladle",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.5,
+    1.2,
+    -9.15
+   ],
+   "zh": "水桶",
+   "en": "Coopered bucket with iron hoops and a rope bail",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.48,
+    1.2,
+    -8.62
+   ],
+   "zh": "咸菜缸",
+   "en": "Pickle vat with a board lid weighted by a stone",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.45,
+    1.2,
+    -7.02
+   ],
+   "zh": "碗橱",
+   "en": "Kitchen cupboard: open shelves with stacked bowls above, barred doors below",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.4,
+    1.2,
+    -7.2
+   ],
+   "zh": "菜筐",
+   "en": "Willow basket of napa cabbage, white radish, scallions and garlic",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.7,
+    3.15,
+    -6.8
+   ],
+   "zh": "蒜辫",
+   "en": "Braid of garlic — HANGS: origin = top of its cord loop, wall 5 cm behind (+Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.812,
+    2.75,
+    -10.95
+   ],
+   "zh": "挂架",
+   "en": "Wall rail with four pegs, ladle, spatula and skimmer on it — ON THE WALL: origin = centre of the rail's back (y = 0 wall)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.52,
+    1.2,
+    -11.45
+   ],
+   "zh": "面柜",
+   "en": "Flour bin with a board lid in two parts",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.3,
+    1.94,
+    -10.02
+   ],
+   "zh": "蒸笼",
+   "en": "Three bamboo steamer trays under a domed woven lid (stands on the big pot)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.3,
+    2.7,
+    -11.872
+   ],
+   "zh": "壁灯",
+   "en": "Saucer lamp burning on a wooden wall bracket — ON THE WALL: origin = back of the bracket at its foot (y = 0 wall)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.7,
+    2.0,
+    -11.4
+   ],
+   "zh": "酱罐",
+   "en": "Small lugged jar with a tied cloth cap (seed 0 / 1 / 2: three looks)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.9,
+    3.25,
+    -6.8
+   ],
+   "zh": "腊肉",
+   "en": "Strip of cured pork belly on a straw cord — HANGS: origin = top of the loop, wall 4 cm behind (+Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.95,
+    1.2,
+    -8.25
+   ],
+   "zh": "引火筐",
+   "en": "Smaller willow basket of split sticks and twigs",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.48,
+    1.2,
+    -17.1
+   ],
+   "zh": "酒瓮",
+   "en": "Large Cizhou-type wine jar, cloth, cord and clay cap",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.92,
+    1.2,
+    -16.62
+   ],
+   "zh": "酒坛",
+   "en": "Wine jar, black-brown half glaze, cloth and cord over the mouth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.52,
+    1.2,
+    -17.12
+   ],
+   "zh": "粮袋",
+   "en": "Filled hemp sack standing, tied at the neck",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.05,
+    1.2,
+    -16.55
+   ],
+   "zh": "粮袋（卧）",
+   "en": "Filled hemp sack lying along X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.5,
+    1.2,
+    -14.9
+   ],
+   "zh": "面柜",
+   "en": "Flour bin with a board lid in two parts",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.75,
+    1.2,
+    -14.82
+   ],
+   "zh": "咸菜缸",
+   "en": "Pickle vat with a board lid weighted by a stone",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.35,
+    1.2,
+    -14.78
+   ],
+   "zh": "酱罐",
+   "en": "Small lugged jar with a tied cloth cap (seed 0 / 1 / 2: three looks)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.65,
+    1.2,
+    -15.55
+   ],
+   "zh": "筐",
+   "en": "Round willow basket with two lugs, empty",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.8,
+    3.2,
+    -15.6
+   ],
+   "zh": "柿饼串",
+   "en": "Eight dried persimmons on a cord — HANGS: origin = top of the loop, wall 4 cm behind (+Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.8,
+    3.2,
+    -16.3
+   ],
+   "zh": "蒜辫",
+   "en": "Braid of garlic — HANGS: origin = top of its cord loop, wall 5 cm behind (+Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.18,
+    4.5,
+    -3.95
+   ],
+   "zh": "板床",
+   "en": "Plain guest bed made up: pad, pillow at +X, folded quilt at −X (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.2,
+    4.5,
+    -1.25
+   ],
+   "zh": "八仙桌",
+   "en": "Square table for eight, elm",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.2,
+    4.5,
+    -2.02
+   ],
+   "zh": "杌凳",
+   "en": "Square stool",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.38,
+    5.34,
+    -1.1
+   ],
+   "zh": "灯盏",
+   "en": "Saucer lamp with one rush wick on a pottery stand, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.05,
+    5.34,
+    -1.3
+   ],
+   "zh": "茶壶",
+   "en": "Plain black-brown glazed pot with side loop handle, spout to −X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.2,
+    5.34,
+    -1.52
+   ],
+   "zh": "茶盏",
+   "en": "Tea bowl, yellowish-white ware",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.35,
+    4.5,
+    -4.7
+   ],
+   "zh": "箱",
+   "en": "Clothes chest, elm, iron straps, brass plate and bar padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.22,
+    4.5,
+    -3.3
+   ],
+   "zh": "盆架",
+   "en": "Wash-stand with towel rail, brass basin and towel",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.755,
+    6.2,
+    -1.9
+   ],
+   "zh": "挂钉板（空）",
+   "en": "Wall rail with five pegs — ORIGIN TOP CENTRE, BACK ON y = 0",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.7,
+    5.34,
+    -1.1
+   ],
+   "zh": "烛台",
+   "en": "Pewter pricket candlestick with a tallow candle, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.35,
+    5.34,
+    -1.35
+   ],
+   "zh": "包袱",
+   "en": "Traveller's cloth bundle, knotted",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -1.38,
+    4.5,
+    -4.85
+   ],
+   "zh": "小箱",
+   "en": "Small chest, dark-red lacquer",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -1.45,
+    4.5,
+    -3.4
+   ],
+   "zh": "衣架",
+   "en": "Clothes rack with an indigo robe over the rail",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.6,
+    4.5,
+    -5.0
+   ],
+   "zh": "斗笠",
+   "en": "Conical rain hat, lying brim down",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.0,
+    6.05,
+    -5.9
+   ],
+   "zh": "灯笼",
+   "en": "Plain globe lantern of oiled paper, hangs — ORIGIN AT THE TOP OF THE HOOK",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.0,
+    1.35,
+    -23.88
+   ],
+   "zh": "酒桌",
+   "en": "Narrow side table, recessed legs",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.38,
+    2.15,
+    -23.9
+   ],
+   "zh": "烛台",
+   "en": "Pewter pricket candlestick with a tallow candle, lit",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.0,
+    1.35,
+    -22.95
+   ],
+   "zh": "朱漆八仙桌",
+   "en": "Square table, thin red lacquer, top worn through",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.85,
+    1.35,
+    -22.95
+   ],
+   "zh": "官帽椅",
+   "en": "Plain southern official's-hat armchair, board seat",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    0.05,
+    2.19,
+    -22.95
+   ],
+   "zh": "茶壶",
+   "en": "Plain black-brown glazed pot with side loop handle, spout to −X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -0.22,
+    2.19,
+    -22.86
+   ],
+   "zh": "茶盏",
+   "en": "Tea bowl, yellowish-white ware",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -1.35,
+    1.35,
+    -21.4
+   ],
+   "zh": "春凳",
+   "en": "Wide wall bench for waiting travellers",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.72,
+    1.35,
+    -23.42
+   ],
+   "zh": "架子床",
+   "en": "Six-post canopy bed with bedding and cotton curtains (keeper's room only; head = +X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.32,
+    1.35,
+    -23.92
+   ],
+   "zh": "柜",
+   "en": "Two-door round-corner cabinet, elm, brass plates and padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.5,
+    1.35,
+    -21.6
+   ],
+   "zh": "箱垛",
+   "en": "Two chests stacked on a low stand",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    2.25,
+    1.35,
+    -21.5
+   ],
+   "zh": "衣架",
+   "en": "Clothes rack with an indigo robe over the rail",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    4.45,
+    1.35,
+    -20.35
+   ],
+   "zh": "盆架",
+   "en": "Wash-stand with towel rail, brass basin and towel",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.4,
+    1.35,
+    -22.6
+   ],
+   "zh": "布鞋",
+   "en": "Pair of cloth shoes",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.72,
+    1.35,
+    -23.62
+   ],
+   "zh": "板床",
+   "en": "Plain guest bed made up: pad, pillow at +X, folded quilt at −X (long axis X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.3,
+    1.35,
+    -23.9
+   ],
+   "zh": "箱",
+   "en": "Clothes chest, elm, iron straps, brass plate and bar padlock",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.9,
+    1.35,
+    -22.3
+   ],
+   "zh": "玩具",
+   "en": "Rattle-drum, whipping top and whip on the floor",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -2.6,
+    1.35,
+    -21.0
+   ],
+   "zh": "炕桌",
+   "en": "Kang table, elm",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.812,
+    2.75,
+    -22.6
+   ],
+   "zh": "壁灯",
+   "en": "Saucer lamp with flame on a wall bracket — BACK = +Y FACE, mount at 1.5 m",
+   "r": 1.0
+  }
+ ],
+ "collision": "collision.glb",
+ "start": {
+  "zone": "street",
+  "with": [
+   "hall",
+   "upstairs",
+   "yard",
+   "street"
+  ]
+ },
+ "sky": {
+  "day": {
+   "top": [
+    0.32,
+    0.52,
+    0.95
+   ],
+   "horizon": [
+    1.1,
+    1.15,
+    1.25
+   ],
+   "window": 0.6
+  }
+ },
+ "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0)."
+}
