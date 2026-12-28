@@ -9,7 +9,8 @@
   "en": "A Ming-era town inn, about 1590 — an original design from historical sources"
  },
  "moods": [
-  "day"
+  "day",
+  "eve"
  ],
  "lightmap": {
   "encoding": "log",
@@ -610,6 +611,18 @@
    "roughness": 0.8,
    "metalness": 0.0,
    "window": true,
+   "double": true
+  },
+  "paper_lantern": {
+   "color": [
+    0.88,
+    0.82,
+    0.68
+   ],
+   "roughness": 0.8,
+   "metalness": 0.0,
+   "window": true,
+   "lantern": true,
    "double": true
   },
   "paper_red": {
@@ -1240,26 +1253,48 @@
     "day": [
      {
       "img": "lm/hall_0_day.webp",
-      "scale": 1.374323
+      "scale": 1.374102
      },
      {
       "img": "lm/hall_1_day.webp",
-      "scale": 1.225844
+      "scale": 1.225517
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/hall_0_eve.webp",
+      "scale": 1.059963
+     },
+     {
+      "img": "lm/hall_1_eve.webp",
+      "scale": 0.996197
      }
     ]
    },
    "exposure": {
-    "day": 43.25
+    "day": 43.25,
+    "eve": 627.21
    },
    "wb": {
     "day": [
      0.902,
      1.012,
      1.168
+    ],
+    "eve": [
+     0.925,
+     1.006,
+     1.157
     ]
    },
-   "env": "env/hall.webp",
-   "envScale": 0.487502
+   "env": {
+    "day": "env/hall.webp",
+    "eve": "env/hall_eve.webp"
+   },
+   "envScale": {
+    "day": 0.487516,
+    "eve": 0.003864
+   }
   },
   {
    "id": "upstairs",
@@ -1291,26 +1326,48 @@
     "day": [
      {
       "img": "lm/upstairs_0_day.webp",
-      "scale": 0.715058
+      "scale": 0.717967
      },
      {
       "img": "lm/upstairs_1_day.webp",
-      "scale": 0.77397
+      "scale": 0.776116
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/upstairs_0_eve.webp",
+      "scale": 0.020706
+     },
+     {
+      "img": "lm/upstairs_1_eve.webp",
+      "scale": 1.075416
      }
     ]
    },
    "exposure": {
-    "day": 640.0
+    "day": 640.0,
+    "eve": 1000.0
    },
    "wb": {
     "day": [
-     0.9,
+     0.901,
      1.009,
-     1.205
+     1.204
+    ],
+    "eve": [
+     0.892,
+     1.003,
+     1.286
     ]
    },
-   "env": "env/upstairs.webp",
-   "envScale": 0.002029
+   "env": {
+    "day": "env/upstairs.webp",
+    "eve": "env/upstairs_eve.webp"
+   },
+   "envScale": {
+    "day": 0.002045,
+    "eve": 0.001148
+   }
   },
   {
    "id": "bookkeeper",
@@ -1342,22 +1399,40 @@
     "day": [
      {
       "img": "lm/bookkeeper_0_day.webp",
-      "scale": 0.057012
+      "scale": 0.057024
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/bookkeeper_0_eve.webp",
+      "scale": 1.100492
      }
     ]
    },
    "exposure": {
-    "day": 640.0
+    "day": 640.0,
+    "eve": 193.4
    },
    "wb": {
     "day": [
-     0.961,
+     0.96,
      1.004,
      1.076
+    ],
+    "eve": [
+     0.926,
+     1.005,
+     1.169
     ]
    },
-   "env": "env/bookkeeper.webp",
-   "envScale": 0.005088
+   "env": {
+    "day": "env/bookkeeper.webp",
+    "eve": "env/bookkeeper_eve.webp"
+   },
+   "envScale": {
+    "day": 0.005135,
+    "eve": 0.028856
+   }
   },
   {
    "id": "hands",
@@ -1389,22 +1464,40 @@
     "day": [
      {
       "img": "lm/hands_0_day.webp",
-      "scale": 0.266158
+      "scale": 0.268033
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/hands_0_eve.webp",
+      "scale": 0.168183
      }
     ]
    },
    "exposure": {
-    "day": 486.82
+    "day": 505.57,
+    "eve": 480.57
    },
    "wb": {
     "day": [
-     0.886,
+     0.884,
      1.01,
-     1.239
+     1.242
+    ],
+    "eve": [
+     0.879,
+     1.0,
+     1.357
     ]
    },
-   "env": "env/hands.webp",
-   "envScale": 0.007374
+   "env": {
+    "day": "env/hands.webp",
+    "eve": "env/hands_eve.webp"
+   },
+   "envScale": {
+    "day": 0.00725,
+    "eve": 0.001899
+   }
   },
   {
    "id": "common",
@@ -1436,22 +1529,40 @@
     "day": [
      {
       "img": "lm/common_0_day.webp",
-      "scale": 0.530991
+      "scale": 0.531217
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/common_0_eve.webp",
+      "scale": 0.078482
      }
     ]
    },
    "exposure": {
-    "day": 309.48
+    "day": 314.95,
+    "eve": 725.25
    },
    "wb": {
     "day": [
-     0.885,
+     0.884,
      1.009,
-     1.248
+     1.249
+    ],
+    "eve": [
+     0.884,
+     1.0,
+     1.335
     ]
    },
-   "env": "env/common.webp",
-   "envScale": 0.019605
+   "env": {
+    "day": "env/common.webp",
+    "eve": "env/common_eve.webp"
+   },
+   "envScale": {
+    "day": 0.019597,
+    "eve": 0.001555
+   }
   },
   {
    "id": "kitchen",
@@ -1483,22 +1594,40 @@
     "day": [
      {
       "img": "lm/kitchen_0_day.webp",
-      "scale": 1.129051
+      "scale": 1.128854
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/kitchen_0_eve.webp",
+      "scale": 1.226952
      }
     ]
    },
    "exposure": {
-    "day": 640.0
+    "day": 640.0,
+    "eve": 1000.0
    },
    "wb": {
     "day": [
      0.917,
      1.009,
-     1.151
+     1.152
+    ],
+    "eve": [
+     0.875,
+     1.006,
+     1.314
     ]
    },
-   "env": "env/kitchen.webp",
-   "envScale": 0.001675
+   "env": {
+    "day": "env/kitchen.webp",
+    "eve": "env/kitchen_eve.webp"
+   },
+   "envScale": {
+    "day": 0.001661,
+    "eve": 0.000624
+   }
   },
   {
    "id": "cook",
@@ -1530,22 +1659,40 @@
     "day": [
      {
       "img": "lm/cook_0_day.webp",
-      "scale": 1.148437
+      "scale": 1.148275
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/cook_0_eve.webp",
+      "scale": 0.150303
      }
     ]
    },
    "exposure": {
-    "day": 375.69
+    "day": 398.44,
+    "eve": 622.34
    },
    "wb": {
     "day": [
-     0.888,
+     0.883,
      1.009,
-     1.244
+     1.261
+    ],
+    "eve": [
+     0.887,
+     1.002,
+     1.319
     ]
    },
-   "env": "env/cook.webp",
-   "envScale": 0.177198
+   "env": {
+    "day": "env/cook.webp",
+    "eve": "env/cook_eve.webp"
+   },
+   "envScale": {
+    "day": 0.176901,
+    "eve": 0.001697
+   }
   },
   {
    "id": "store",
@@ -1577,22 +1724,40 @@
     "day": [
      {
       "img": "lm/store_0_day.webp",
-      "scale": 1.150637
+      "scale": 1.150844
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/store_0_eve.webp",
+      "scale": 0.241193
      }
     ]
    },
    "exposure": {
-    "day": 640.0
+    "day": 640.0,
+    "eve": 693.99
    },
    "wb": {
     "day": [
      0.878,
      1.008,
-     1.281
+     1.283
+    ],
+    "eve": [
+     0.909,
+     1.006,
+     1.21
     ]
    },
-   "env": "env/store.webp",
-   "envScale": 0.085056
+   "env": {
+    "day": "env/store.webp",
+    "eve": "env/store_eve.webp"
+   },
+   "envScale": {
+    "day": 0.084811,
+    "eve": 0.003332
+   }
   },
   {
    "id": "main",
@@ -1624,26 +1789,48 @@
     "day": [
      {
       "img": "lm/main_0_day.webp",
-      "scale": 0.771881
+      "scale": 0.771306
      },
      {
       "img": "lm/main_1_day.webp",
-      "scale": 0.525053
+      "scale": 0.524036
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/main_0_eve.webp",
+      "scale": 0.030796
+     },
+     {
+      "img": "lm/main_1_eve.webp",
+      "scale": 0.029115
      }
     ]
    },
    "exposure": {
-    "day": 640.0
+    "day": 640.0,
+    "eve": 813.36
    },
    "wb": {
     "day": [
-     0.923,
+     0.922,
      1.006,
-     1.168
+     1.169
+    ],
+    "eve": [
+     0.899,
+     1.0,
+     1.298
     ]
    },
-   "env": "env/main.webp",
-   "envScale": 0.123585
+   "env": {
+    "day": "env/main.webp",
+    "eve": "env/main_eve.webp"
+   },
+   "envScale": {
+    "day": 0.123745,
+    "eve": 0.003681
+   }
   },
   {
    "id": "yard",
@@ -1675,30 +1862,56 @@
     "day": [
      {
       "img": "lm/yard_0_day.webp",
-      "scale": 1.423617
+      "scale": 1.435975
      },
      {
       "img": "lm/yard_1_day.webp",
-      "scale": 1.441749
+      "scale": 1.442518
      },
      {
       "img": "lm/yard_2_day.webp",
-      "scale": 1.259503
+      "scale": 1.259498
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/yard_0_eve.webp",
+      "scale": 0.006647
+     },
+     {
+      "img": "lm/yard_1_eve.webp",
+      "scale": 0.004504
+     },
+     {
+      "img": "lm/yard_2_eve.webp",
+      "scale": 0.001296
      }
     ]
    },
    "exposure": {
-    "day": 6.0
+    "day": 6.0,
+    "eve": 956.37
    },
    "wb": {
     "day": [
      1.0,
      1.0,
      1.0
+    ],
+    "eve": [
+     0.98,
+     1.002,
+     1.044
     ]
    },
-   "env": "env/yard.webp",
-   "envScale": 0.240477
+   "env": {
+    "day": "env/yard.webp",
+    "eve": "env/yard_eve.webp"
+   },
+   "envScale": {
+    "day": 0.240514,
+    "eve": 0.002247
+   }
   },
   {
    "id": "stable",
@@ -1730,30 +1943,56 @@
     "day": [
      {
       "img": "lm/stable_0_day.webp",
-      "scale": 1.449514
+      "scale": 1.448866
      },
      {
       "img": "lm/stable_1_day.webp",
-      "scale": 1.341101
+      "scale": 1.357695
      },
      {
       "img": "lm/stable_2_day.webp",
-      "scale": 1.42092
+      "scale": 1.457364
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/stable_0_eve.webp",
+      "scale": 0.001067
+     },
+     {
+      "img": "lm/stable_1_eve.webp",
+      "scale": 0.001303
+     },
+     {
+      "img": "lm/stable_2_eve.webp",
+      "scale": 0.005344
      }
     ]
    },
    "exposure": {
-    "day": 6.0
+    "day": 6.0,
+    "eve": 503.62
    },
    "wb": {
     "day": [
      1.0,
      1.0,
      1.0
+    ],
+    "eve": [
+     1.01,
+     0.996,
+     1.011
     ]
    },
-   "env": "env/stable.webp",
-   "envScale": 0.863145
+   "env": {
+    "day": "env/stable.webp",
+    "eve": "env/stable_eve.webp"
+   },
+   "envScale": {
+    "day": 0.863158,
+    "eve": 0.002776
+   }
   },
   {
    "id": "street",
@@ -1785,50 +2024,96 @@
     "day": [
      {
       "img": "lm/street_0_day.webp",
-      "scale": 1.425909
+      "scale": 1.423575
      },
      {
       "img": "lm/street_1_day.webp",
-      "scale": 1.395335
+      "scale": 1.39266
      },
      {
       "img": "lm/street_2_day.webp",
-      "scale": 1.419426
+      "scale": 1.418013
      },
      {
       "img": "lm/street_3_day.webp",
-      "scale": 1.424958
+      "scale": 1.431361
      },
      {
       "img": "lm/street_4_day.webp",
-      "scale": 1.417208
+      "scale": 1.436302
      },
      {
       "img": "lm/street_5_day.webp",
-      "scale": 1.275598
+      "scale": 1.275584
      },
      {
       "img": "lm/street_6_day.webp",
-      "scale": 1.391412
+      "scale": 1.391449
      },
      {
       "img": "lm/street_7_day.webp",
-      "scale": 1.218093
+      "scale": 1.224552
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/street_0_eve.webp",
+      "scale": 0.001285
+     },
+     {
+      "img": "lm/street_1_eve.webp",
+      "scale": 0.001414
+     },
+     {
+      "img": "lm/street_2_eve.webp",
+      "scale": 0.001964
+     },
+     {
+      "img": "lm/street_3_eve.webp",
+      "scale": 0.001256
+     },
+     {
+      "img": "lm/street_4_eve.webp",
+      "scale": 0.001253
+     },
+     {
+      "img": "lm/street_5_eve.webp",
+      "scale": 0.001206
+     },
+     {
+      "img": "lm/street_6_eve.webp",
+      "scale": 0.001988
+     },
+     {
+      "img": "lm/street_7_eve.webp",
+      "scale": 0.003009
      }
     ]
    },
    "exposure": {
-    "day": 5.0
+    "day": 5.0,
+    "eve": 696.1
    },
    "wb": {
     "day": [
      1.0,
      1.0,
      1.0
+    ],
+    "eve": [
+     0.986,
+     1.0,
+     1.05
     ]
    },
-   "env": "env/street.webp",
-   "envScale": 0.816935
+   "env": {
+    "day": "env/street.webp",
+    "eve": "env/street_eve.webp"
+   },
+   "envScale": {
+    "day": 0.816544,
+    "eve": 0.002982
+   }
   },
   {
    "id": "gate",
@@ -1860,34 +2145,64 @@
     "day": [
      {
       "img": "lm/gate_0_day.webp",
-      "scale": 1.42919
+      "scale": 1.4363
      },
      {
       "img": "lm/gate_1_day.webp",
-      "scale": 1.450319
+      "scale": 1.449616
      },
      {
       "img": "lm/gate_2_day.webp",
-      "scale": 1.435629
+      "scale": 1.44259
      },
      {
       "img": "lm/gate_3_day.webp",
-      "scale": 1.138285
+      "scale": 1.138603
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/gate_0_eve.webp",
+      "scale": 0.002194
+     },
+     {
+      "img": "lm/gate_1_eve.webp",
+      "scale": 0.002157
+     },
+     {
+      "img": "lm/gate_2_eve.webp",
+      "scale": 0.00211
+     },
+     {
+      "img": "lm/gate_3_eve.webp",
+      "scale": 0.001513
      }
     ]
    },
    "exposure": {
-    "day": 5.0
+    "day": 5.0,
+    "eve": 317.71
    },
    "wb": {
     "day": [
      1.0,
      1.0,
      1.0
+    ],
+    "eve": [
+     1.017,
+     0.994,
+     1.003
     ]
    },
-   "env": "env/gate.webp",
-   "envScale": 0.819546
+   "env": {
+    "day": "env/gate.webp",
+    "eve": "env/gate_eve.webp"
+   },
+   "envScale": {
+    "day": 0.819554,
+    "eve": 0.002951
+   }
   },
   {
    "id": "river",
@@ -1919,34 +2234,64 @@
     "day": [
      {
       "img": "lm/river_0_day.webp",
-      "scale": 1.523226
+      "scale": 1.523207
      },
      {
       "img": "lm/river_1_day.webp",
-      "scale": 1.452156
+      "scale": 1.452153
      },
      {
       "img": "lm/river_2_day.webp",
-      "scale": 1.42984
+      "scale": 1.429863
      },
      {
       "img": "lm/river_3_day.webp",
-      "scale": 1.488351
+      "scale": 1.488502
+     }
+    ],
+    "eve": [
+     {
+      "img": "lm/river_0_eve.webp",
+      "scale": 0.001481
+     },
+     {
+      "img": "lm/river_1_eve.webp",
+      "scale": 0.001405
+     },
+     {
+      "img": "lm/river_2_eve.webp",
+      "scale": 0.001548
+     },
+     {
+      "img": "lm/river_3_eve.webp",
+      "scale": 0.004937
      }
     ]
    },
    "exposure": {
-    "day": 5.0
+    "day": 5.0,
+    "eve": 182.89
    },
    "wb": {
     "day": [
      1.0,
      1.0,
      1.0
+    ],
+    "eve": [
+     1.019,
+     0.994,
+     1.006
     ]
    },
-   "env": "env/river.webp",
-   "envScale": 0.823878
+   "env": {
+    "day": "env/river.webp",
+    "eve": "env/river_eve.webp"
+   },
+   "envScale": {
+    "day": 0.823889,
+    "eve": 0.004367
+   }
   }
  ],
  "panos": [
@@ -3156,6 +3501,16 @@
   },
   {
    "pos": [
+    4.812,
+    2.65,
+    -13.2
+   ],
+   "zh": "壁灯",
+   "en": "Saucer lamp with flame on a wall bracket — BACK = +Y FACE, mount at 1.5 m",
+   "r": 1.0
+  },
+  {
+   "pos": [
     4.37,
     1.2,
     -9.6
@@ -3442,6 +3797,16 @@
    ],
    "zh": "筐",
    "en": "Round willow basket with two lugs, empty",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    3.45,
+    1.2,
+    -15.75
+   ],
+   "zh": "提灯",
+   "en": "Hand lantern set down with its carrying stick",
    "r": 1.0
   },
   {
@@ -4538,6 +4903,20 @@
     1.25
    ],
    "window": 0.6
+  },
+  "eve": {
+   "top": [
+    0.000189,
+    0.000265,
+    0.000348
+   ],
+   "horizon": [
+    0.001987,
+    0.001289,
+    0.000577
+   ],
+   "window": 0.0006,
+   "lantern": 0.0018
   }
  },
  "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0)."
