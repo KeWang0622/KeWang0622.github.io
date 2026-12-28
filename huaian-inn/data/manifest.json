@@ -2024,57 +2024,61 @@
     "day": [
      {
       "img": "lm/street_0_day.webp",
-      "scale": 1.423575
+      "scale": 1.4464
      },
      {
       "img": "lm/street_1_day.webp",
-      "scale": 1.39266
+      "scale": 1.43271
      },
      {
       "img": "lm/street_2_day.webp",
-      "scale": 1.418013
+      "scale": 1.360823
      },
      {
       "img": "lm/street_3_day.webp",
-      "scale": 1.431361
+      "scale": 1.423592
      },
      {
       "img": "lm/street_4_day.webp",
-      "scale": 1.436302
+      "scale": 1.43904
      },
      {
       "img": "lm/street_5_day.webp",
-      "scale": 1.275584
+      "scale": 1.275625
      },
      {
       "img": "lm/street_6_day.webp",
-      "scale": 1.391449
+      "scale": 0.843869
      },
      {
       "img": "lm/street_7_day.webp",
-      "scale": 1.224552
+      "scale": 1.391371
+     },
+     {
+      "img": "lm/street_8_day.webp",
+      "scale": 1.224376
      }
     ],
     "eve": [
      {
       "img": "lm/street_0_eve.webp",
-      "scale": 0.001285
+      "scale": 0.001422
      },
      {
       "img": "lm/street_1_eve.webp",
-      "scale": 0.001414
+      "scale": 0.001199
      },
      {
       "img": "lm/street_2_eve.webp",
-      "scale": 0.001964
+      "scale": 0.001294
      },
      {
       "img": "lm/street_3_eve.webp",
-      "scale": 0.001256
+      "scale": 0.001286
      },
      {
       "img": "lm/street_4_eve.webp",
-      "scale": 0.001253
+      "scale": 0.001248
      },
      {
       "img": "lm/street_5_eve.webp",
@@ -2082,11 +2086,15 @@
      },
      {
       "img": "lm/street_6_eve.webp",
-      "scale": 0.001988
+      "scale": 0.003242
      },
      {
       "img": "lm/street_7_eve.webp",
-      "scale": 0.003009
+      "scale": 0.001988
+     },
+     {
+      "img": "lm/street_8_eve.webp",
+      "scale": 0.003008
      }
     ]
    },
@@ -5084,7 +5092,9 @@
     1.15,
     1.25
    ],
-   "window": 0.6
+   "window": 0.6,
+   "img": "sky/day.webp",
+   "imgIntensity": 0.851798
   },
   "eve": {
    "top": [
@@ -5098,7 +5108,9 @@
     0.000577
    ],
    "window": 0.0006,
-   "lantern": 0.0018
+   "lantern": 0.0018,
+   "img": "sky/eve.webp",
+   "imgIntensity": 0.028432
   }
  },
  "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0)."
