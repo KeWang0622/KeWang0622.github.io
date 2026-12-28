@@ -1949,7 +1949,190 @@
    "envScale": 0.823878
   }
  ],
- "panos": [],
+ "panos": [
+  {
+   "id": "hall_door",
+   "zone": "hall",
+   "zh": "进门处",
+   "en": "Inside the door",
+   "img": "pano/hall_door.webp",
+   "pos": [
+    0.0,
+    1.85,
+    -1.3
+   ],
+   "yaw": 0,
+   "mood": "day"
+  },
+  {
+   "id": "hall_mid",
+   "zone": "hall",
+   "zh": "堂中",
+   "en": "Middle of the hall",
+   "img": "pano/hall_mid.webp",
+   "pos": [
+    0.7,
+    1.85,
+    -3.5
+   ],
+   "yaw": 135,
+   "mood": "day"
+  },
+  {
+   "id": "upstairs_corridor",
+   "zone": "upstairs",
+   "zh": "楼上走廊",
+   "en": "Upstairs corridor",
+   "img": "pano/upstairs_corridor.webp",
+   "pos": [
+    2.0,
+    5.15,
+    -5.95
+   ],
+   "yaw": 90,
+   "mood": "day"
+  },
+  {
+   "id": "yard_mid",
+   "zone": "yard",
+   "zh": "天井",
+   "en": "Courtyard",
+   "img": "pano/yard_mid.webp",
+   "pos": [
+    0.0,
+    1.7,
+    -12.0
+   ],
+   "yaw": 0,
+   "mood": "day"
+  },
+  {
+   "id": "kitchen",
+   "zone": "kitchen",
+   "zh": "厨房",
+   "en": "Kitchen",
+   "img": "pano/kitchen.webp",
+   "pos": [
+    3.5,
+    1.85,
+    -9.2
+   ],
+   "yaw": 180,
+   "mood": "day"
+  },
+  {
+   "id": "main_hall",
+   "zone": "main",
+   "zh": "正房明间",
+   "en": "Keeper's house, middle bay",
+   "img": "pano/main_hall.webp",
+   "pos": [
+    0.0,
+    2.0,
+    -21.9
+   ],
+   "yaw": 180,
+   "mood": "day"
+  },
+  {
+   "id": "street_front",
+   "zone": "street",
+   "zh": "店门前",
+   "en": "In front of the inn",
+   "img": "pano/street_front.webp",
+   "pos": [
+    0.6,
+    1.55,
+    3.4
+   ],
+   "yaw": 0,
+   "mood": "day"
+  },
+  {
+   "id": "guest_room",
+   "zone": "upstairs",
+   "zh": "客房",
+   "en": "Guest room",
+   "img": "pano/guest_room.webp",
+   "pos": [
+    -0.3,
+    5.15,
+    -4.3
+   ],
+   "yaw": 172,
+   "mood": "day"
+  },
+  {
+   "id": "hands_room",
+   "zone": "hands",
+   "zh": "伙计房",
+   "en": "Hands' room",
+   "img": "pano/hands_room.webp",
+   "pos": [
+    -3.7,
+    1.85,
+    -10.3
+   ],
+   "yaw": 20,
+   "mood": "day"
+  },
+  {
+   "id": "stable_yard",
+   "zone": "stable",
+   "zh": "马厩后院",
+   "en": "Stable yard",
+   "img": "pano/stable_yard.webp",
+   "pos": [
+    5.3,
+    1.57,
+    -25.6
+   ],
+   "yaw": 40,
+   "mood": "day"
+  },
+  {
+   "id": "town_gate",
+   "zone": "gate",
+   "zh": "镇门外",
+   "en": "Outside the town gate",
+   "img": "pano/town_gate.webp",
+   "pos": [
+    -28.5,
+    1.6,
+    3.3
+   ],
+   "yaw": 90,
+   "mood": "day"
+  },
+  {
+   "id": "bridge_crown",
+   "zone": "river",
+   "zh": "桥上",
+   "en": "On the bridge",
+   "img": "pano/bridge_crown.webp",
+   "pos": [
+    50.0,
+    3.45,
+    3.3
+   ],
+   "yaw": 90,
+   "mood": "day"
+  },
+  {
+   "id": "market",
+   "zone": "street",
+   "zh": "集市",
+   "en": "Market street",
+   "img": "pano/market.webp",
+   "pos": [
+    -14.0,
+    1.6,
+    3.3
+   ],
+   "yaw": -90,
+   "mood": "day"
+  }
+ ],
  "labels": [
   {
    "pos": [
