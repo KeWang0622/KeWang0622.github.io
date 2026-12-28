@@ -150,7 +150,8 @@
    ],
    "roughness": 1.0,
    "set": "clay_plaster_d50",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.4
   },
   "plaster_lime": {
    "color": [
@@ -160,7 +161,8 @@
    ],
    "roughness": 1.0,
    "set": "beige_wall_001_d55",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.25
   },
   "plaster_smoke": {
    "color": [
@@ -170,7 +172,8 @@
    ],
    "roughness": 1.0,
    "set": "clay_plaster_d40",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.4
   },
   "adobe": {
    "color": [
@@ -180,7 +183,8 @@
    ],
    "roughness": 1.0,
    "set": "excavated_soil_wall_d45",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.5
   },
   "adobe_wall": {
    "color": [
@@ -190,7 +194,8 @@
    ],
    "roughness": 1.0,
    "set": "clay_plaster_d50",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.45
   },
   "earth_floor": {
    "color": [
@@ -200,7 +205,8 @@
    ],
    "roughness": 1.0,
    "set": "dirt_floor",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.35
   },
   "earth_yard": {
    "color": [
@@ -210,7 +216,8 @@
    ],
    "roughness": 1.0,
    "set": "brown_mud_dry",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.54
   },
   "earth_road": {
    "color": [
@@ -220,7 +227,8 @@
    ],
    "roughness": 1.0,
    "set": "dry_mud_field_001",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.54
   },
   "loess": {
    "color": [
@@ -230,7 +238,8 @@
    ],
    "roughness": 1.0,
    "set": "dry_mud_field_001",
-   "metalness": null
+   "metalness": null,
+   "macro": 0.6
   },
   "brick_grey": {
    "color": [
@@ -5113,5 +5122,9 @@
    "imgIntensity": 0.028432
   }
  },
- "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0)."
+ "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0).",
+ "macro": {
+  "img": "img/macro.webp",
+  "scale": 5.0
+ }
 }
