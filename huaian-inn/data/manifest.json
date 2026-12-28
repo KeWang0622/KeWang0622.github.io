@@ -2476,6 +2476,188 @@
    ],
    "yaw": -90,
    "mood": "day"
+  },
+  {
+   "id": "hall_door_eve",
+   "zone": "hall",
+   "zh": "进门处",
+   "en": "Inside the door",
+   "img": "pano/hall_door_eve.webp",
+   "pos": [
+    0.0,
+    1.85,
+    -1.3
+   ],
+   "yaw": 0,
+   "mood": "eve"
+  },
+  {
+   "id": "hall_mid_eve",
+   "zone": "hall",
+   "zh": "堂中",
+   "en": "Middle of the hall",
+   "img": "pano/hall_mid_eve.webp",
+   "pos": [
+    0.7,
+    1.85,
+    -3.5
+   ],
+   "yaw": 135,
+   "mood": "eve"
+  },
+  {
+   "id": "upstairs_corridor_eve",
+   "zone": "upstairs",
+   "zh": "楼上走廊",
+   "en": "Upstairs corridor",
+   "img": "pano/upstairs_corridor_eve.webp",
+   "pos": [
+    2.0,
+    5.15,
+    -5.95
+   ],
+   "yaw": 90,
+   "mood": "eve"
+  },
+  {
+   "id": "yard_mid_eve",
+   "zone": "yard",
+   "zh": "天井",
+   "en": "Courtyard",
+   "img": "pano/yard_mid_eve.webp",
+   "pos": [
+    0.0,
+    1.7,
+    -12.0
+   ],
+   "yaw": 0,
+   "mood": "eve"
+  },
+  {
+   "id": "kitchen_eve",
+   "zone": "kitchen",
+   "zh": "厨房",
+   "en": "Kitchen",
+   "img": "pano/kitchen_eve.webp",
+   "pos": [
+    3.5,
+    1.85,
+    -9.2
+   ],
+   "yaw": 180,
+   "mood": "eve"
+  },
+  {
+   "id": "main_hall_eve",
+   "zone": "main",
+   "zh": "正房明间",
+   "en": "Keeper's house, middle bay",
+   "img": "pano/main_hall_eve.webp",
+   "pos": [
+    0.0,
+    2.0,
+    -21.9
+   ],
+   "yaw": 180,
+   "mood": "eve"
+  },
+  {
+   "id": "street_front_eve",
+   "zone": "street",
+   "zh": "店门前",
+   "en": "In front of the inn",
+   "img": "pano/street_front_eve.webp",
+   "pos": [
+    0.6,
+    1.55,
+    3.4
+   ],
+   "yaw": 0,
+   "mood": "eve"
+  },
+  {
+   "id": "guest_room_eve",
+   "zone": "upstairs",
+   "zh": "客房",
+   "en": "Guest room",
+   "img": "pano/guest_room_eve.webp",
+   "pos": [
+    -0.3,
+    5.15,
+    -4.3
+   ],
+   "yaw": 172,
+   "mood": "eve"
+  },
+  {
+   "id": "hands_room_eve",
+   "zone": "hands",
+   "zh": "伙计房",
+   "en": "Hands' room",
+   "img": "pano/hands_room_eve.webp",
+   "pos": [
+    -3.7,
+    1.85,
+    -10.3
+   ],
+   "yaw": 20,
+   "mood": "eve"
+  },
+  {
+   "id": "stable_yard_eve",
+   "zone": "stable",
+   "zh": "马厩后院",
+   "en": "Stable yard",
+   "img": "pano/stable_yard_eve.webp",
+   "pos": [
+    5.3,
+    1.57,
+    -25.6
+   ],
+   "yaw": 40,
+   "mood": "eve"
+  },
+  {
+   "id": "town_gate_eve",
+   "zone": "gate",
+   "zh": "镇门外",
+   "en": "Outside the town gate",
+   "img": "pano/town_gate_eve.webp",
+   "pos": [
+    -28.5,
+    1.6,
+    3.3
+   ],
+   "yaw": 90,
+   "mood": "eve"
+  },
+  {
+   "id": "bridge_crown_eve",
+   "zone": "river",
+   "zh": "桥上",
+   "en": "On the bridge",
+   "img": "pano/bridge_crown_eve.webp",
+   "pos": [
+    50.0,
+    3.45,
+    3.3
+   ],
+   "yaw": 90,
+   "mood": "eve"
+  },
+  {
+   "id": "market_eve",
+   "zone": "street",
+   "zh": "集市",
+   "en": "Market street",
+   "img": "pano/market_eve.webp",
+   "pos": [
+    -14.0,
+    1.6,
+    3.3
+   ],
+   "yaw": -90,
+   "mood": "eve"
   }
  ],
  "labels": [
