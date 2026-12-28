@@ -714,7 +714,8 @@
     0.07
    ],
    "roughness": 0.03,
-   "metalness": 0.0
+   "metalness": 0.0,
+   "water": true
   },
   "leaf": {
    "color": [
@@ -824,7 +825,8 @@
    "roughness": 0.8,
    "double": true,
    "alphaTest": 0.5,
-   "repeat": true
+   "repeat": true,
+   "sway": 0.01
   },
   "country_hill": {
    "image": "img/country_hill.webp",
@@ -888,7 +890,8 @@
    "image": "img/country_trees.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.016
   },
   "country_verge": {
    "image": "img/country_verge.webp",
@@ -1066,43 +1069,50 @@
    "image": "img/plants_gourd_trellis.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.006
   },
   "plants_grass_tuft": {
    "image": "img/plants_grass_tuft.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.006
   },
   "plants_jujube_tree": {
    "image": "img/plants_jujube_tree.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.012
   },
   "plants_reeds": {
    "image": "img/plants_reeds.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.012
   },
   "plants_scholar_tree": {
    "image": "img/plants_scholar_tree.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.014
   },
   "plants_weeds_wall": {
    "image": "img/plants_weeds_wall.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.005
   },
   "plants_willow": {
    "image": "img/plants_willow.webp",
    "roughness": 0.8,
    "double": true,
-   "alphaTest": 0.5
+   "alphaTest": 0.5,
+   "sway": 0.03
   },
   "river_bridge_name": {
    "image": "img/river_bridge_name.webp",
@@ -5126,5 +5136,20 @@
  "macro": {
   "img": "img/macro.webp",
   "scale": 5.0
+ },
+ "water": {
+  "img": "img/ripple.webp",
+  "tile": 3.2,
+  "flow": [
+   0.0,
+   0.3
+  ],
+  "sun": {
+   "day": [
+    0.2796,
+    0.829,
+    0.4843
+   ]
+  }
  }
 }
