@@ -214,22 +214,22 @@
   },
   "earth_road": {
    "color": [
-    1.53,
-    1.52,
-    1.45
+    2.71,
+    3.0,
+    3.46
    ],
    "roughness": 1.0,
-   "set": "dry_ground_01",
+   "set": "dry_mud_field_001",
    "metalness": null
   },
   "loess": {
    "color": [
-    1.7,
-    1.68,
-    1.51
+    3.01,
+    3.3,
+    3.62
    ],
    "roughness": 1.0,
-   "set": "dry_ground_01",
+   "set": "dry_mud_field_001",
    "metalness": null
   },
   "brick_grey": {
