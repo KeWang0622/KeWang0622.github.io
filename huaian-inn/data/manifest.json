@@ -181,6 +181,16 @@
    "set": "excavated_soil_wall_d45",
    "metalness": null
   },
+  "adobe_wall": {
+   "color": [
+    2.62,
+    2.8,
+    2.66
+   ],
+   "roughness": 1.0,
+   "set": "clay_plaster_d50",
+   "metalness": null
+  },
   "earth_floor": {
    "color": [
     0.64,
@@ -269,6 +279,26 @@
    ],
    "roughness": 1.0,
    "set": "rock_tile_floor",
+   "metalness": null
+  },
+  "stone_floor": {
+   "color": [
+    1.54,
+    1.83,
+    2.28
+   ],
+   "roughness": 1.0,
+   "set": "stone_floor_d40",
+   "metalness": null
+  },
+  "stone_wall": {
+   "color": [
+    1.17,
+    1.43,
+    1.78
+   ],
+   "roughness": 1.0,
+   "set": "old_stone_wall",
    "metalness": null
   },
   "stone_rough": {
@@ -398,6 +428,17 @@
    "metalness": null,
    "double": true
   },
+  "cloth_red": {
+   "color": [
+    1.05,
+    0.15,
+    0.08
+   ],
+   "roughness": 1.0,
+   "set": "rough_linen",
+   "metalness": null,
+   "double": true
+  },
   "cloth_brown": {
    "color": [
     0.56,
@@ -478,6 +519,24 @@
    "roughness": 0.28,
    "metalness": 0.0
   },
+  "ceramic_green": {
+   "color": [
+    0.25,
+    0.33,
+    0.2
+   ],
+   "roughness": 0.2,
+   "metalness": 0.0
+  },
+  "porcelain": {
+   "color": [
+    0.82,
+    0.84,
+    0.83
+   ],
+   "roughness": 0.12,
+   "metalness": 0.0
+  },
   "earthenware": {
    "color": [
     0.34,
@@ -553,6 +612,16 @@
    "window": true,
    "double": true
   },
+  "paper_red": {
+   "color": [
+    0.6,
+    0.07,
+    0.05
+   ],
+   "roughness": 0.8,
+   "metalness": 0.0,
+   "double": true
+  },
   "ink": {
    "color": [
     0.02,
@@ -560,6 +629,15 @@
     0.016
    ],
    "roughness": 0.6,
+   "metalness": 0.0
+  },
+  "wax_red": {
+   "color": [
+    0.55,
+    0.06,
+    0.04
+   ],
+   "roughness": 0.45,
    "metalness": 0.0
   },
   "wax_white": {
@@ -719,6 +797,111 @@
    "roughness": 0.8,
    "double": true
   },
+  "country_crops": {
+   "image": "img/country_crops.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5,
+   "repeat": true
+  },
+  "country_hill": {
+   "image": "img/country_hill.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_path": {
+   "image": "img/country_path.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_shrine": {
+   "image": "img/country_shrine.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "country_stele": {
+   "image": "img/country_stele.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "country_t_beans": {
+   "image": "img/country_t_beans.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_t_buckwheat": {
+   "image": "img/country_t_buckwheat.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_t_cotton": {
+   "image": "img/country_t_cotton.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_t_fallow": {
+   "image": "img/country_t_fallow.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_t_sorghum": {
+   "image": "img/country_t_sorghum.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_t_stubble": {
+   "image": "img/country_t_stubble.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_trees": {
+   "image": "img/country_trees.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "country_verge": {
+   "image": "img/country_verge.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "country_yard": {
+   "image": "img/country_yard.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5,
+   "repeat": true
+  },
+  "gate_notice": {
+   "image": "img/gate_notice.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "gate_notice_old": {
+   "image": "img/gate_notice_old.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "gate_tablet_e": {
+   "image": "img/gate_tablet_e.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "gate_tablet_w": {
+   "image": "img/gate_tablet_w.webp",
+   "roughness": 0.8,
+   "double": true
+  },
   "kitchen_cured_pork": {
    "image": "img/kitchen_cured_pork.webp",
    "roughness": 0.8,
@@ -767,6 +950,96 @@
    "double": true,
    "repeat": true
   },
+  "market_board_drug": {
+   "image": "img/market_board_drug.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_board_smith": {
+   "image": "img/market_board_smith.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_flag_cloth": {
+   "image": "img/market_flag_cloth.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_flag_noodle": {
+   "image": "img/market_flag_noodle.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_flag_oil": {
+   "image": "img/market_flag_oil.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_flag_tea": {
+   "image": "img/market_flag_tea.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_flag_wine": {
+   "image": "img/market_flag_wine.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_jujubes": {
+   "image": "img/market_jujubes.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "market_millet": {
+   "image": "img/market_millet.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "market_name_cloth": {
+   "image": "img/market_name_cloth.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_name_grain": {
+   "image": "img/market_name_grain.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_name_oil": {
+   "image": "img/market_name_oil.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_pears": {
+   "image": "img/market_pears.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "market_placard_pawn": {
+   "image": "img/market_placard_pawn.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "market_walnuts": {
+   "image": "img/market_walnuts.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
   "plants_gourd_trellis": {
    "image": "img/plants_gourd_trellis.webp",
    "roughness": 0.8,
@@ -785,6 +1058,12 @@
    "double": true,
    "alphaTest": 0.5
   },
+  "plants_reeds": {
+   "image": "img/plants_reeds.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
   "plants_scholar_tree": {
    "image": "img/plants_scholar_tree.webp",
    "roughness": 0.8,
@@ -796,6 +1075,46 @@
    "roughness": 0.8,
    "double": true,
    "alphaTest": 0.5
+  },
+  "plants_willow": {
+   "image": "img/plants_willow.webp",
+   "roughness": 0.8,
+   "double": true,
+   "alphaTest": 0.5
+  },
+  "river_bridge_name": {
+   "image": "img/river_bridge_name.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "river_shingle": {
+   "image": "img/river_shingle.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "river_stele": {
+   "image": "img/river_stele.webp",
+   "roughness": 0.8,
+   "double": true
+  },
+  "river_stone": {
+   "image": "img/river_stone.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "river_turf": {
+   "image": "img/river_turf.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
+  },
+  "river_turf_thin": {
+   "image": "img/river_turf_thin.webp",
+   "roughness": 0.8,
+   "double": true,
+   "repeat": true
   },
   "sign_banner": {
    "image": "img/sign_banner.webp",
@@ -921,26 +1240,26 @@
     "day": [
      {
       "img": "lm/hall_0_day.webp",
-      "scale": 1.379278
+      "scale": 1.374323
      },
      {
       "img": "lm/hall_1_day.webp",
-      "scale": 1.231765
+      "scale": 1.225844
      }
     ]
    },
    "exposure": {
-    "day": 42.03
+    "day": 43.25
    },
    "wb": {
     "day": [
-     0.903,
+     0.902,
      1.012,
-     1.165
+     1.168
     ]
    },
    "env": "env/hall.webp",
-   "envScale": 0.494782
+   "envScale": 0.487502
   },
   {
    "id": "upstairs",
@@ -972,26 +1291,26 @@
     "day": [
      {
       "img": "lm/upstairs_0_day.webp",
-      "scale": 0.722058
+      "scale": 0.715058
      },
      {
       "img": "lm/upstairs_1_day.webp",
-      "scale": 0.780506
+      "scale": 0.77397
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 640.0
    },
    "wb": {
     "day": [
-     0.899,
-     1.01,
-     1.202
+     0.9,
+     1.009,
+     1.205
     ]
    },
    "env": "env/upstairs.webp",
-   "envScale": 0.002712
+   "envScale": 0.002029
   },
   {
    "id": "bookkeeper",
@@ -1023,22 +1342,22 @@
     "day": [
      {
       "img": "lm/bookkeeper_0_day.webp",
-      "scale": 0.180582
+      "scale": 0.057012
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 640.0
    },
    "wb": {
     "day": [
-     0.96,
+     0.961,
      1.004,
-     1.073
+     1.076
     ]
    },
    "env": "env/bookkeeper.webp",
-   "envScale": 0.005151
+   "envScale": 0.005088
   },
   {
    "id": "hands",
@@ -1070,22 +1389,22 @@
     "day": [
      {
       "img": "lm/hands_0_day.webp",
-      "scale": 0.253317
+      "scale": 0.266158
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 486.82
    },
    "wb": {
     "day": [
      0.886,
      1.01,
-     1.238
+     1.239
     ]
    },
    "env": "env/hands.webp",
-   "envScale": 0.007397
+   "envScale": 0.007374
   },
   {
    "id": "common",
@@ -1117,22 +1436,22 @@
     "day": [
      {
       "img": "lm/common_0_day.webp",
-      "scale": 0.52712
+      "scale": 0.530991
      }
     ]
    },
    "exposure": {
-    "day": 307.25
+    "day": 309.48
    },
    "wb": {
     "day": [
      0.885,
      1.009,
-     1.247
+     1.248
     ]
    },
    "env": "env/common.webp",
-   "envScale": 0.019822
+   "envScale": 0.019605
   },
   {
    "id": "kitchen",
@@ -1164,22 +1483,22 @@
     "day": [
      {
       "img": "lm/kitchen_0_day.webp",
-      "scale": 1.135633
+      "scale": 1.129051
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 640.0
    },
    "wb": {
     "day": [
      0.917,
-     1.01,
-     1.148
+     1.009,
+     1.151
     ]
    },
    "env": "env/kitchen.webp",
-   "envScale": 0.001845
+   "envScale": 0.001675
   },
   {
    "id": "cook",
@@ -1211,22 +1530,22 @@
     "day": [
      {
       "img": "lm/cook_0_day.webp",
-      "scale": 1.154717
+      "scale": 1.148437
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 375.69
    },
    "wb": {
     "day": [
-     0.889,
+     0.888,
      1.009,
-     1.239
+     1.244
     ]
    },
    "env": "env/cook.webp",
-   "envScale": 0.177865
+   "envScale": 0.177198
   },
   {
    "id": "store",
@@ -1258,22 +1577,22 @@
     "day": [
      {
       "img": "lm/store_0_day.webp",
-      "scale": 1.155135
+      "scale": 1.150637
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 640.0
    },
    "wb": {
     "day": [
-     0.879,
+     0.878,
      1.008,
-     1.274
+     1.281
     ]
    },
    "env": "env/store.webp",
-   "envScale": 0.086563
+   "envScale": 0.085056
   },
   {
    "id": "main",
@@ -1305,26 +1624,26 @@
     "day": [
      {
       "img": "lm/main_0_day.webp",
-      "scale": 0.798792
+      "scale": 0.771881
      },
      {
       "img": "lm/main_1_day.webp",
-      "scale": 0.539551
+      "scale": 0.525053
      }
     ]
    },
    "exposure": {
-    "day": 320.0
+    "day": 640.0
    },
    "wb": {
     "day": [
      0.923,
      1.006,
-     1.167
+     1.168
     ]
    },
    "env": "env/main.webp",
-   "envScale": 0.123289
+   "envScale": 0.123585
   },
   {
    "id": "yard",
@@ -1356,15 +1675,15 @@
     "day": [
      {
       "img": "lm/yard_0_day.webp",
-      "scale": 1.422035
+      "scale": 1.423617
      },
      {
       "img": "lm/yard_1_day.webp",
-      "scale": 1.447313
+      "scale": 1.441749
      },
      {
       "img": "lm/yard_2_day.webp",
-      "scale": 1.317072
+      "scale": 1.259503
      }
     ]
    },
@@ -1379,7 +1698,7 @@
     ]
    },
    "env": "env/yard.webp",
-   "envScale": 0.241024
+   "envScale": 0.240477
   },
   {
    "id": "stable",
@@ -1411,15 +1730,15 @@
     "day": [
      {
       "img": "lm/stable_0_day.webp",
-      "scale": 1.460431
+      "scale": 1.449514
      },
      {
       "img": "lm/stable_1_day.webp",
-      "scale": 1.344774
+      "scale": 1.341101
      },
      {
       "img": "lm/stable_2_day.webp",
-      "scale": 1.45629
+      "scale": 1.42092
      }
     ]
    },
@@ -1434,7 +1753,7 @@
     ]
    },
    "env": "env/stable.webp",
-   "envScale": 0.868807
+   "envScale": 0.863145
   },
   {
    "id": "street",
@@ -1466,27 +1785,35 @@
     "day": [
      {
       "img": "lm/street_0_day.webp",
-      "scale": 1.494305
+      "scale": 1.425909
      },
      {
       "img": "lm/street_1_day.webp",
-      "scale": 1.436877
+      "scale": 1.395335
      },
      {
       "img": "lm/street_2_day.webp",
-      "scale": 1.484691
+      "scale": 1.419426
      },
      {
       "img": "lm/street_3_day.webp",
-      "scale": 1.455417
+      "scale": 1.424958
      },
      {
       "img": "lm/street_4_day.webp",
-      "scale": 1.412157
+      "scale": 1.417208
      },
      {
       "img": "lm/street_5_day.webp",
-      "scale": 0.686361
+      "scale": 1.275598
+     },
+     {
+      "img": "lm/street_6_day.webp",
+      "scale": 1.391412
+     },
+     {
+      "img": "lm/street_7_day.webp",
+      "scale": 1.218093
      }
     ]
    },
@@ -1501,11 +1828,259 @@
     ]
    },
    "env": "env/street.webp",
-   "envScale": 0.819021
+   "envScale": 0.816935
+  },
+  {
+   "id": "gate",
+   "zh": "镇门",
+   "en": "Town gate",
+   "group": "town",
+   "spawn": {
+    "pos": [
+     -27.0,
+     0.0,
+     3.3
+    ],
+    "yaw": 90
+   },
+   "bounds": [
+    [
+     -80.0,
+     -1.0,
+     -54.0
+    ],
+    [
+     -26.0,
+     12.0,
+     61.0
+    ]
+   ],
+   "glb": "zones/gate.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/gate_0_day.webp",
+      "scale": 1.42919
+     },
+     {
+      "img": "lm/gate_1_day.webp",
+      "scale": 1.450319
+     },
+     {
+      "img": "lm/gate_2_day.webp",
+      "scale": 1.435629
+     },
+     {
+      "img": "lm/gate_3_day.webp",
+      "scale": 1.138285
+     }
+    ]
+   },
+   "exposure": {
+    "day": 5.0
+   },
+   "wb": {
+    "day": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "env": "env/gate.webp",
+   "envScale": 0.819546
+  },
+  {
+   "id": "river",
+   "zh": "河埠与石桥",
+   "en": "River landing and bridge",
+   "group": "town",
+   "spawn": {
+    "pos": [
+     33.5,
+     0.05,
+     3.3
+    ],
+    "yaw": -90
+   },
+   "bounds": [
+    [
+     30.0,
+     -3.0,
+     -40.0
+    ],
+    [
+     90.0,
+     12.0,
+     46.0
+    ]
+   ],
+   "glb": "zones/river.glb",
+   "lightmaps": {
+    "day": [
+     {
+      "img": "lm/river_0_day.webp",
+      "scale": 1.523226
+     },
+     {
+      "img": "lm/river_1_day.webp",
+      "scale": 1.452156
+     },
+     {
+      "img": "lm/river_2_day.webp",
+      "scale": 1.42984
+     },
+     {
+      "img": "lm/river_3_day.webp",
+      "scale": 1.488351
+     }
+    ]
+   },
+   "exposure": {
+    "day": 5.0
+   },
+   "wb": {
+    "day": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "env": "env/river.webp",
+   "envScale": 0.823878
   }
  ],
  "panos": [],
  "labels": [
+  {
+   "pos": [
+    -33.35,
+    0.9,
+    7.25
+   ],
+   "zh": "拴马桩",
+   "en": "Plain square stone hitching post with a pierced head (hole runs front to back)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -29.6,
+    0.9,
+    7.45
+   ],
+   "zh": "上马石",
+   "en": "Two-step mounting block of one stone (steps rise towards +X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -30.6,
+    0.9,
+    -4.4
+   ],
+   "zh": "国槐（幼树）",
+   "en": "Young scholar tree",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -36.0467,
+    0.92,
+    -6.7
+   ],
+   "zh": "墙根杂草",
+   "en": "Weeds at the foot of a wall",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    43.81,
+    -0.8,
+    10.6
+   ],
+   "zh": "渡船（摆子船）",
+   "en": "Ferry scow",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    44.75,
+    -0.74,
+    19.4
+   ],
+   "zh": "篷船",
+   "en": "Mat-roofed boat",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    40.55,
+    -0.2,
+    6.45
+   ],
+   "zh": "粮袋",
+   "en": "Filled hemp sack standing, tied at the neck",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    41.55,
+    -0.2,
+    7.15
+   ],
+   "zh": "粮袋（卧）",
+   "en": "Filled hemp sack lying along X",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    40.5,
+    -0.2,
+    14.7
+   ],
+   "zh": "酒瓮",
+   "en": "Large Cizhou-type wine jar, cloth, cord and clay cap",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    40.35,
+    -0.2,
+    7.65
+   ],
+   "zh": "包袱",
+   "en": "Traveller's cloth bundle, knotted",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    39.7,
+    0.5209,
+    -10.5
+   ],
+   "zh": "垂柳",
+   "en": "Weeping willow",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    58.9,
+    -0.48,
+    -7.6
+   ],
+   "zh": "芦苇",
+   "en": "Clump of reeds",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    41.55,
+    0.2192,
+    -0.3
+   ],
+   "zh": "草丛",
+   "en": "Tuft of grass",
+   "r": 1.0
+  },
   {
    "pos": [
     -2.6,
@@ -3374,6 +3949,386 @@
    ],
    "zh": "上马石",
    "en": "Two-step mounting block of one stone (steps rise towards +X)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -25.35,
+    0.9,
+    0.68
+   ],
+   "zh": "柴捆",
+   "en": "Three tied bundles of brushwood",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -23.8,
+    0.9,
+    0.66
+   ],
+   "zh": "木炭筐",
+   "en": "Two deep baskets heaped with charcoal",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -21.0,
+    3.66,
+    0.08
+   ],
+   "zh": "粮行字牌",
+   "en": "Name board 「段記糧行」 — as nameboard_cloth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -18.45,
+    0.9,
+    0.8
+   ],
+   "zh": "粮袋斗",
+   "en": "Open sacks of millet and wheat flour with the measure 斗 and a scoop",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -15.33,
+    0.9,
+    0.58
+   ],
+   "zh": "布幌",
+   "en": "Cloth shop's flag 布 on a 3.4 m pole — ORIGIN = FOOT OF THE POLE, arm to −Y",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -13.75,
+    0.9,
+    0.68
+   ],
+   "zh": "柜板",
+   "en": "Shop's street counter: two planks on trestles with a boarded front; goods at z = 0.84",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -14.25,
+    1.74,
+    0.7
+   ],
+   "zh": "布匹",
+   "en": "Six folded lengths of indigo, blue and undyed cotton on a board, one opened over the front (hangs 0.10 m below z = 0)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -10.52,
+    3.86,
+    0.08
+   ],
+   "zh": "布店字牌",
+   "en": "Name board 「魏記布店」 hung on two hooks — ORIGIN = MIDDLE OF THE HOOKS ON THE FRONT'S FACE (front at +Y), board hangs below",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    13.48,
+    0.9,
+    0.89
+   ],
+   "zh": "席棚",
+   "en": "Lean-to of reed matting on four poles for a shop front (high side = back, +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    12.81,
+    1.74,
+    0.96
+   ],
+   "zh": "蒸馍",
+   "en": "Two steamer trays, the upper full of steamed buns under a cloth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    14.16,
+    1.74,
+    0.98
+   ],
+   "zh": "钱盘",
+   "en": "Wooden tray with two strings of cash and loose coins",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    18.25,
+    3.28,
+    0.0
+   ],
+   "zh": "面幌",
+   "en": "Flag 麵 of the steamed-food shop under a thrust-out pole — ORIGIN = POLE FOOT ON THE POST FACE (post at +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    24.98,
+    0.9,
+    0.56
+   ],
+   "zh": "铁匠立牌",
+   "en": "Smith's standing board 「打造鐵器」 on a 2.4 m post — ORIGIN = FOOT OF THE POST",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    26.35,
+    0.9,
+    0.95
+   ],
+   "zh": "地摊席",
+   "en": "Reed mat on the ground held by three stones; goods on it at z = 0.012",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    26.35,
+    0.912,
+    0.95
+   ],
+   "zh": "铁器",
+   "en": "Smith's wares: an upturned iron pot, two hoe blades, three sickles, two kitchen knives",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -25.76,
+    0.912,
+    5.65
+   ],
+   "zh": "黑釉粗瓷",
+   "en": "Black-glazed coarse ware on straw: two stacks of bowls, a jar",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -24.85,
+    0.912,
+    5.65
+   ],
+   "zh": "瓦盆砂锅",
+   "en": "Unglazed ware on straw: two basins, a water jar, a lidded cooking pot",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -22.1,
+    3.71,
+    6.52
+   ],
+   "zh": "油坊字牌",
+   "en": "Name board 「薛家油坊」 — as nameboard_cloth",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -20.4,
+    0.9,
+    6.02
+   ],
+   "zh": "油幌",
+   "en": "Oil shop's flag 油 on a 3.15 m pole — ORIGIN = FOOT OF THE POLE, arm to −Y",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -19.55,
+    0.9,
+    5.94
+   ],
+   "zh": "油罐",
+   "en": "Three brown-glazed oil jars with ladle and gourd funnel",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -15.6,
+    0.9,
+    5.32
+   ],
+   "zh": "货郎担",
+   "en": "Pedlar's two racks of small wares with the carrying pole and a rattle drum",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -13.67,
+    0.9,
+    6.04
+   ],
+   "zh": "药铺立牌",
+   "en": "Drug shop's standing board 「道地藥材」 on a 2.5 m post in a stone — ORIGIN = FOOT OF THE POST",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -8.6,
+    0.9,
+    6.07
+   ],
+   "zh": "条凳",
+   "en": "Plain long bench of a street stall or tea table",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -6.7,
+    0.912,
+    5.65
+   ],
+   "zh": "草帽草鞋笤帚",
+   "en": "Three conical hats, straw sandals, three hand brooms laid out",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -4.6,
+    0.9,
+    5.6
+   ],
+   "zh": "板摊",
+   "en": "Trestle stall: three loose boards on two crossed-leg trestles; goods at z = 0.78",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    -3.2,
+    3.45,
+    6.49
+   ],
+   "zh": "茶幌",
+   "en": "Tea shop's flag 茶 under a pole thrust out 1.4 m from a shop post — ORIGIN = POLE FOOT ON THE POST FACE (post at +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    7.62,
+    2.68,
+    6.455
+   ],
+   "zh": "当牌",
+   "en": "Pawnshop's lime-washed board with the one character 當 — ORIGIN = BOTTOM CENTRE OF ITS BACK (wall at +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    9.7,
+    0.9,
+    5.62
+   ],
+   "zh": "布棚摊",
+   "en": "Stall under a patched hemp-cloth canopy on four poles; goods on its boards at z = 0.78",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    9.42,
+    1.68,
+    5.56
+   ],
+   "zh": "红枣核桃",
+   "en": "Two shallow baskets: dried jujubes, walnuts",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    10.32,
+    1.68,
+    5.56
+   ],
+   "zh": "杆秤",
+   "en": "Steelyard laid down: beam, brass pan on cords, iron weight",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    11.62,
+    1.68,
+    5.9
+   ],
+   "zh": "豆腐板",
+   "en": "Bean curd on its pressing board, half cut, half under a cloth, the knife",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    12.5,
+    1.68,
+    5.9
+   ],
+   "zh": "萝卜葱蒜",
+   "en": "Flat tray of white radishes, scallions and a garlic braid",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    13.32,
+    0.9,
+    5.92
+   ],
+   "zh": "白菜堆",
+   "en": "Eight heads of napa cabbage heaped on straw",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    15.0,
+    0.9,
+    5.85
+   ],
+   "zh": "独轮车摊",
+   "en": "One-wheeled barrow standing loaded with three sacks (wheel end to −Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    16.48,
+    0.9,
+    6.02
+   ],
+   "zh": "酒幌",
+   "en": "Wine flag 酒, blue-bordered white cloth on a 3.3 m pole in a stone — ORIGIN = FOOT OF THE POLE, arm to −Y",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    19.6,
+    3.2,
+    6.49
+   ],
+   "zh": "草帚儿",
+   "en": "Village wine shop's sign: a besom on a pole thrust out 1.1 m — ORIGIN = POLE FOOT ON THE POST FACE (post at +Y)",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    24.05,
+    1.68,
+    5.56
+   ],
+   "zh": "柿饼梨",
+   "en": "Two shallow baskets: dried persimmons, stored pears",
+   "r": 1.0
+  },
+  {
+   "pos": [
+    26.75,
+    0.9,
+    5.6
+   ],
+   "zh": "挑担",
+   "en": "Carrying pole laid across two baskets (eggs in straw, walnuts)",
    "r": 1.0
   }
  ],
