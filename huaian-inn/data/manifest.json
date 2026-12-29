@@ -1881,29 +1881,29 @@
     "day": [
      {
       "img": "lm/yard_0_day.webp",
-      "scale": 1.435975
+      "scale": 1.426787
      },
      {
       "img": "lm/yard_1_day.webp",
-      "scale": 1.442518
+      "scale": 1.442775
      },
      {
       "img": "lm/yard_2_day.webp",
-      "scale": 1.259498
+      "scale": 1.259469
      }
     ],
     "eve": [
      {
       "img": "lm/yard_0_eve.webp",
-      "scale": 0.006647
+      "scale": 0.006432
      },
      {
       "img": "lm/yard_1_eve.webp",
-      "scale": 0.004504
+      "scale": 0.004799
      },
      {
       "img": "lm/yard_2_eve.webp",
-      "scale": 0.001296
+      "scale": 0.001408
      }
     ]
    },
@@ -5133,6 +5133,26 @@
   }
  },
  "credits": "Model, textures setup and viewer: original work. Surface scans: Poly Haven (CC0).",
+ "smoke": [
+  {
+   "kind": "chimney",
+   "pos": [
+    4.63,
+    5.75,
+    -8.9
+   ],
+   "zone": "yard"
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4.29,
+    1.06,
+    -9.24
+   ],
+   "zone": "kitchen"
+  }
+ ],
  "macro": {
   "img": "img/macro.webp",
   "scale": 5.0
