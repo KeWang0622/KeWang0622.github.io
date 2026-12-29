@@ -2261,37 +2261,45 @@
     "day": [
      {
       "img": "lm/river_0_day.webp",
-      "scale": 1.523207
+      "scale": 1.535136
      },
      {
       "img": "lm/river_1_day.webp",
-      "scale": 1.452153
+      "scale": 1.44312
      },
      {
       "img": "lm/river_2_day.webp",
-      "scale": 1.429863
+      "scale": 1.287948
      },
      {
       "img": "lm/river_3_day.webp",
-      "scale": 1.488502
+      "scale": 1.4122
+     },
+     {
+      "img": "lm/river_4_day.webp",
+      "scale": 1.501362
      }
     ],
     "eve": [
      {
       "img": "lm/river_0_eve.webp",
-      "scale": 0.001481
+      "scale": 0.001442
      },
      {
       "img": "lm/river_1_eve.webp",
-      "scale": 0.001405
+      "scale": 0.001335
      },
      {
       "img": "lm/river_2_eve.webp",
-      "scale": 0.001548
+      "scale": 0.001428
      },
      {
       "img": "lm/river_3_eve.webp",
-      "scale": 0.004937
+      "scale": 0.001592
+     },
+     {
+      "img": "lm/river_4_eve.webp",
+      "scale": 0.004102
      }
     ]
    },
